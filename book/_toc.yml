@@ -47,8 +47,16 @@ parts:
   - caption: Crystal Eye Digital Twin
     chapters:
       - file: digital-twin/overview
-      - file: digital-twin/detection-localization
+      - file: digital-twin/why-simulate
+      - file: digital-twin/model
+      - file: digital-twin/one-event
       - file: digital-twin/simulator
+      - file: digital-twin/read-results
+        sections:
+          - file: digital-twin/geant4-reference
+          - file: digital-twin/detection-localization
+      - file: digital-twin/validation
+      - file: digital-twin/next-test
   - caption: Workshop reference
     chapters:
       - file: theory/detector

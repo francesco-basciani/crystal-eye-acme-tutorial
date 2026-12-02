@@ -1,0 +1,75 @@
+{
+  "created": "2026-12-02",
+  "source_repository": "https://github.com/ritabrata-s/CESimulation",
+  "source_commit": "52bf8e89c405bb5e76bd4bffb19764a1bc2ab150",
+  "runtime": {
+    "geant4": "11.3.2",
+    "ROOT": "6.34.10",
+    "platform": "macOS arm64",
+    "mode": "serial",
+    "seeds": [
+      42,
+      24
+    ]
+  },
+  "source": {
+    "particle": "gamma",
+    "plane_shape": "circle",
+    "radius_cm": 20,
+    "centre_cm": [
+      0,
+      0,
+      30
+    ],
+    "direction": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "geometry": {
+    "version": "V2R8",
+    "pixels": 126,
+    "upper": "GAGG",
+    "lower": "LYSO"
+  },
+  "units": {
+    "csv_energies": "keV",
+    "source_ROOT_energies": "MeV"
+  },
+  "scope": "Prepared detector-model energy deposits. No trigger cuts, measured resolution smearing or full electronics response applied in these plots. No detector-data validation or live hardware connection established. These are separate from the browser orbital/burst simulator.",
+  "execution_checks": "VERIFIED: source type, energy and direction, event counts, PRIMARY/TOTAL event-ID alignment, finite nonnegative crystal sums. Physical performance is not DOMAIN-VALIDATED by these checks.",
+  "local_patch": "Explicit Geometry library linking and unistd.h include for macOS compilation; no geometry or physics changes.",
+  "runs": [
+    {
+      "incident_keV": 1000,
+      "generated": 1000,
+      "nonzero_crystal_deposits": 484,
+      "root_tables": {
+        "PRIMARY": 1000,
+        "TOTAL": 1000,
+        "ACD": 1000,
+        "CAL": 1000
+      },
+      "source_root": "notebook_gamma_1000keV_1000.root",
+      "root_sha256": "9ca2326804a3d0a9e9d89c101c2a421acb54476b96186d185b16cf85c84575c3",
+      "csv": "gamma-1000keV.csv",
+      "csv_sha256": "5e1865e01872f12330c6773e6e5cd5c5d7858894183a85d10f4353af00932959"
+    },
+    {
+      "incident_keV": 511,
+      "generated": 1000,
+      "nonzero_crystal_deposits": 523,
+      "root_tables": {
+        "PRIMARY": 1000,
+        "TOTAL": 1000,
+        "ACD": 1000,
+        "CAL": 1000
+      },
+      "source_root": "talk_gamma_511keV_1000.root",
+      "root_sha256": "c664df59e79d0192cfa5e0bb5d387004bfccf0b7588a18a88c078d67b980c1f6",
+      "csv": "gamma-511keV.csv",
+      "csv_sha256": "848ecdc14fe4a9c817ee1e3e47a948957978c48354659e1aba7a010cbc17a6dc"
+    }
+  ]
+}

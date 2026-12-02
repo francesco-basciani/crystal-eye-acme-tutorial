@@ -4,6 +4,8 @@
 
 The Jupyter Book presents the detector, background and response simulations using figures from Ritabrata's tutorial outline. The Python exercise walks through burst generation, detection and localization. The notebook in `book/notebook/` contains the Python implementations in executable cells.
 
+The eight-part lesson in `book/digital-twin/` follows one photon through a detector model, introduces a controlled browser burst trial, explains the plots and discusses comparison with measurements. Expandable Italian notes guide the presenter. `geant4-reference.ipynb` reads the included event-deposit CSV files from prepared 1 MeV and 511 keV CESimulation runs; it does not launch Geant4 or control the browser simulator. File hashes, source version, run conditions and scope are recorded in `book/digital-twin/reference-data/provenance.json`.
+
 ## Run the notebook
 
 [Launch on Binder](https://mybinder.org/v2/gh/francesco-basciani/crystal-eye-acme-tutorial/03dc63ffdc902c6d959490553bf7f2cc8e98819a?urlpath=lab/tree/book/notebook/Crystal-Eye-ACME-Python.ipynb) to open a JupyterLab session with the Python environment and data. Results appear after running the cells.
@@ -27,4 +29,4 @@ rsync -a --delete book/_build/html/ docs/
 touch docs/.nojekyll
 ```
 
-Notebook execution is disabled during the book build. The source notebook starts with empty output cells.
+Notebook execution is disabled during the book build. The workshop source notebook starts with empty output cells; the prepared Geant4 reference notebook includes saved outputs checked against its bundled CSV data.

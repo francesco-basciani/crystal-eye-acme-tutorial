@@ -1,27 +1,53 @@
-# The Crystal Eye Digital Twin
+# A photon reaches Crystal Eye
+
+:::{container} ce-dt-eyebrow
+CRYSTAL EYE DIGITAL TWIN / 01
+:::
 
 :::{container} ce-page-lead
-The Crystal Eye Digital Twin is an interactive virtual counterpart of the proposed instrument. It brings the orbit, the detector geometry and the simulated detector response into one environment, so we can follow a gamma-ray burst from its arrival to the reconstructed direction.
+A photon reaches Crystal Eye. What will the detector record? Follow this question from the source to the saved data, then explore a burst in the interactive simulator.
 :::
-
-## From orbital geometry to detector counts
-
-Where the instrument is and where it points determine how a source is seen by its pixels. The simulator replays a time-stamped orbital scenario and shows the positions of the satellite, Earth, Sun and Moon. In the same scene, the segmented detector shows how the response varies across its pixels. The orbital view gives those differences a physical context. Two sources at different angles can produce different patterns even if they lead to similar total counts.
-
-When we introduce a gamma-ray burst (GRB), the simulator combines its expected response with the background for the selected scenario. We can then examine the time series of counts and the spatial distribution across pixels. The first helps us decide **when** to look for an excess. The second helps us estimate **where** it came from.
 
 :::{figure} ../figures/detector-geometry.png
-:alt: Geant4 geometry showing the segmented Crystal Eye detector
-:width: 75%
-:align: center
+:alt: Segmented Crystal Eye detector geometry from the supplied workshop material
+:width: 85%
 
-The segmented Crystal Eye geometry. Localization uses information from individual pixels, while the time-series view combines counts across the detector.
+Crystal Eye geometry from the supplied workshop material. The configuration of each simulation must be checked separately.
 :::
 
-## What we can test in the seminar
+## The same input can lead to different results
 
-Because we choose the injected direction and intensity, we can hold one input fixed while changing another. Keep the direction fixed and reduce the intensity to see how an excess becomes harder to spot. Then change the direction and compare how the response is distributed across the detector. The known injection provides a reference for evaluating each run.
+Imagine a gamma-ray photon with an energy of **1 MeV** arriving from above the detector. It may miss the crystals, pass through them, leave part of its energy, or leave all of its energy. It can also move from one crystal to another.
 
-The seminar uses orbital replay and modelled counts. A comparison with the injected direction measures performance for that simulated event.
+A simulation helps us study these possible results and how often they occur. We choose the starting conditions and inspect the output instead of assuming that every photon becomes a useful event.
 
-[Follow the counts and reconstruct a direction](detection-localization.md) · [Open the simulator in the book](simulator.md)
+:::{admonition} Think before you continue
+:class: tip
+Will every generated photon leave exactly 1 MeV in the crystals? Give one reason why the answer could be no.
+:::
+
+## Follow the lesson
+
+| Step | The question we will answer |
+| :--- | :--- |
+| **1 · A photon** | What could happen when a photon reaches the detector? |
+| [**2 · Why simulate?**](why-simulate.md) | How does the detector turn a source into counts? |
+| [**3 · The model**](model.md) | What do geometry, materials and physics contribute? |
+| [**4 · One event**](one-event.md) | How do interactions become saved data? |
+| [**5 · Run a trial**](simulator.md) | What can we change and observe in the browser? |
+| [**6 · Read the result**](read-results.md) | What do the plots and counts actually mean? |
+| [**7 · Check with data**](validation.md) | What connects a model to a real detector? |
+| [**8 · Your next test**](next-test.md) | Which small experiment would you try next? |
+
+## Two tools, two views
+
+**Prepared Geant4 runs** show energy deposited by individual photons in the CESimulation detector model. We use 1 MeV and 511 keV examples to explain interactions and output tables.
+
+**The browser simulator** brings together orbital replay, modelled background and a burst response. We use it to inspect a count excess and a direction estimate. Opening that page does not launch a new Geant4 transport run.
+
+Measurements are needed to check how well these models describe the real instrument.
+
+:::{admonition} Indicazione per il relatore
+:class: dropdown
+Mostra la geometria e parti dalla domanda sul singolo fotone. Lascia rispondere una persona. Non aprire ancora il simulatore. Le note italiane espandibili sono istruzioni per te.
+:::

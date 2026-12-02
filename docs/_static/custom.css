@@ -214,3 +214,37 @@ html[data-theme="dark"] {
   height: clamp(32rem, 79vh, 60rem);
   border: 0;
 }
+
+/* Digital Twin lesson: extend the existing book palette and theme. */
+.bd-article .ce-dt-eyebrow.container {
+  padding: 0;
+  margin-block: .4rem 1rem;
+  color: var(--pst-color-primary);
+  font-size: .75rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+.ce-dt-eyebrow p { margin: 0; }
+.bd-article .ce-dt-path.container,
+.bd-article .ce-dt-result.container {
+  padding: 1.25rem 1.5rem;
+  margin-block: 1.6rem;
+  border-block: 1px solid var(--ce-border);
+  background: var(--pst-color-surface);
+  line-height: 1.7;
+}
+.ce-dt-result p:last-child { margin-bottom: 0; }
+.ce-dt-launch {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .65rem 1rem;
+  margin-block: .5rem 1rem;
+  border: 1px solid var(--pst-color-primary);
+  border-radius: .4rem;
+  color: var(--pst-color-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+.ce-dt-launch:hover { background: var(--pst-color-surface); }
+.ce-dt-launch:focus-visible { outline: 2px solid var(--pst-color-primary); outline-offset: 4px; }
