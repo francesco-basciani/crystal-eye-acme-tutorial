@@ -248,3 +248,25 @@ html[data-theme="dark"] {
 }
 .ce-dt-launch:hover { background: var(--pst-color-surface); }
 .ce-dt-launch:focus-visible { outline: 2px solid var(--pst-color-primary); outline-offset: 4px; }
+
+.ce-dt-visual {
+  margin-block: 1.6rem 2rem;
+  padding: clamp(.6rem, 2vw, 1.15rem);
+  border: 1px solid var(--ce-border);
+  border-radius: .75rem;
+  background: var(--pst-color-surface);
+}
+.ce-dt-visual picture { display: block; }
+.ce-dt-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: white;
+  border-radius: .4rem;
+}
+.ce-dt-visual .ce-dt-caption {
+  margin: .8rem 0 0;
+  font-size: .88rem;
+  line-height: 1.6;
+  color: var(--pst-color-text-muted);
+}

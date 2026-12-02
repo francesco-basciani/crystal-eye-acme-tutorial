@@ -37,7 +37,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=e626deb7" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=0e20d418" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -66,7 +66,7 @@
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Run the exercise" href="../hands-on.html" />
+    <link rel="next" title="From a saved file to a result" href="../digital-twin/geant4-reference.html" />
     <link rel="prev" title="Orbital background" href="background.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -269,24 +269,22 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/overview.html">A virtual instrument as software</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/why-simulate.html">Why build a digital twin?</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/model.html">Components and interfaces</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/one-event.html">From an input to a result</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/simulator.html">Run a controlled scenario</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../digital-twin/read-results.html">Read and trace the output</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../digital-twin/geant4-reference.html">From a saved file to a result</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../digital-twin/detection-localization.html">Detection and localization as software steps</a></li>
-</ul>
-</details></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/validation.html">Tests, versions and evidence</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/next-test.html">Design your next experiment</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/overview.html">What is a Digital Twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/why-simulate.html">What does a Digital Twin help us do?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/model.html">What connects the real and digital sides?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/one-event.html">The feedback loop</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/simulator.html">Explore the Crystal Eye Digital Twin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/read-results.html">Observed, predicted or chosen?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/validation.html">Keep the Digital Twin useful over time</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/next-test.html">Explain the Digital Twin in your own words</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="detector.html">Detector simulation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="background.html">Orbital background</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Effective area and response templates</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/geant4-reference.html">Prepared detector data (optional)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/detection-localization.html">Detection and localization reference</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Hands-on</span></p>
 <ul class="nav bd-sidenav">
@@ -461,13 +459,13 @@
 <figure class="align-default" id="id1">
 <img alt="Diagram with square photon source planes at different angles to the detector" src="../_images/effective-area-geometry.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 53 </span><span class="caption-text">Source plane geometry used for the effective-area simulations.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 51 </span><span class="caption-text">Source plane geometry used for the effective-area simulations.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <figure class="align-default" id="id2">
 <img alt="Effective area in square centimeters across photon energy and detector zenith angle" src="../_images/effective-area-curves.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 54 </span><span class="caption-text">Effective-area map in the supplied outline.</span><a class="headerlink" href="#id2" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 52 </span><span class="caption-text">Effective-area map in the supplied outline.</span><a class="headerlink" href="#id2" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 </section>
@@ -477,7 +475,7 @@
 <figure class="align-default" id="id3">
 <img alt="Grid of simulated reference directions spanning the detector field of view" src="../_images/template-directions.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 55 </span><span class="caption-text">Reference directions used to build the template bank.</span><a class="headerlink" href="#id3" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 53 </span><span class="caption-text">Reference directions used to build the template bank.</span><a class="headerlink" href="#id3" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <p>The <a class="reference internal" href="../notebook/Crystal-Eye-ACME-Python.html"><span class="std std-doc">Python burst generator</span></a> uses this bank to produce a detector energy spectrum and a count-rate distribution by pixel for a chosen direction and cut-off power law. Localization uses the separate <strong>2° template bank</strong> supplied with the tutorial. It compares the expected source pattern with templates using ROOT’s Kolmogorov–Smirnov histogram test and combines the retained directions.</p>
@@ -524,11 +522,11 @@
       </div>
     </a>
     <a class="right-next"
-       href="../hands-on.html"
+       href="../digital-twin/geant4-reference.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Run the exercise</p>
+        <p class="prev-next-title">From a saved file to a result</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>

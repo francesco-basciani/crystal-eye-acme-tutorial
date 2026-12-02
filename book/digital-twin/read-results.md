@@ -1,52 +1,44 @@
-# Read and trace the output
+# Observed, predicted or chosen?
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 06
 :::
 
 :::{container} ce-page-lead
-A result becomes useful when we can explain what it means, where it came from and what it leaves out.
+Before interpreting a value, find out where it came from.
 :::
 
-## A view is not the whole system
+## Three kinds of information
 
-The count plot, the direction panel and the orbital scene are different views. A change in one view does not automatically tell us what happened in another.
+| Kind | Plain meaning | Example in our room story |
+| :--- | :--- | :--- |
+| **Observed** | Reported by a measurement or recorded observation | A sensor reports a change |
+| **Predicted** | Produced by a model | The model expects a different trend |
+| **Chosen** | Entered by a user as a setting or scenario | We ask what happens with an open door |
 
-| View | Question to ask |
-| :--- | :--- |
-| **Count plot** | Which time interval and count stream are shown? |
-| **Direction panel** | Which response and analysis produced this estimate? |
-| **Orbital scene** | Which scenario and time provide the context? |
-| **Saved-data notebook** | Which file and processing steps produced this plot? |
+These labels keep a comparison meaningful. A chosen setting is not a measurement, and agreement between two model outputs is not agreement with the real world.
 
-In the browser demo, the count stream includes random fluctuations in Simulation mode. The direction centroid uses expected pixel responses at the selected peak frame. This distinction matters when explaining the result.
+## Compare matching things
 
-## Make a result traceable
+Check the system, time, conditions and meaning of the values before putting them side by side. If the time or configuration is different, a visible difference may come from the comparison itself.
 
-Before quoting an output, connect it to four things:
+A useful display should help us answer: **what is this, where did it come from, and when does it apply?**
 
-- **Input:** which scenario and settings were used?
-- **Processing:** which model and analysis produced it?
-- **Meaning:** what quantity is actually shown?
-- **Limits:** which effects or checks are outside this result?
+## A replay also needs a label
 
-A screenshot is useful for communication. Settings, versions and data make it useful for investigation too.
+A replay can help us investigate a previous situation. It should remain clear that the displayed time and data refer to a recorded or prepared scenario rather than the current state of a real instrument.
 
-## An example with a saved file
+In the Crystal Eye demonstration, ask which information comes from the replay, which is modelled and which was selected by the user. You can discuss this without explaining detector equations.
 
-The optional Geant4 reference contains 1,000 generated events. In the prepared 1 MeV dataset, 484 have a nonzero crystal deposit. Some plots show only those nonzero deposits, while the file retains every event.
+## Questions to ask when a view looks surprising
 
-This is a software question about **filtering**: which records enter the view, and which remain in the source data? A plot can be correct and still be misunderstood if its filter is not clear. The count of nonzero deposits is not the final detection efficiency.
-
-[Inspect the prepared data and code](geant4-reference.ipynb) if you want to follow this file-to-plot example. The energy spectra are reference material, rather than a physics derivation in this session.
-
-## Explain the result before changing the display
-
-If an output looks wrong, first check its input and processing path. Changing a colour scale or camera view does not fix a data or calculation problem.
-
-[Follow the detection and localization steps](detection-localization.md) for a plain-language example of how two outputs use different processing paths.
+- Is this the intended system and configuration?
+- Is the information current, recorded or modelled?
+- Did a user setting change?
+- Are we comparing the same time and conditions?
+- What else would we need before drawing a conclusion?
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Mostra un risultato e ricostruisci a voce input, elaborazione, significato e limiti. Se usi l’esempio dei 484 eventi, concentrati sul filtro dei dati e sull’identità del dataset, senza calcolare efficienze o errori statistici.
+Mostra un valore o una vista e chiedi: “Is this observed, predicted or chosen?” Spiega la provenienza dell’informazione prima di parlare del risultato. Non trasformare il grafico in una lezione di fisica.
 :::

@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Read and trace the output &#8212; Crystal Eye · ACME</title>
+    <title>Observed, predicted or chosen? &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -37,7 +37,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=e626deb7" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=0e20d418" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -66,8 +66,8 @@
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="From a saved file to a result" href="geant4-reference.html" />
-    <link rel="prev" title="Run a controlled scenario" href="simulator.html" />
+    <link rel="next" title="Keep the Digital Twin useful over time" href="validation.html" />
+    <link rel="prev" title="Explore the Crystal Eye Digital Twin" href="simulator.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -269,24 +269,22 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
-<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why build a digital twin?</a></li>
-<li class="toctree-l1"><a class="reference internal" href="model.html">Components and interfaces</a></li>
-<li class="toctree-l1"><a class="reference internal" href="one-event.html">From an input to a result</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
-<li class="toctree-l1 current active has-children"><a class="current reference internal" href="#">Read and trace the output</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">From a saved file to a result</a></li>
-<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization as software steps</a></li>
-</ul>
-</details></li>
-<li class="toctree-l1"><a class="reference internal" href="validation.html">Tests, versions and evidence</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Design your next experiment</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">What is a Digital Twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">What does a Digital Twin help us do?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model.html">What connects the real and digital sides?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="one-event.html">The feedback loop</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Explore the Crystal Eye Digital Twin</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Observed, predicted or chosen?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation.html">Keep the Digital Twin useful over time</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Explain the Digital Twin in your own words</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../theory/detector.html">Detector simulation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../theory/background.html">Orbital background</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../theory/response.html">Effective area and response templates</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geant4-reference.html">Prepared detector data (optional)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="detection-localization.html">Detection and localization reference</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Hands-on</span></p>
 <ul class="nav bd-sidenav">
@@ -427,7 +425,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Read and trace the output</h1>
+    <h1>Observed, predicted or chosen?</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -437,10 +435,10 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-view-is-not-the-whole-system">A view is not the whole system</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-a-result-traceable">Make a result traceable</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-example-with-a-saved-file">An example with a saved file</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explain-the-result-before-changing-the-display">Explain the result before changing the display</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#three-kinds-of-information">Three kinds of information</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-matching-things">Compare matching things</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-replay-also-needs-a-label">A replay also needs a label</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#questions-to-ask-when-a-view-looks-surprising">Questions to ask when a view looks surprising</a></li>
 </ul>
             </nav>
         </div>
@@ -452,69 +450,65 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="read-and-trace-the-output">
-<h1>Read and trace the output<a class="headerlink" href="#read-and-trace-the-output" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="observed-predicted-or-chosen">
+<h1>Observed, predicted or chosen?<a class="headerlink" href="#observed-predicted-or-chosen" title="Link to this heading">#</a></h1>
 <div class="ce-dt-eyebrow docutils container">
 <p>CRYSTAL EYE DIGITAL TWIN / 06</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>A result becomes useful when we can explain what it means, where it came from and what it leaves out.</p>
+<p>Before interpreting a value, find out where it came from.</p>
 </div>
-<section id="a-view-is-not-the-whole-system">
-<h2>A view is not the whole system<a class="headerlink" href="#a-view-is-not-the-whole-system" title="Link to this heading">#</a></h2>
-<p>The count plot, the direction panel and the orbital scene are different views. A change in one view does not automatically tell us what happened in another.</p>
+<section id="three-kinds-of-information">
+<h2>Three kinds of information<a class="headerlink" href="#three-kinds-of-information" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
-<tr class="row-odd"><th class="head text-left"><p>View</p></th>
-<th class="head text-left"><p>Question to ask</p></th>
+<tr class="row-odd"><th class="head text-left"><p>Kind</p></th>
+<th class="head text-left"><p>Plain meaning</p></th>
+<th class="head text-left"><p>Example in our room story</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td class="text-left"><p><strong>Count plot</strong></p></td>
-<td class="text-left"><p>Which time interval and count stream are shown?</p></td>
+<tr class="row-even"><td class="text-left"><p><strong>Observed</strong></p></td>
+<td class="text-left"><p>Reported by a measurement or recorded observation</p></td>
+<td class="text-left"><p>A sensor reports a change</p></td>
 </tr>
-<tr class="row-odd"><td class="text-left"><p><strong>Direction panel</strong></p></td>
-<td class="text-left"><p>Which response and analysis produced this estimate?</p></td>
+<tr class="row-odd"><td class="text-left"><p><strong>Predicted</strong></p></td>
+<td class="text-left"><p>Produced by a model</p></td>
+<td class="text-left"><p>The model expects a different trend</p></td>
 </tr>
-<tr class="row-even"><td class="text-left"><p><strong>Orbital scene</strong></p></td>
-<td class="text-left"><p>Which scenario and time provide the context?</p></td>
-</tr>
-<tr class="row-odd"><td class="text-left"><p><strong>Saved-data notebook</strong></p></td>
-<td class="text-left"><p>Which file and processing steps produced this plot?</p></td>
+<tr class="row-even"><td class="text-left"><p><strong>Chosen</strong></p></td>
+<td class="text-left"><p>Entered by a user as a setting or scenario</p></td>
+<td class="text-left"><p>We ask what happens with an open door</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>In the browser demo, the count stream includes random fluctuations in Simulation mode. The direction centroid uses expected pixel responses at the selected peak frame. This distinction matters when explaining the result.</p>
+<p>These labels keep a comparison meaningful. A chosen setting is not a measurement, and agreement between two model outputs is not agreement with the real world.</p>
 </section>
-<section id="make-a-result-traceable">
-<h2>Make a result traceable<a class="headerlink" href="#make-a-result-traceable" title="Link to this heading">#</a></h2>
-<p>Before quoting an output, connect it to four things:</p>
+<section id="compare-matching-things">
+<h2>Compare matching things<a class="headerlink" href="#compare-matching-things" title="Link to this heading">#</a></h2>
+<p>Check the system, time, conditions and meaning of the values before putting them side by side. If the time or configuration is different, a visible difference may come from the comparison itself.</p>
+<p>A useful display should help us answer: <strong>what is this, where did it come from, and when does it apply?</strong></p>
+</section>
+<section id="a-replay-also-needs-a-label">
+<h2>A replay also needs a label<a class="headerlink" href="#a-replay-also-needs-a-label" title="Link to this heading">#</a></h2>
+<p>A replay can help us investigate a previous situation. It should remain clear that the displayed time and data refer to a recorded or prepared scenario rather than the current state of a real instrument.</p>
+<p>In the Crystal Eye demonstration, ask which information comes from the replay, which is modelled and which was selected by the user. You can discuss this without explaining detector equations.</p>
+</section>
+<section id="questions-to-ask-when-a-view-looks-surprising">
+<h2>Questions to ask when a view looks surprising<a class="headerlink" href="#questions-to-ask-when-a-view-looks-surprising" title="Link to this heading">#</a></h2>
 <ul class="simple">
-<li><p><strong>Input:</strong> which scenario and settings were used?</p></li>
-<li><p><strong>Processing:</strong> which model and analysis produced it?</p></li>
-<li><p><strong>Meaning:</strong> what quantity is actually shown?</p></li>
-<li><p><strong>Limits:</strong> which effects or checks are outside this result?</p></li>
+<li><p>Is this the intended system and configuration?</p></li>
+<li><p>Is the information current, recorded or modelled?</p></li>
+<li><p>Did a user setting change?</p></li>
+<li><p>Are we comparing the same time and conditions?</p></li>
+<li><p>What else would we need before drawing a conclusion?</p></li>
 </ul>
-<p>A screenshot is useful for communication. Settings, versions and data make it useful for investigation too.</p>
-</section>
-<section id="an-example-with-a-saved-file">
-<h2>An example with a saved file<a class="headerlink" href="#an-example-with-a-saved-file" title="Link to this heading">#</a></h2>
-<p>The optional Geant4 reference contains 1,000 generated events. In the prepared 1 MeV dataset, 484 have a nonzero crystal deposit. Some plots show only those nonzero deposits, while the file retains every event.</p>
-<p>This is a software question about <strong>filtering</strong>: which records enter the view, and which remain in the source data? A plot can be correct and still be misunderstood if its filter is not clear. The count of nonzero deposits is not the final detection efficiency.</p>
-<p><a class="reference internal" href="geant4-reference.html"><span class="std std-doc">Inspect the prepared data and code</span></a> if you want to follow this file-to-plot example. The energy spectra are reference material, rather than a physics derivation in this session.</p>
-</section>
-<section id="explain-the-result-before-changing-the-display">
-<h2>Explain the result before changing the display<a class="headerlink" href="#explain-the-result-before-changing-the-display" title="Link to this heading">#</a></h2>
-<p>If an output looks wrong, first check its input and processing path. Changing a colour scale or camera view does not fix a data or calculation problem.</p>
-<p><a class="reference internal" href="detection-localization.html"><span class="std std-doc">Follow the detection and localization steps</span></a> for a plain-language example of how two outputs use different processing paths.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Indicazione per il relatore</p>
-<p>Mostra un risultato e ricostruisci a voce input, elaborazione, significato e limiti. Se usi l’esempio dei 484 eventi, concentrati sul filtro dei dati e sull’identità del dataset, senza calcolare efficienze o errori statistici.</p>
+<p>Mostra un valore o una vista e chiedi: “Is this observed, predicted or chosen?” Spiega la provenienza dell’informazione prima di parlare del risultato. Non trasformare il grafico in una lezione di fisica.</p>
 </div>
 </section>
-<div class="toctree-wrapper compound">
-</div>
 </section>
 
     <script type="text/x-thebe-config">
@@ -553,15 +547,15 @@
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Run a controlled scenario</p>
+        <p class="prev-next-title">Explore the Crystal Eye Digital Twin</p>
       </div>
     </a>
     <a class="right-next"
-       href="geant4-reference.html"
+       href="validation.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">From a saved file to a result</p>
+        <p class="prev-next-title">Keep the Digital Twin useful over time</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -583,10 +577,10 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-view-is-not-the-whole-system">A view is not the whole system</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-a-result-traceable">Make a result traceable</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-example-with-a-saved-file">An example with a saved file</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explain-the-result-before-changing-the-display">Explain the result before changing the display</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#three-kinds-of-information">Three kinds of information</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-matching-things">Compare matching things</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-replay-also-needs-a-label">A replay also needs a label</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#questions-to-ask-when-a-view-looks-surprising">Questions to ask when a view looks surprising</a></li>
 </ul>
   </nav></div>
 

@@ -4,7 +4,7 @@
 
 The Jupyter Book presents the detector, background and response simulations using figures from Ritabrata's tutorial outline. The Python exercise walks through burst generation, detection and localization. The notebook in `book/notebook/` contains the Python implementations in executable cells.
 
-The eight-part lesson in `book/digital-twin/` focuses on software engineering: configuration, component responsibilities, data contracts, state, output traceability, testing and reproducibility. It includes a controlled browser demo and expandable Italian presenter notes. The optional `geant4-reference.ipynb` reads bundled event-deposit CSV files from prepared CESimulation runs; file hashes and run provenance are recorded beside the data. No new Geant4 run is launched from the browser.
+The eight-part lesson in `book/digital-twin/` introduces Digital Twins in simple English using a familiar room example, original diagrams and a conceptual feedback loop. It explains the real system, digital representation, data origin, human review and checked updates before the Crystal Eye Digital Twin demonstration. Expandable Italian notes guide a presenter without specialist physics knowledge. Scientific detector-data notebooks remain optional workshop reference material, outside the Digital Twin navigation. The demonstration uses replayed context and modelled data; a live detector-data connection is not demonstrated.
 
 ## Run the notebook
 

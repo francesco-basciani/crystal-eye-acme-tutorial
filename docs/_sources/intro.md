@@ -56,7 +56,7 @@ Follow the [seminar from the cover](seminar/slide-01.md) or choose a section fro
 
 ## Crystal Eye Digital Twin
 
-Follow [the Digital Twin lesson](digital-twin/overview.md) from software components and data flow to a controlled browser demo, output traceability, tests and reproducibility. The eight-part section includes expandable Italian presenter notes and an optional prepared-data notebook.
+Follow [the Digital Twin lesson](digital-twin/overview.md) from a plain-language introduction to the connection between a real system and its digital representation. Illustrated examples explain data, the feedback loop, reviewed updates and the Crystal Eye demonstration. No specialist physics knowledge is required.
 
 ## Workshop reference
 

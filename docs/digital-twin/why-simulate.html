@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Why build a digital twin? &#8212; Crystal Eye · ACME</title>
+    <title>What does a Digital Twin help us do? &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -37,7 +37,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=e626deb7" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=0e20d418" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -66,8 +66,8 @@
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Components and interfaces" href="model.html" />
-    <link rel="prev" title="A virtual instrument as software" href="overview.html" />
+    <link rel="next" title="What connects the real and digital sides?" href="model.html" />
+    <link rel="prev" title="What is a Digital Twin?" href="overview.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -269,24 +269,22 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Why build a digital twin?</a></li>
-<li class="toctree-l1"><a class="reference internal" href="model.html">Components and interfaces</a></li>
-<li class="toctree-l1"><a class="reference internal" href="one-event.html">From an input to a result</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="read-results.html">Read and trace the output</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">From a saved file to a result</a></li>
-<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization as software steps</a></li>
-</ul>
-</details></li>
-<li class="toctree-l1"><a class="reference internal" href="validation.html">Tests, versions and evidence</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Design your next experiment</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">What is a Digital Twin?</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">What does a Digital Twin help us do?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model.html">What connects the real and digital sides?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="one-event.html">The feedback loop</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Explore the Crystal Eye Digital Twin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="read-results.html">Observed, predicted or chosen?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation.html">Keep the Digital Twin useful over time</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Explain the Digital Twin in your own words</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../theory/detector.html">Detector simulation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../theory/background.html">Orbital background</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../theory/response.html">Effective area and response templates</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geant4-reference.html">Prepared detector data (optional)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="detection-localization.html">Detection and localization reference</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Hands-on</span></p>
 <ul class="nav bd-sidenav">
@@ -427,7 +425,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Why build a digital twin?</h1>
+    <h1>What does a Digital Twin help us do?</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -437,9 +435,10 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-a-complex-system-easier-to-explore">Make a complex system easier to explore</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#controlled-experiments">Controlled experiments</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#three-useful-software-goals">Three useful software goals</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#three-useful-questions">Three useful questions</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-familiar-example">A familiar example</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-picture-a-record-and-a-model-have-different-jobs">A picture, a record and a model have different jobs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#why-this-matters-for-software-engineering">Why this matters for software engineering</a></li>
 </ul>
             </nav>
         </div>
@@ -451,49 +450,53 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="why-build-a-digital-twin">
-<h1>Why build a digital twin?<a class="headerlink" href="#why-build-a-digital-twin" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="what-does-a-digital-twin-help-us-do">
+<h1>What does a Digital Twin help us do?<a class="headerlink" href="#what-does-a-digital-twin-help-us-do" title="Link to this heading">#</a></h1>
 <div class="ce-dt-eyebrow docutils container">
 <p>CRYSTAL EYE DIGITAL TWIN / 02</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>A virtual instrument gives us a place to try scenarios, inspect results and ask better questions before comparing with the real system.</p>
+<p>Understand what is happening, explore what could happen and make better-informed decisions.</p>
 </div>
-<section id="make-a-complex-system-easier-to-explore">
-<h2>Make a complex system easier to explore<a class="headerlink" href="#make-a-complex-system-easier-to-explore" title="Link to this heading">#</a></h2>
-<p>A detector involves geometry, position, background, a source and several analysis steps. An interactive application brings these elements into one place. A learner can change an input and see which outputs respond.</p>
-<p>For this introduction, think of the digital-twin idea as a useful link between a model and a real system. The application shown here uses orbital replay and simulated responses. It does not demonstrate a live hardware connection or automatic updates from detector data.</p>
-</section>
-<section id="controlled-experiments">
-<h2>Controlled experiments<a class="headerlink" href="#controlled-experiments" title="Link to this heading">#</a></h2>
-<p>If we change several settings at once, it becomes hard to explain the result. A better experiment changes one setting and records the others.</p>
-<p>In our demo, we keep burst direction and duration fixed and change its intensity. We first make a prediction, then inspect the count plots and direction estimate separately.</p>
-</section>
-<section id="three-useful-software-goals">
-<h2>Three useful software goals<a class="headerlink" href="#three-useful-software-goals" title="Link to this heading">#</a></h2>
+<section id="three-useful-questions">
+<h2>Three useful questions<a class="headerlink" href="#three-useful-questions" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
-<tr class="row-odd"><th class="head text-left"><p>Goal</p></th>
-<th class="head text-left"><p>What it means for a learner</p></th>
+<tr class="row-odd"><th class="head text-left"><p>Question</p></th>
+<th class="head text-left"><p>What the Digital Twin can help us do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td class="text-left"><p><strong>Understand the state</strong></p></td>
-<td class="text-left"><p>Know which settings and scenario are currently active</p></td>
+<tr class="row-even"><td class="text-left"><p><strong>What is happening?</strong></p></td>
+<td class="text-left"><p>Bring the current information about a system together</p></td>
 </tr>
-<tr class="row-odd"><td class="text-left"><p><strong>Trace the result</strong></p></td>
-<td class="text-left"><p>Connect a displayed value to its inputs and processing</p></td>
+<tr class="row-odd"><td class="text-left"><p><strong>What could happen?</strong></p></td>
+<td class="text-left"><p>Explore a scenario using a model</p></td>
 </tr>
-<tr class="row-even"><td class="text-left"><p><strong>Repeat the experiment</strong></p></td>
-<td class="text-left"><p>Keep the versions, data and settings needed to run it again</p></td>
+<tr class="row-even"><td class="text-left"><p><strong>What should we check or change?</strong></p></td>
+<td class="text-left"><p>Use the result as evidence for a decision</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>A clear picture helps communication. A clear record helps us investigate mistakes. Neither replaces a comparison with real measurements.</p>
+<p>The question comes first. We do not need to model every detail of a system to answer one useful question.</p>
+</section>
+<section id="a-familiar-example">
+<h2>A familiar example<a class="headerlink" href="#a-familiar-example" title="Link to this heading">#</a></h2>
+<p>In our room example, the observed conditions change. We want to know whether the change fits what we expected. We check the observations, consider the door and the people in the room, and review the model’s assumptions.</p>
+<p>This is an illustrative story, not a result from a deployed application. Its purpose is to make the reasoning visible without specialist vocabulary.</p>
+</section>
+<section id="a-picture-a-record-and-a-model-have-different-jobs">
+<h2>A picture, a record and a model have different jobs<a class="headerlink" href="#a-picture-a-record-and-a-model-have-different-jobs" title="Link to this heading">#</a></h2>
+<p>A picture shows appearance or position. A record tells us what was reported and when. A model helps us reason about behaviour. A Digital Twin workflow brings these roles together for a particular purpose.</p>
+<p>A moving 3D scene alone does not establish a connection to current measurements. The questions to ask are: <strong>which system, which data, which model, and which decision?</strong></p>
+</section>
+<section id="why-this-matters-for-software-engineering">
+<h2>Why this matters for software engineering<a class="headerlink" href="#why-this-matters-for-software-engineering" title="Link to this heading">#</a></h2>
+<p>People must be able to follow a result back to its inputs. They also need to know when information is old or a model has changed. Clear data handling and version records make the explanation useful beyond a single demonstration.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Indicazione per il relatore</p>
-<p>Chiedi: “If I change three settings at once, can I explain which one caused the difference?” Raccogli una risposta. Non introdurre formule di area efficace o sensibilità.</p>
+<p>Chiedi al pubblico: “If I only show you a moving 3D picture, what information is still missing?” Aiuta a far emergere dati, tempo, modello e scopo. Evita dettagli del rivelatore.</p>
 </div>
 </section>
 </section>
@@ -534,7 +537,7 @@
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">A virtual instrument as software</p>
+        <p class="prev-next-title">What is a Digital Twin?</p>
       </div>
     </a>
     <a class="right-next"
@@ -542,7 +545,7 @@
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Components and interfaces</p>
+        <p class="prev-next-title">What connects the real and digital sides?</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -564,9 +567,10 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-a-complex-system-easier-to-explore">Make a complex system easier to explore</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#controlled-experiments">Controlled experiments</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#three-useful-software-goals">Three useful software goals</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#three-useful-questions">Three useful questions</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-familiar-example">A familiar example</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-picture-a-record-and-a-model-have-different-jobs">A picture, a record and a model have different jobs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#why-this-matters-for-software-engineering">Why this matters for software engineering</a></li>
 </ul>
   </nav></div>
 

@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Tests, versions and evidence &#8212; Crystal Eye · ACME</title>
+    <title>Keep the Digital Twin useful over time &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -37,7 +37,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=e626deb7" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=0e20d418" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -66,8 +66,8 @@
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Design your next experiment" href="next-test.html" />
-    <link rel="prev" title="Detection and localization as software steps" href="detection-localization.html" />
+    <link rel="next" title="Explain the Digital Twin in your own words" href="next-test.html" />
+    <link rel="prev" title="Observed, predicted or chosen?" href="read-results.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -269,24 +269,22 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
-<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why build a digital twin?</a></li>
-<li class="toctree-l1"><a class="reference internal" href="model.html">Components and interfaces</a></li>
-<li class="toctree-l1"><a class="reference internal" href="one-event.html">From an input to a result</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="read-results.html">Read and trace the output</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">From a saved file to a result</a></li>
-<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization as software steps</a></li>
-</ul>
-</details></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Tests, versions and evidence</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Design your next experiment</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">What is a Digital Twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">What does a Digital Twin help us do?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model.html">What connects the real and digital sides?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="one-event.html">The feedback loop</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Explore the Crystal Eye Digital Twin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="read-results.html">Observed, predicted or chosen?</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Keep the Digital Twin useful over time</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Explain the Digital Twin in your own words</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../theory/detector.html">Detector simulation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../theory/background.html">Orbital background</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../theory/response.html">Effective area and response templates</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geant4-reference.html">Prepared detector data (optional)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="detection-localization.html">Detection and localization reference</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Hands-on</span></p>
 <ul class="nav bd-sidenav">
@@ -427,7 +425,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Tests, versions and evidence</h1>
+    <h1>Keep the Digital Twin useful over time</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -437,9 +435,10 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-different-things-at-different-levels">Check different things at different levels</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-versions-with-the-result">Keep versions with the result</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-with-evidence">Update with evidence</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-for-a-reason">Update for a reason</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-the-software-and-the-connection-to-reality">Check the software and the connection to reality</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-update-cycle-needs-people">The update cycle needs people</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-useful-lesson-from-space-software">A useful lesson from space software</a></li>
 </ul>
             </nav>
         </div>
@@ -451,67 +450,57 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="tests-versions-and-evidence">
-<h1>Tests, versions and evidence<a class="headerlink" href="#tests-versions-and-evidence" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="keep-the-digital-twin-useful-over-time">
+<h1>Keep the Digital Twin useful over time<a class="headerlink" href="#keep-the-digital-twin-useful-over-time" title="Link to this heading">#</a></h1>
 <div class="ce-dt-eyebrow docutils container">
 <p>CRYSTAL EYE DIGITAL TWIN / 07</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>Software checks tell us whether the workflow behaves as intended. Measurements tell us whether the model describes the instrument well enough.</p>
+<p>A useful Digital Twin needs care as the system, its data and our understanding change.</p>
 </div>
-<section id="check-different-things-at-different-levels">
-<h2>Check different things at different levels<a class="headerlink" href="#check-different-things-at-different-levels" title="Link to this heading">#</a></h2>
+<section id="update-for-a-reason">
+<h2>Update for a reason<a class="headerlink" href="#update-for-a-reason" title="Link to this heading">#</a></h2>
+<p>A change in a plot is a reason to investigate. It is not, on its own, a reason to rewrite the model. Check the source, timing and context first.</p>
+<p>When a change is justified, keep the old version and record what changed, who reviewed it and how the new version was checked. This lets us understand older results as well as new ones.</p>
+</section>
+<section id="check-the-software-and-the-connection-to-reality">
+<h2>Check the software and the connection to reality<a class="headerlink" href="#check-the-software-and-the-connection-to-reality" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
-<tr class="row-odd"><th class="head text-left"><p>Check</p></th>
-<th class="head text-left"><p>A simple example</p></th>
-<th class="head text-left"><p>What it establishes</p></th>
+<tr class="row-odd"><th class="head text-left"><p>Software question</p></th>
+<th class="head text-left"><p>System question</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td class="text-left"><p><strong>Input check</strong></p></td>
-<td class="text-left"><p>Units, coordinate frame and required fields are clear</p></td>
-<td class="text-left"><p>Components interpret the input consistently</p></td>
+<tr class="row-even"><td class="text-left"><p>Are we reading the intended data?</p></td>
+<td class="text-left"><p>Do the observations describe the intended system?</p></td>
 </tr>
-<tr class="row-odd"><td class="text-left"><p><strong>Data check</strong></p></td>
-<td class="text-left"><p>IDs match and file contents match their recorded checksums</p></td>
-<td class="text-left"><p>We are reading the intended records</p></td>
+<tr class="row-odd"><td class="text-left"><p>Do components agree on field meanings?</p></td>
+<td class="text-left"><p>Are the model assumptions appropriate?</p></td>
 </tr>
-<tr class="row-even"><td class="text-left"><p><strong>Workflow check</strong></p></td>
-<td class="text-left"><p>The chosen input reaches the expected analysis and view</p></td>
-<td class="text-left"><p>The parts work together for this test</p></td>
+<tr class="row-even"><td class="text-left"><p>Does the update reach the right view?</p></td>
+<td class="text-left"><p>Does the updated understanding fit independent evidence?</p></td>
 </tr>
-<tr class="row-odd"><td class="text-left"><p><strong>Regression check</strong></p></td>
-<td class="text-left"><p>Compare a known case before and after a code change</p></td>
-<td class="text-left"><p>A previously checked behaviour has not changed unexpectedly</p></td>
-</tr>
-<tr class="row-even"><td class="text-left"><p><strong>Measurement comparison</strong></p></td>
-<td class="text-left"><p>Compare the same quantity under recorded conditions</p></td>
-<td class="text-left"><p>Evidence about how well the model represents the instrument</p></td>
+<tr class="row-odd"><td class="text-left"><p>Can we repeat a known test?</p></td>
+<td class="text-left"><p>Does it remain useful under other relevant conditions?</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Passing a software test does not, by itself, validate the physics. A comparison with measurements also needs domain expertise and a clear purpose.</p>
+<p>These questions need software expertise and domain expertise working together. A test that passes does not prove that every model assumption is right.</p>
 </section>
-<section id="keep-versions-with-the-result">
-<h2>Keep versions with the result<a class="headerlink" href="#keep-versions-with-the-result" title="Link to this heading">#</a></h2>
-<p>Keep software version, input data, settings and outputs together. A checksum is a file fingerprint: it helps us check that the file has not changed. It does not prove that the file describes the real detector correctly.</p>
-<p>For random calculations, record the seed when available and keep the software and run conditions. Repeating a test under those conditions is useful; it does not replace checking whether the starting assumptions were right.</p>
+<section id="the-update-cycle-needs-people">
+<h2>The update cycle needs people<a class="headerlink" href="#the-update-cycle-needs-people" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/feedback-loop-mobile.svg"><img src="../_static/digital-twin/feedback-loop.svg" alt="Measurements connect a real system to its digital twin. People compare and review results, check model updates, and may approve actions for the real system."></picture><p class="ce-dt-caption">Conceptual feedback loop. Solid arrows show information and review; the dashed return path represents a possible approved action, not automatic hardware control.</p></div>
+<p>Review can lead to better data, a revised model or a decision about the real system. Keep those outcomes explicit. An application should not silently turn an uncertain explanation into an accepted change.</p>
 </section>
-<section id="update-with-evidence">
-<h2>Update with evidence<a class="headerlink" href="#update-with-evidence" title="Link to this heading">#</a></h2>
-<figure class="align-default" id="id1">
-<img alt="A proposed workflow from a real detector and measurements to comparison and a checked model update" src="../_images/model-checking.png" />
-<figcaption>
-<p><span class="caption-number">Fig. 47 </span><span class="caption-text">A workflow to build and test. It does not show an implemented automatic connection to hardware.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
-</figcaption>
-</figure>
-<p>If measurements reveal a difference, investigate it before changing a parameter. Record the change and its reason. Check the updated model with another sample or another set of conditions, and keep the earlier version available for older results.</p>
-<p>The current lesson demonstrates a browser scenario and a separate prepared-data workflow. It does not establish a live detector connection or automatic calibration updates.</p>
+<section id="a-useful-lesson-from-space-software">
+<h2>A useful lesson from space software<a class="headerlink" href="#a-useful-lesson-from-space-software" title="Link to this heading">#</a></h2>
+<p>NASA’s <a class="reference external" href="https://www.nasa.gov/jstar-digital-twins/">JSTAR Digital Twins</a> uses software representations to support testing spacecraft systems before relying on physical hardware. It is an example of a software-engineering use of Digital Twins; it is not evidence that Crystal Eye has the same implementation.</p>
+<p>Our focus is the same practical habit: make the system understandable, make the evidence traceable, and check a change before trusting it.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Indicazione per il relatore</p>
-<p>Spiega la differenza tra un test del software e una validazione del modello. Usa “checksum” come impronta del file. Mostra il ciclo di confronto e aggiornamento senza entrare nelle formule di calibrazione.</p>
+<p>Spiega cosa fa l’informatico: identità dei dati, interfacce chiare, versioni, test e tracciabilità. Spiega cosa si verifica con gli esperti del dominio: se il modello descrive bene lo strumento. Non occorrono nozioni specialistiche di fisica.</p>
 </div>
 </section>
 </section>
@@ -547,12 +536,12 @@
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="detection-localization.html"
+       href="read-results.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Detection and localization as software steps</p>
+        <p class="prev-next-title">Observed, predicted or chosen?</p>
       </div>
     </a>
     <a class="right-next"
@@ -560,7 +549,7 @@
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Design your next experiment</p>
+        <p class="prev-next-title">Explain the Digital Twin in your own words</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -582,9 +571,10 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-different-things-at-different-levels">Check different things at different levels</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-versions-with-the-result">Keep versions with the result</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-with-evidence">Update with evidence</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-for-a-reason">Update for a reason</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-the-software-and-the-connection-to-reality">Check the software and the connection to reality</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-update-cycle-needs-people">The update cycle needs people</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-useful-lesson-from-space-software">A useful lesson from space software</a></li>
 </ul>
   </nav></div>
 

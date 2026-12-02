@@ -1,47 +1,40 @@
-# Components and interfaces
+# What connects the real and digital sides?
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 03
 :::
 
 :::{container} ce-page-lead
-Give each part a clear job. Make the information passed between parts explicit.
+The connection needs an identifiable system, meaningful data and a model suited to the question.
 :::
 
-## Read the application through four responsibilities
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/twin-layers-mobile.svg"><img src="../_static/digital-twin/twin-layers.svg" alt="Three connected responsibilities: identify the system, maintain its digital state, and support understanding and decisions."></picture><p class="ce-dt-caption">The Digital Twin brings identity, data, models and decisions together. The display is one way to explore this information.</p></div>
 
-:::{figure} figures/software-flow.svg
-:alt: Configuration passes inputs to a model, analysis processes the result, and the interface displays it
+## Give the system an identity
 
-A simple way to explain the flow of information through the application.
-:::
+The digital representation must tell us which system or configuration it refers to. A result for one instrument version should not silently be presented as a result for another.
 
-| Responsibility | Its job | What to keep clear |
-| :--- | :--- | :--- |
-| **Configuration** | Choose the scenario and inputs | Accepted values, units and defaults |
-| **Model** | Produce the modelled response | Which version and data are used |
-| **Analysis** | Turn the response into results | Which inputs each result needs |
-| **Interface** | Show state, controls and results | What the user can change and what each view means |
+In the room example, a reading from Room B must not update the representation of Room A. The same software issue appears whenever several devices or configurations share similar data.
 
-These are logical responsibilities. They do not imply that each one is a separate service.
+## Carry meaning with the data
 
-## An interface is an agreement
+| Keep with a value | Why it matters |
+| :--- | :--- |
+| **System or source** | Identify where it belongs |
+| **Time** | Know when it was observed or produced |
+| **Meaning** | Know what the value describes |
+| **Origin** | Distinguish an observation, a model output and a user setting |
+| **Version** | Identify the software or model behind the result |
 
-An interface is not only a button. It is also an agreement between two parts of the program: what information is provided, what it means and what comes back.
+Data may arrive from sensors, stored measurements or a replay. Those sources should be labelled clearly rather than presented as equivalent.
 
-A direction needs a coordinate frame. A time needs a unit and a reference. A count needs a time bin. If two components interpret the same field differently, the application may run and still show a misleading result.
+## Connect software through clear interfaces
 
-## Keep the display separate from the calculation
+One part collects or reads data. Another maintains the digital state. Models produce expected behaviour, and views help people inspect the result. These are logical responsibilities, not a claim that the application uses separate deployed services.
 
-A chart presents a result; its appearance does not explain how that result was calculated. When reading the demo, ask which data feed each plot and which calculation produced each value.
-
-The browser, the workshop template notebook and the prepared Geant4 notebook use different processing paths. Shared scientific context does not make their outputs interchangeable.
-
-## Make changes easier to review
-
-Clear responsibilities let us ask focused questions. Did a change affect the input settings, the model, the analysis or only the display? Review and test that part, then check its connection to the rest of the workflow.
+The software agreement between parts must make field meanings and missing information clear. Otherwise, a correct calculation can be attached to the wrong system, time or context.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Indica i quattro blocchi da sinistra a destra. Spiega “interface” come accordo sui dati, non soltanto come interfaccia grafica. Non presentare lo schema come un’architettura a microservizi già implementata.
+Indica sistema, dati e modello sull’immagine. Spiega “state” come “what the software currently knows about the system”. Un esempio semplice è un dato della stanza sbagliata, non una formula fisica.
 :::

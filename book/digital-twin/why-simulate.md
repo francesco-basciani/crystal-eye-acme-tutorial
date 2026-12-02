@@ -1,36 +1,40 @@
-# Why build a digital twin?
+# What does a Digital Twin help us do?
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 02
 :::
 
 :::{container} ce-page-lead
-A virtual instrument gives us a place to try scenarios, inspect results and ask better questions before comparing with the real system.
+Understand what is happening, explore what could happen and make better-informed decisions.
 :::
 
-## Make a complex system easier to explore
+## Three useful questions
 
-A detector involves geometry, position, background, a source and several analysis steps. An interactive application brings these elements into one place. A learner can change an input and see which outputs respond.
-
-For this introduction, think of the digital-twin idea as a useful link between a model and a real system. The application shown here uses orbital replay and simulated responses. It does not demonstrate a live hardware connection or automatic updates from detector data.
-
-## Controlled experiments
-
-If we change several settings at once, it becomes hard to explain the result. A better experiment changes one setting and records the others.
-
-In our demo, we keep burst direction and duration fixed and change its intensity. We first make a prediction, then inspect the count plots and direction estimate separately.
-
-## Three useful software goals
-
-| Goal | What it means for a learner |
+| Question | What the Digital Twin can help us do |
 | :--- | :--- |
-| **Understand the state** | Know which settings and scenario are currently active |
-| **Trace the result** | Connect a displayed value to its inputs and processing |
-| **Repeat the experiment** | Keep the versions, data and settings needed to run it again |
+| **What is happening?** | Bring the current information about a system together |
+| **What could happen?** | Explore a scenario using a model |
+| **What should we check or change?** | Use the result as evidence for a decision |
 
-A clear picture helps communication. A clear record helps us investigate mistakes. Neither replaces a comparison with real measurements.
+The question comes first. We do not need to model every detail of a system to answer one useful question.
+
+## A familiar example
+
+In our room example, the observed conditions change. We want to know whether the change fits what we expected. We check the observations, consider the door and the people in the room, and review the model's assumptions.
+
+This is an illustrative story, not a result from a deployed application. Its purpose is to make the reasoning visible without specialist vocabulary.
+
+## A picture, a record and a model have different jobs
+
+A picture shows appearance or position. A record tells us what was reported and when. A model helps us reason about behaviour. A Digital Twin workflow brings these roles together for a particular purpose.
+
+A moving 3D scene alone does not establish a connection to current measurements. The questions to ask are: **which system, which data, which model, and which decision?**
+
+## Why this matters for software engineering
+
+People must be able to follow a result back to its inputs. They also need to know when information is old or a model has changed. Clear data handling and version records make the explanation useful beyond a single demonstration.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Chiedi: “If I change three settings at once, can I explain which one caused the difference?” Raccogli una risposta. Non introdurre formule di area efficace o sensibilità.
+Chiedi al pubblico: “If I only show you a moving 3D picture, what information is still missing?” Aiuta a far emergere dati, tempo, modello e scopo. Evita dettagli del rivelatore.
 :::

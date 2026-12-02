@@ -1,47 +1,38 @@
-# From an input to a result
+# The feedback loop
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 04
 :::
 
 :::{container} ce-page-lead
-Follow one piece of information through the software. Keep its meaning and identity along the way.
+Feedback means using new information to check our understanding and decide whether something needs to change.
 :::
 
-## Follow one browser scenario
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/feedback-loop-mobile.svg"><img src="../_static/digital-twin/feedback-loop.svg" alt="Measurements connect a real system to its digital twin. People compare and review results, check model updates, and may approve actions for the real system."></picture><p class="ce-dt-caption">Conceptual feedback loop. Solid arrows show information and review; the dashed return path represents a possible approved action, not automatic hardware control.</p></div>
 
-1. The user chooses burst settings.
-2. The application uses those settings in the selected scenario.
-3. The modelled response feeds the count view and the direction analysis.
-4. The interface displays their results.
-5. We record the settings and outputs before trying another scenario.
+## Follow one complete cycle
 
-The count view and the direction estimate answer different questions and use different inputs. We will inspect that distinction during the demo.
+1. **Observe.** Collect information about the system and its context.
+2. **Represent.** Bring the relevant information into the digital representation.
+3. **Compare.** Look at the observations beside what the model expected for matching conditions.
+4. **Review.** Investigate a difference before choosing a cause.
+5. **Update and check.** If a change is justified, record it and check the new version.
 
-## State is part of the experiment
+The next observations help us check whether the revised understanding remains useful. The cycle is about learning from evidence; it does not mean changing a parameter every time a value moves.
 
-**State** means the information that describes what the application is doing now: current scenario, time, settings and selected view.
+## Feedback can lead to different changes
 
-If we look at a plot from one trial and settings from another, we can tell the wrong story even when both were computed correctly. Before comparing runs, check that each result belongs to the intended input.
+A review might lead to a model update, better data collection, or a recommendation about the real system. A person may approve an action, then observe what happened afterwards. An update to the digital model and an action on the physical system are different decisions.
 
-## Identity also matters in saved data
+In this teaching workflow, neither is an unexplained automatic command. The diagram shows a conceptual cycle, not an already-connected control system.
 
-In the optional Geant4 example, each event has an ID. The ID lets us connect records that belong to the same event. Energy deposits from different events must not be mixed.
+## A room example
 
-The exported CSV files have four named columns: event ID, incoming energy, upper deposit and lower deposit. Their units are recorded with the data. This is a small example of a **data contract**: field names, meaning, units and identity.
+The room behaves differently from what the model expected. Perhaps the door state changed. Perhaps the data are old. Perhaps a sensor has a problem. First check the evidence. Then decide whether to correct the input, improve the model or take an action in the room.
 
-## A short record is better than memory
-
-| Keep | Why it helps |
-| :--- | :--- |
-| Scenario and settings | Explain what was requested |
-| Software and data versions | Identify what produced the result |
-| Output or a labelled capture | Preserve what was observed |
-| Notes about limits or failures | Help someone else interpret the result |
-
-Only record a random seed when the workflow provides one. The prepared Geant4 runs have recorded seeds; the browser controls used in this demo do not provide the same replay guarantee.
+Human review and the distinction between model problems and data problems are central to [NIST's human-centred update framework](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651).
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Nel simulatore indica impostazioni, stato e risultati. Se apri il notebook facoltativo, mostra l’ID evento come esempio di tracciabilità. Non spiegare le quattro tabelle ROOT come se fossero l’archivio del browser.
+Questa è la figura centrale del tuo intervento. Percorri le frecce lentamente: observe, represent, compare, review, update. Poi indica la freccia tratteggiata: un’azione sul sistema reale richiede una decisione, non è un collegamento automatico già dimostrato in Crystal Eye.
 :::

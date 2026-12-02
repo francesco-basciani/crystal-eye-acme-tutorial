@@ -1,47 +1,54 @@
-# Run a controlled scenario
+# Explore the Crystal Eye Digital Twin
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 05
 :::
 
 :::{container} ce-page-lead
-Use the interface to change one input, observe the output and record what happened.
+Use Crystal Eye as a concrete example of a digital representation, its context and the information we can inspect.
 :::
 
-## Make a prediction
+## Start with the instrument and its context
 
-Keep direction, duration and the other burst settings fixed. Change only intensity between two trials. Predict what might change in the count view and in the direction estimate.
+Crystal Eye is an instrument concept for observing signals from the sky. For this introduction, you only need to recognise the instrument, its position and the information displayed around it.
 
-<a class="ce-dt-launch" href="https://francesco-basciani.github.io/crystal-eye-simulator/" target="_blank" rel="noopener">Open the simulator in a full tab ↗</a>
+:::{figure} ../figures/detector-geometry.png
+:alt: Reference image of the segmented Crystal Eye instrument concept
+:width: 70%
 
-## Run the demo
+Crystal Eye instrument concept from the supplied workshop material. This reference image does not show an operational instrument connected to the demonstration.
+:::
 
-1. Select **Start simulation**. In **Adaptive Background Analysis**, select **Simulation** and watch a few bins before injecting a burst.
-2. In the burst controls, set a direction and intensity, then select **Generate burst**. Watch how the count view changes.
-3. Open **Burst Direction Reconstruction**. Compare the estimated direction with the injected direction, using the reported angular separation.
-4. Let the burst finish. Change only intensity and repeat. Record the count excess and direction result separately.
+## What the demonstration shows
 
-This is a controlled comparison, not a guarantee of identical replay. Background fluctuations and the active scenario can also affect what you see. Record the context rather than attributing every difference to the edited setting.
+The Crystal Eye Digital Twin demonstration lets us explore an orbital scene, modelled responses and example events through linked views. It uses replayed context and modelled data; a live connection to detector measurements is not demonstrated here.
+
+<a class="ce-dt-launch" href="https://francesco-basciani.github.io/crystal-eye-simulator/" target="_blank" rel="noopener">Open the Crystal Eye Digital Twin ↗</a>
+
+## A guided tour, without physics calculations
+
+1. **Find the instrument.** Point out its position and the surrounding scene.
+2. **Start the time progression.** Observe how the scene and displayed information change. The existing start control is labelled **Start simulation**.
+3. **Find the inputs and outputs.** Point to a setting and then the view that helps you inspect its effect.
+4. **Introduce one example event.** Use **Generate burst** to add a brief example signal. You do not need to explain its physical units.
+5. **Compare the views.** Ask what each view tells us and where its information comes from.
+
+The goal is to explain the Digital Twin workflow. We are not measuring instrument performance or changing a hardware configuration during this tour.
 
 :::{admonition} Cosa mostrare durante la demo
 :class: dropdown
-Mostra prima i controlli e lo stato attivo. Avvia la simulazione, lascia osservare il fondo e poi genera il burst. Passa dal grafico alla ricostruzione dicendo quale parte del software stai osservando. Non aprire formule o log tecnici.
+Apri la dimostrazione in una scheda intera. Mostra scena, avanzamento del tempo, un controllo e il risultato visibile. Chiama lo strumento “Crystal Eye Digital Twin”. “Start simulation” è soltanto l’etichetta del pulsante da riconoscere, non il nome della tua lezione. Non parlare di energie o unità che non servono a questa spiegazione.
 :::
 
 <div class="ce-simulator-embed">
-  <iframe src="https://francesco-basciani.github.io/crystal-eye-simulator/" title="Interactive Crystal Eye orbital and burst simulator" loading="lazy" allowfullscreen></iframe>
+  <iframe src="https://francesco-basciani.github.io/crystal-eye-simulator/" title="Crystal Eye Digital Twin demonstration" loading="lazy" allowfullscreen></iframe>
 </div>
 
-## Keep a trial record
+## Connect the tour to the feedback picture
 
-| Trial | Settings kept fixed | Setting changed | Output observed |
-| :--- | :--- | :--- | :--- |
-| First | Direction, duration and other chosen inputs | Initial intensity | Count view and direction result |
-| Second | Record the same chosen inputs | New intensity | Compare the two results separately |
-
-The public browser demo uses a noisy aggregate count stream for detection and expected pixel responses at a selected frame for its centroid direction estimate. The [software steps](detection-localization.md) explain this distinction without equations.
+Which information can we inspect here? What would be needed to compare it with real observations? Use these questions to connect the demonstration to the [feedback loop](one-event.md), without suggesting that the full loop is already connected to hardware.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Se la pagina non si carica, continua sullo schema dei componenti e descrivi i passaggi. Puoi usare il notebook dei dati preparati come esempio separato di lettura e controllo dei file, dichiarandolo esplicitamente.
+Se la dimostrazione non si apre, usa la figura dello strumento e torna al feedback loop. Puoi spiegare rappresentazione, dati e aggiornamenti senza avviare alcuna elaborazione scientifica.
 :::

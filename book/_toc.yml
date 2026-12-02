@@ -52,9 +52,6 @@ parts:
       - file: digital-twin/one-event
       - file: digital-twin/simulator
       - file: digital-twin/read-results
-        sections:
-          - file: digital-twin/geant4-reference
-          - file: digital-twin/detection-localization
       - file: digital-twin/validation
       - file: digital-twin/next-test
   - caption: Workshop reference
@@ -62,6 +59,10 @@ parts:
       - file: theory/detector
       - file: theory/background
       - file: theory/response
+      - file: digital-twin/geant4-reference
+        title: Prepared detector data (optional)
+      - file: digital-twin/detection-localization
+        title: Detection and localization reference
   - caption: Hands-on
     chapters:
       - file: hands-on

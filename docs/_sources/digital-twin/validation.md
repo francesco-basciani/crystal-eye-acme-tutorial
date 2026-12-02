@@ -1,44 +1,43 @@
-# Tests, versions and evidence
+# Keep the Digital Twin useful over time
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 07
 :::
 
 :::{container} ce-page-lead
-Software checks tell us whether the workflow behaves as intended. Measurements tell us whether the model describes the instrument well enough.
+A useful Digital Twin needs care as the system, its data and our understanding change.
 :::
 
-## Check different things at different levels
+## Update for a reason
 
-| Check | A simple example | What it establishes |
-| :--- | :--- | :--- |
-| **Input check** | Units, coordinate frame and required fields are clear | Components interpret the input consistently |
-| **Data check** | IDs match and file contents match their recorded checksums | We are reading the intended records |
-| **Workflow check** | The chosen input reaches the expected analysis and view | The parts work together for this test |
-| **Regression check** | Compare a known case before and after a code change | A previously checked behaviour has not changed unexpectedly |
-| **Measurement comparison** | Compare the same quantity under recorded conditions | Evidence about how well the model represents the instrument |
+A change in a plot is a reason to investigate. It is not, on its own, a reason to rewrite the model. Check the source, timing and context first.
 
-Passing a software test does not, by itself, validate the physics. A comparison with measurements also needs domain expertise and a clear purpose.
+When a change is justified, keep the old version and record what changed, who reviewed it and how the new version was checked. This lets us understand older results as well as new ones.
 
-## Keep versions with the result
+## Check the software and the connection to reality
 
-Keep software version, input data, settings and outputs together. A checksum is a file fingerprint: it helps us check that the file has not changed. It does not prove that the file describes the real detector correctly.
+| Software question | System question |
+| :--- | :--- |
+| Are we reading the intended data? | Do the observations describe the intended system? |
+| Do components agree on field meanings? | Are the model assumptions appropriate? |
+| Does the update reach the right view? | Does the updated understanding fit independent evidence? |
+| Can we repeat a known test? | Does it remain useful under other relevant conditions? |
 
-For random calculations, record the seed when available and keep the software and run conditions. Repeating a test under those conditions is useful; it does not replace checking whether the starting assumptions were right.
+These questions need software expertise and domain expertise working together. A test that passes does not prove that every model assumption is right.
 
-## Update with evidence
+## The update cycle needs people
 
-:::{figure} figures/model-checking.png
-:alt: A proposed workflow from a real detector and measurements to comparison and a checked model update
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/feedback-loop-mobile.svg"><img src="../_static/digital-twin/feedback-loop.svg" alt="Measurements connect a real system to its digital twin. People compare and review results, check model updates, and may approve actions for the real system."></picture><p class="ce-dt-caption">Conceptual feedback loop. Solid arrows show information and review; the dashed return path represents a possible approved action, not automatic hardware control.</p></div>
 
-A workflow to build and test. It does not show an implemented automatic connection to hardware.
-:::
+Review can lead to better data, a revised model or a decision about the real system. Keep those outcomes explicit. An application should not silently turn an uncertain explanation into an accepted change.
 
-If measurements reveal a difference, investigate it before changing a parameter. Record the change and its reason. Check the updated model with another sample or another set of conditions, and keep the earlier version available for older results.
+## A useful lesson from space software
 
-The current lesson demonstrates a browser scenario and a separate prepared-data workflow. It does not establish a live detector connection or automatic calibration updates.
+NASA's [JSTAR Digital Twins](https://www.nasa.gov/jstar-digital-twins/) uses software representations to support testing spacecraft systems before relying on physical hardware. It is an example of a software-engineering use of Digital Twins; it is not evidence that Crystal Eye has the same implementation.
+
+Our focus is the same practical habit: make the system understandable, make the evidence traceable, and check a change before trusting it.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Spiega la differenza tra un test del software e una validazione del modello. Usa “checksum” come impronta del file. Mostra il ciclo di confronto e aggiornamento senza entrare nelle formule di calibrazione.
+Spiega cosa fa l’informatico: identità dei dati, interfacce chiare, versioni, test e tracciabilità. Spiega cosa si verifica con gli esperti del dominio: se il modello descrive bene lo strumento. Non occorrono nozioni specialistiche di fisica.
 :::

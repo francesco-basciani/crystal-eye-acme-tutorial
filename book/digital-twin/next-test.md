@@ -1,39 +1,47 @@
-# Design your next experiment
+# Explain the Digital Twin in your own words
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 08
 :::
 
 :::{container} ce-page-lead
-Turn one question into a test that someone else can understand and repeat.
+Real system. Digital representation. Data. Comparison. Reviewed updates.
 :::
 
-## Write a small test plan
+## A short explanation you can say aloud
 
-1. State the question in one sentence.
-2. Choose one input to change and record the other settings.
-3. Predict which output should respond.
-4. Run the scenario and record the result.
-5. Explain the difference, including what the test cannot establish.
-6. List the versions and data needed to repeat the workflow.
+> “We build a digital representation of a system so that we can understand it and explore questions about it. Data tell us what has been observed. Models help us examine what we expect. We compare the two, review differences and decide whether an update is needed.”
 
-Try this with the [browser simulator](simulator.md). For a file-based example, use the [prepared-data notebook](geant4-reference.ipynb) and trace how a selected dataset becomes a plot.
+## Explain the picture
 
-## Questions for a software review
+Use the [feedback loop](one-event.md) and describe the arrows to someone who has never heard of a Digital Twin. Start with the real system. Explain where the data come from, what the digital side adds, and who reviews a change.
 
-- Can we tell which input produced this result?
-- Are field meanings and units clear between components?
-- Can we separate a display issue from a data or model issue?
-- Which checks would detect an unintended change?
-- What would we need before connecting this workflow to a real instrument?
+## A small group exercise
 
-## What the lesson has shown
+Choose a familiar system: a room, a lift or a piece of laboratory equipment.
 
-The model is one part of the system. Configuration, data handling, analysis, the interface and version records make the model usable and its results explainable.
+1. Identify the specific system you want to represent.
+2. Choose one question the digital representation should help answer.
+3. Name the observations you would need.
+4. Explain what you would compare with a model's expectation.
+5. Describe who reviews a difference and checks an update.
 
-The [workshop Python notebook](../notebook/Crystal-Eye-ACME-Python.ipynb) provides the separate scientific hands-on work on burst generation, detection and template-based localization.
+No equations are needed. A clear drawing and a clear explanation are enough for this exercise.
+
+## Return to Crystal Eye
+
+The demonstration makes the instrument's digital representation and modelled behaviour visible. The feedback picture explains the wider connection to observations, review and updates. Keep clear which parts are demonstrated and which connections would still need to be implemented and checked.
+
+:::{admonition} Further reading for preparation
+:class: dropdown
+- [NIST IR 8356: representations, state and trust](https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8356.pdf).
+- [Denno and Kibira: human-centred model updates](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651).
+- [NASA JSTAR: Digital Twins for software testing](https://www.nasa.gov/jstar-digital-twins/).
+
+These sources support the teaching context. The lesson does not adopt a formal standard definition or claim that all described connections are implemented in Crystal Eye.
+:::
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Chiudi sullo schema software, non su una formula. Riprendi input, componenti, dati, risultati e test. Invita a proporre un piccolo esperimento ripetibile, poi lascia spazio alle domande.
+Chiudi sulla figura del feedback loop e sulla spiegazione breve in inglese. Chiedi al pubblico di raccontare una freccia con parole proprie. La tua parte riguarda il concetto e il software: non devi spiegare formule o energie del rivelatore.
 :::

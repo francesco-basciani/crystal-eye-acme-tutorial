@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>From an input to a result &#8212; Crystal Eye · ACME</title>
+    <title>The feedback loop &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -37,7 +37,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=e626deb7" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=0e20d418" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -66,8 +66,8 @@
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Run a controlled scenario" href="simulator.html" />
-    <link rel="prev" title="Components and interfaces" href="model.html" />
+    <link rel="next" title="Explore the Crystal Eye Digital Twin" href="simulator.html" />
+    <link rel="prev" title="What connects the real and digital sides?" href="model.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -269,24 +269,22 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
-<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why build a digital twin?</a></li>
-<li class="toctree-l1"><a class="reference internal" href="model.html">Components and interfaces</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">From an input to a result</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="read-results.html">Read and trace the output</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">From a saved file to a result</a></li>
-<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization as software steps</a></li>
-</ul>
-</details></li>
-<li class="toctree-l1"><a class="reference internal" href="validation.html">Tests, versions and evidence</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Design your next experiment</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">What is a Digital Twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">What does a Digital Twin help us do?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model.html">What connects the real and digital sides?</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">The feedback loop</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Explore the Crystal Eye Digital Twin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="read-results.html">Observed, predicted or chosen?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation.html">Keep the Digital Twin useful over time</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Explain the Digital Twin in your own words</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../theory/detector.html">Detector simulation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../theory/background.html">Orbital background</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../theory/response.html">Effective area and response templates</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geant4-reference.html">Prepared detector data (optional)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="detection-localization.html">Detection and localization reference</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Hands-on</span></p>
 <ul class="nav bd-sidenav">
@@ -427,7 +425,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>From an input to a result</h1>
+    <h1>The feedback loop</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -437,10 +435,9 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-one-browser-scenario">Follow one browser scenario</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#state-is-part-of-the-experiment">State is part of the experiment</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#identity-also-matters-in-saved-data">Identity also matters in saved data</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-short-record-is-better-than-memory">A short record is better than memory</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-one-complete-cycle">Follow one complete cycle</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#feedback-can-lead-to-different-changes">Feedback can lead to different changes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-room-example">A room example</a></li>
 </ul>
             </nav>
         </div>
@@ -452,63 +449,38 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="from-an-input-to-a-result">
-<h1>From an input to a result<a class="headerlink" href="#from-an-input-to-a-result" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="the-feedback-loop">
+<h1>The feedback loop<a class="headerlink" href="#the-feedback-loop" title="Link to this heading">#</a></h1>
 <div class="ce-dt-eyebrow docutils container">
 <p>CRYSTAL EYE DIGITAL TWIN / 04</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>Follow one piece of information through the software. Keep its meaning and identity along the way.</p>
+<p>Feedback means using new information to check our understanding and decide whether something needs to change.</p>
 </div>
-<section id="follow-one-browser-scenario">
-<h2>Follow one browser scenario<a class="headerlink" href="#follow-one-browser-scenario" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/feedback-loop-mobile.svg"><img src="../_static/digital-twin/feedback-loop.svg" alt="Measurements connect a real system to its digital twin. People compare and review results, check model updates, and may approve actions for the real system."></picture><p class="ce-dt-caption">Conceptual feedback loop. Solid arrows show information and review; the dashed return path represents a possible approved action, not automatic hardware control.</p></div>
+<section id="follow-one-complete-cycle">
+<h2>Follow one complete cycle<a class="headerlink" href="#follow-one-complete-cycle" title="Link to this heading">#</a></h2>
 <ol class="arabic simple">
-<li><p>The user chooses burst settings.</p></li>
-<li><p>The application uses those settings in the selected scenario.</p></li>
-<li><p>The modelled response feeds the count view and the direction analysis.</p></li>
-<li><p>The interface displays their results.</p></li>
-<li><p>We record the settings and outputs before trying another scenario.</p></li>
+<li><p><strong>Observe.</strong> Collect information about the system and its context.</p></li>
+<li><p><strong>Represent.</strong> Bring the relevant information into the digital representation.</p></li>
+<li><p><strong>Compare.</strong> Look at the observations beside what the model expected for matching conditions.</p></li>
+<li><p><strong>Review.</strong> Investigate a difference before choosing a cause.</p></li>
+<li><p><strong>Update and check.</strong> If a change is justified, record it and check the new version.</p></li>
 </ol>
-<p>The count view and the direction estimate answer different questions and use different inputs. We will inspect that distinction during the demo.</p>
+<p>The next observations help us check whether the revised understanding remains useful. The cycle is about learning from evidence; it does not mean changing a parameter every time a value moves.</p>
 </section>
-<section id="state-is-part-of-the-experiment">
-<h2>State is part of the experiment<a class="headerlink" href="#state-is-part-of-the-experiment" title="Link to this heading">#</a></h2>
-<p><strong>State</strong> means the information that describes what the application is doing now: current scenario, time, settings and selected view.</p>
-<p>If we look at a plot from one trial and settings from another, we can tell the wrong story even when both were computed correctly. Before comparing runs, check that each result belongs to the intended input.</p>
+<section id="feedback-can-lead-to-different-changes">
+<h2>Feedback can lead to different changes<a class="headerlink" href="#feedback-can-lead-to-different-changes" title="Link to this heading">#</a></h2>
+<p>A review might lead to a model update, better data collection, or a recommendation about the real system. A person may approve an action, then observe what happened afterwards. An update to the digital model and an action on the physical system are different decisions.</p>
+<p>In this teaching workflow, neither is an unexplained automatic command. The diagram shows a conceptual cycle, not an already-connected control system.</p>
 </section>
-<section id="identity-also-matters-in-saved-data">
-<h2>Identity also matters in saved data<a class="headerlink" href="#identity-also-matters-in-saved-data" title="Link to this heading">#</a></h2>
-<p>In the optional Geant4 example, each event has an ID. The ID lets us connect records that belong to the same event. Energy deposits from different events must not be mixed.</p>
-<p>The exported CSV files have four named columns: event ID, incoming energy, upper deposit and lower deposit. Their units are recorded with the data. This is a small example of a <strong>data contract</strong>: field names, meaning, units and identity.</p>
-</section>
-<section id="a-short-record-is-better-than-memory">
-<h2>A short record is better than memory<a class="headerlink" href="#a-short-record-is-better-than-memory" title="Link to this heading">#</a></h2>
-<div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head text-left"><p>Keep</p></th>
-<th class="head text-left"><p>Why it helps</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td class="text-left"><p>Scenario and settings</p></td>
-<td class="text-left"><p>Explain what was requested</p></td>
-</tr>
-<tr class="row-odd"><td class="text-left"><p>Software and data versions</p></td>
-<td class="text-left"><p>Identify what produced the result</p></td>
-</tr>
-<tr class="row-even"><td class="text-left"><p>Output or a labelled capture</p></td>
-<td class="text-left"><p>Preserve what was observed</p></td>
-</tr>
-<tr class="row-odd"><td class="text-left"><p>Notes about limits or failures</p></td>
-<td class="text-left"><p>Help someone else interpret the result</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<p>Only record a random seed when the workflow provides one. The prepared Geant4 runs have recorded seeds; the browser controls used in this demo do not provide the same replay guarantee.</p>
+<section id="a-room-example">
+<h2>A room example<a class="headerlink" href="#a-room-example" title="Link to this heading">#</a></h2>
+<p>The room behaves differently from what the model expected. Perhaps the door state changed. Perhaps the data are old. Perhaps a sensor has a problem. First check the evidence. Then decide whether to correct the input, improve the model or take an action in the room.</p>
+<p>Human review and the distinction between model problems and data problems are central to <a class="reference external" href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651">NIST’s human-centred update framework</a>.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Indicazione per il relatore</p>
-<p>Nel simulatore indica impostazioni, stato e risultati. Se apri il notebook facoltativo, mostra l’ID evento come esempio di tracciabilità. Non spiegare le quattro tabelle ROOT come se fossero l’archivio del browser.</p>
+<p>Questa è la figura centrale del tuo intervento. Percorri le frecce lentamente: observe, represent, compare, review, update. Poi indica la freccia tratteggiata: un’azione sul sistema reale richiede una decisione, non è un collegamento automatico già dimostrato in Crystal Eye.</p>
 </div>
 </section>
 </section>
@@ -549,7 +521,7 @@
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Components and interfaces</p>
+        <p class="prev-next-title">What connects the real and digital sides?</p>
       </div>
     </a>
     <a class="right-next"
@@ -557,7 +529,7 @@
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Run a controlled scenario</p>
+        <p class="prev-next-title">Explore the Crystal Eye Digital Twin</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -579,10 +551,9 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-one-browser-scenario">Follow one browser scenario</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#state-is-part-of-the-experiment">State is part of the experiment</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#identity-also-matters-in-saved-data">Identity also matters in saved data</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-short-record-is-better-than-memory">A short record is better than memory</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-one-complete-cycle">Follow one complete cycle</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#feedback-can-lead-to-different-changes">Feedback can lead to different changes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-room-example">A room example</a></li>
 </ul>
   </nav></div>
 

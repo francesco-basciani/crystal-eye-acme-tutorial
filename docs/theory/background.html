@@ -37,7 +37,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=e626deb7" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=0e20d418" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -265,24 +265,22 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/overview.html">A virtual instrument as software</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/why-simulate.html">Why build a digital twin?</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/model.html">Components and interfaces</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/one-event.html">From an input to a result</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/simulator.html">Run a controlled scenario</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../digital-twin/read-results.html">Read and trace the output</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../digital-twin/geant4-reference.html">From a saved file to a result</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../digital-twin/detection-localization.html">Detection and localization as software steps</a></li>
-</ul>
-</details></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/validation.html">Tests, versions and evidence</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../digital-twin/next-test.html">Design your next experiment</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/overview.html">What is a Digital Twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/why-simulate.html">What does a Digital Twin help us do?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/model.html">What connects the real and digital sides?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/one-event.html">The feedback loop</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/simulator.html">Explore the Crystal Eye Digital Twin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/read-results.html">Observed, predicted or chosen?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/validation.html">Keep the Digital Twin useful over time</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/next-test.html">Explain the Digital Twin in your own words</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="detector.html">Detector simulation</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Orbital background</a></li>
 <li class="toctree-l1"><a class="reference internal" href="response.html">Effective area and response templates</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/geant4-reference.html">Prepared detector data (optional)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../digital-twin/detection-localization.html">Detection and localization reference</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Hands-on</span></p>
 <ul class="nav bd-sidenav">
@@ -444,26 +442,26 @@
 <figure class="align-default" id="id1">
 <img alt="Energy spectra of the seven background components on logarithmic axes" src="../_images/background-spectra.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 49 </span><span class="caption-text">Input energy and flux spectra for the background components.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 47 </span><span class="caption-text">Input energy and flux spectra for the background components.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <figure class="align-default" id="id2">
 <img alt="Diagram of radiation incidence around the detector dome" src="../_images/background-geometry.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 50 </span><span class="caption-text">Particle incidence geometries used for the background calculation.</span><a class="headerlink" href="#id2" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 48 </span><span class="caption-text">Particle incidence geometries used for the background calculation.</span><a class="headerlink" href="#id2" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <p>The background calculation processes the simulated interactions and the energy–flux spectra. It produces count-rate histograms by energy for each component and their sum, plus the normalized background counts by detector pixel.</p>
 <figure class="align-default" id="id3">
 <img alt="Count rate versus energy for the total background and its components" src="../_images/background-counts.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 51 </span><span class="caption-text">Simulated detector count rates by energy and background component.</span><a class="headerlink" href="#id3" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 49 </span><span class="caption-text">Simulated detector count rates by energy and background component.</span><a class="headerlink" href="#id3" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <figure class="align-default" id="id4">
 <img alt="The background distribution plotted against detector pixel ID" src="../_images/background-by-pixel.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 52 </span><span class="caption-text">Background across the detector pixels.</span><a class="headerlink" href="#id4" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 50 </span><span class="caption-text">Background across the detector pixels.</span><a class="headerlink" href="#id4" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <p>In the <a class="reference internal" href="../notebook/Crystal-Eye-ACME-Python.html"><span class="std std-doc">Python detection exercise</span></a>, watch how the counts fluctuate before the burst. Compare the raw counts with the running 8 s accumulation and its signal-to-noise ratio.</p>
