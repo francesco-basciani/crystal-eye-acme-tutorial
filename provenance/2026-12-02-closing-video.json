@@ -1,0 +1,24 @@
+{
+  "task": "Append user-supplied closing video to the seminar",
+  "date": "2026-12-02",
+  "source": "Crystal-Eye-integrated-ground-EN.mp4, provided by the user",
+  "sha256": "518f10c997eddbf08004c2170f53af3b19771e52158c1891f453cd4db2b68024",
+  "bytes": 2653352,
+  "page": "book/seminar/closing-video.md",
+  "placement": "Last ACME Seminar page, after original slide 29 (Thank You), before the Digital Twin lesson",
+  "handling": "Byte-for-byte copy; no video editing or transcoding. Native HTML video controls, inline playback and a separate-tab link.",
+  "browser_checks": {
+    "duration_seconds": 20.011,
+    "width": 1920,
+    "height": 1080,
+    "viewports": [
+      1280,
+      390
+    ],
+    "metadata_loaded": true,
+    "playback_time_advanced": true,
+    "page_overflow": false
+  },
+  "build": "jupyter-book build book --all -W --keep-going succeeded; source and generated docs synchronized; slide 29 Next links to closing-video.html. Full rebuild is documented to refresh global navigation.",
+  "publication": "Local branch only; existing publication approval remains pending."
+}

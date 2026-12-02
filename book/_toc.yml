@@ -44,6 +44,7 @@ parts:
             title: Onboard neural-network localization
           - file: seminar/slide-28
           - file: seminar/slide-29
+      - file: seminar/closing-video
   - caption: Crystal Eye Digital Twin
     chapters:
       - file: digital-twin/overview

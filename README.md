@@ -18,7 +18,7 @@ Download `allBackground.root`, `allEffArea.root`, `templates5deg.root`, `temEdep
 
 ```sh
 python -m pip install -r requirements-book.txt
-jupyter-book build book -W
+jupyter-book build book --all -W
 python -m http.server 8892 --bind 127.0.0.1 --directory book/_build/html
 ```
 

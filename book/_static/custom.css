@@ -270,3 +270,16 @@ html[data-theme="dark"] {
   line-height: 1.6;
   color: var(--pst-color-text-muted);
 }
+
+/* Final seminar page: preserve the supplied video's native aspect ratio. */
+.ce-closing-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 75vh;
+  margin-block: 1.5rem;
+  border: 1px solid var(--ce-border);
+  border-radius: .65rem;
+  background: #080d13;
+  object-fit: contain;
+}
