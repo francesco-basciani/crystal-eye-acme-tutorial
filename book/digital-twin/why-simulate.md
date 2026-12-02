@@ -1,41 +1,36 @@
-# Why we need a simulation
+# Why build a digital twin?
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 02
 :::
 
 :::{container} ce-page-lead
-To understand a signal, we need to understand how the detector responds to incoming particles.
+A virtual instrument gives us a place to try scenarios, inspect results and ask better questions before comparing with the real system.
 :::
 
-## From a source to useful counts
+## Make a complex system easier to explore
 
-Crystal Eye is a detector concept for studying gamma rays, including short events such as gamma-ray bursts. We want to know whether extra counts come from a source, what its spectrum looks like, and where it is in the sky.
+A detector involves geometry, position, background, a source and several analysis steps. An interactive application brings these elements into one place. A learner can change an input and see which outputs respond.
 
-Even if we know the source spectrum, we still need to ask how many photons will produce useful events. The answer depends on photon energy, arrival direction, the detector materials and the rules used to accept an event.
+For this introduction, think of the digital-twin idea as a useful link between a model and a real system. The application shown here uses orbital replay and simulated responses. It does not demonstrate a live hardware connection or automatic updates from detector data.
 
-:::{container} ce-dt-path
-**Source → detector interactions → recorded signals → selected events**
-:::
+## Controlled experiments
 
-## Why direction matters
+If we change several settings at once, it becomes hard to explain the result. A better experiment changes one setting and records the others.
 
-A photon arriving from the side can cross a different amount of material from a photon arriving from above. It may meet a support before reaching a crystal. The pattern of energy left in the detector can therefore change with direction.
+In our demo, we keep burst direction and duration fixed and change its intensity. We first make a prediction, then inspect the count plots and direction estimate separately.
 
-In the browser simulator, the orbital view puts this question in context: where is the source relative to the detector, Earth, Sun and Moon? The per-pixel view shows how the modelled response is distributed across the instrument.
+## Three useful software goals
 
-## Change one setting at a time
+| Goal | What it means for a learner |
+| :--- | :--- |
+| **Understand the state** | Know which settings and scenario are currently active |
+| **Trace the result** | Connect a displayed value to its inputs and processing |
+| **Repeat the experiment** | Keep the versions, data and settings needed to run it again |
 
-Change the energy while keeping the source geometry fixed. Or change the burst intensity while keeping its direction and duration fixed. Make a prediction before running, then compare the results.
-
-The detector's physical area alone does not tell us the rate of selected events. The **effective area** describes how an incoming photon flux becomes that rate. To calculate it, we must define which events we accept. A nonzero crystal deposit is only a first, simpler condition.
-
-:::{admonition} Discuss
-:class: tip
-What could make a photon leave only part of its energy in the detector?
-:::
+A clear picture helps communication. A clear record helps us investigate mistakes. Neither replaces a comparison with real measurements.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Resta sulla figura del rivelatore. Indica un possibile ingresso dall’alto e uno laterale. Sono esempi a voce: non modificare l’orbita durante questa spiegazione.
+Chiedi: “If I change three settings at once, can I explain which one caused the difference?” Raccogli una risposta. Non introdurre formule di area efficace o sensibilità.
 :::

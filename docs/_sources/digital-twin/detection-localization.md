@@ -1,33 +1,45 @@
-# Detection and localization
+# Detection and localization as software steps
 
 :::{container} ce-page-lead
-Detection looks for an excess in time. Localization uses the distribution of the excess across the detector to estimate a sky direction.
+The two outputs answer different questions and use different inputs. Follow the processing steps without equations.
 :::
 
 ## Detection asks when the burst occurred
 
-Start with the background. In **Adaptive Background Analysis**, the public simulator offers a deterministic reference and a **Simulation** mode with Poisson fluctuations. In **Simulation**, the visible environmental components in the model set the background level. The upper plot shows counts in 0.2 s bins and an adaptive background estimate. The lower plot shows the signed difference between the observed counts and the background prediction for the bin.
+In **Adaptive Background Analysis**, the public simulator offers a deterministic reference and a **Simulation** mode with random count fluctuations. In Simulation mode, modelled environmental components set the background level.
 
-Even before a burst, statistical fluctuations can produce positive excursions. When a burst is injected, compare the size and duration of the excess with the fluctuations you saw beforehand. A brighter burst can be easier to distinguish, but one excursion alone tells you little about the direction.
+The processing path is:
 
-The demonstration marks the known injection time and uses that information to skip background updates in bins with injected signal. This lets us inspect the behavior of the estimator in a controlled exercise. The [seminar section on detection](../seminar/slide-20.md) gives the wider scientific context.
+1. Read the aggregate counts for the current time bin. The displayed bins are 0.2 seconds long.
+2. Compare them with the adaptive background estimate.
+3. Display counts in the upper plot and the signed difference in the lower plot.
+4. Inspect the size and duration of the excursion beside the fluctuations seen before injection.
+
+The demonstration knows the injection time and skips background updates in bins with injected signal. This is a controlled exercise; it does not demonstrate a detector that finds unknown bursts without that information.
 
 ## Localization asks where the burst came from
 
-Open **Burst Direction Reconstruction** after the event. In this panel, the public simulator demonstrates a centroid using the expected responses at the selected peak frame. For each pixel, it subtracts the expected background from the total expected response. A positive difference gives that pixel a weight. Pixels with stronger excesses therefore pull the estimated direction more strongly toward their outward normals.
+Open **Burst Direction Reconstruction** after the event. The public browser demo uses expected pixel responses at the selected peak frame, rather than the noisy aggregate count stream used in the detection view.
 
-For pixel $i$, let $C_i$ and $B_i$ be its total and background expected counts in the frame, and let $\hat{\mathbf n}_i$ be its outward unit vector. The estimate in the detector frame is
+The direction calculation follows these steps:
 
-$$
-w_i = \max(0, C_i - B_i), \qquad
-\hat{\mathbf d} = \frac{\sum_i w_i\hat{\mathbf n}_i}
-{\left\|\sum_i w_i\hat{\mathbf n}_i\right\|}
-$$
+1. Compare each pixel's total expected response with its expected background.
+2. Use the positive excess to decide how strongly that pixel contributes.
+3. Combine the contributing pixel directions into a centroid, a weighted average direction.
+4. Convert the result into sky coordinates.
+5. Compare the estimate with the known injected direction and report the angular separation.
 
-when the weighted sum is nonzero. The simulator rotates the result into sky coordinates and reports right ascension and declination. It uses the injected direction to compute the angular separation after reconstruction, so you can compare the estimate with the input.
+A stronger positive excess gives a pixel more influence. The injected direction is used for the final comparison; it is not simply copied into the estimate. A direction cannot be inferred by this averaging step if there is no nonzero weighted direction to use.
 
-## Compare the two exercises
+## Keep the workflows separate
 
-In the simulator, the centroid makes the role of each pixel direction easy to explain. In the [Python notebook](../notebook/Crystal-Eye-ACME-Python.ipynb), the localization exercise compares the pixel pattern with simulated templates. Both use the spatial response, with different ways of inferring the direction. After a run, compare the count excess and the angular separation as two different outcomes.
+| Workflow | Role in the lesson |
+| :--- | :--- |
+| **Browser detection view** | Inspect the aggregate count stream over time |
+| **Browser centroid** | Explain a direction estimate from expected pixel responses |
+| **Workshop Python notebook** | Compare a pixel pattern with simulated direction templates |
+| **Prepared Geant4 notebook** | Read saved event deposits and check the file-to-plot workflow |
 
-[Try both steps in the embedded simulator](simulator.md)
+These outputs should be interpreted with their own inputs and assumptions. Shared context does not make the processing paths identical.
+
+[Return to the browser exercise](simulator.md) · [Return to tracing the output](read-results.md)

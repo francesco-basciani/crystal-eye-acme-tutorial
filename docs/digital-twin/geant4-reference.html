@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Inspect the prepared Geant4 data &#8212; Crystal Eye · ACME</title>
+    <title>From a saved file to a result &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -66,8 +66,8 @@
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Detection and localization" href="detection-localization.html" />
-    <link rel="prev" title="Read the plots and counts" href="read-results.html" />
+    <link rel="next" title="Detection and localization as software steps" href="detection-localization.html" />
+    <link rel="prev" title="Read and trace the output" href="read-results.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -269,18 +269,18 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A photon reaches Crystal Eye</a></li>
-<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why we need a simulation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="model.html">What we put in the model</a></li>
-<li class="toctree-l1"><a class="reference internal" href="one-event.html">What happens to one photon</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a small experiment</a></li>
-<li class="toctree-l1 current active has-children"><a class="reference internal" href="read-results.html">Read the plots and counts</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
-<li class="toctree-l2 current active"><a class="current reference internal" href="#">Inspect the prepared Geant4 data</a></li>
-<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
+<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why build a digital twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model.html">Components and interfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="one-event.html">From an input to a result</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="read-results.html">Read and trace the output</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">From a saved file to a result</a></li>
+<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization as software steps</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="validation.html">Check the model with real data</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Your next test</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation.html">Tests, versions and evidence</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Design your next experiment</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -427,7 +427,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Inspect the prepared Geant4 data</h1>
+    <h1>From a saved file to a result</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -437,9 +437,9 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#choose-the-prepared-run">Choose the prepared run</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#plot-what-was-deposited">Plot what was deposited</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explain-your-result">Explain your result</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#select-the-input-and-check-the-contract">Select the input and check the contract</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-the-view-explicit">Make the view explicit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#review-the-workflow">Review the workflow</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
 </ul>
             </nav>
@@ -452,11 +452,12 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="inspect-the-prepared-geant4-data">
-<h1>Inspect the prepared Geant4 data<a class="headerlink" href="#inspect-the-prepared-geant4-data" title="Link to this heading">#</a></h1>
-<p>This small notebook reads <strong>saved event data</strong> from two CESimulation runs. It does not launch Geant4 or control the browser simulator. Change the selected energy to compare 1 MeV and 511 keV deposits.</p>
-<p>The CSV files contain event ID, incoming energy and the upper and lower crystal deposits, all energies in <strong>keV</strong>. Zero deposits are included.</p>
-<p>Run the cells with Python, NumPy and Matplotlib. The data are included in this repository. If downloading files separately, put both CSV files and <code class="docutils literal notranslate"><span class="pre">provenance.json</span></code> in a <code class="docutils literal notranslate"><span class="pre">reference-data</span></code> folder beside this notebook.</p>
+  <section class="tex2jax_ignore mathjax_ignore" id="from-a-saved-file-to-a-result">
+<h1>From a saved file to a result<a class="headerlink" href="#from-a-saved-file-to-a-result" title="Link to this heading">#</a></h1>
+<p>This optional notebook shows a small <strong>software workflow</strong>: find the input files, check their identity, select one dataset, check its structure and display a result.</p>
+<p>The data come from two prepared CESimulation runs at 1 MeV and 511 keV. The notebook reads saved files; it does not launch Geant4 or control the browser simulator.</p>
+<p>The CSV contract has four fields: <code class="docutils literal notranslate"><span class="pre">event_id</span></code>, <code class="docutils literal notranslate"><span class="pre">incident_keV</span></code>, <code class="docutils literal notranslate"><span class="pre">upper_keV</span></code> and <code class="docutils literal notranslate"><span class="pre">lower_keV</span></code>. The event ID connects values belonging to the same event. Energy fields use keV. Records with zero deposits are retained in the input.</p>
+<p>Run with Python, NumPy and Matplotlib. The files are included in this repository. When downloading them separately, put both CSV files and <code class="docutils literal notranslate"><span class="pre">provenance.json</span></code> in a <code class="docutils literal notranslate"><span class="pre">reference-data</span></code> folder beside the notebook.</p>
 <p><a class="reference download internal" download="" href="../_downloads/711c8f5ad6897cdd8de2af221fe7e4a4/gamma-1000keV.csv"><code class="xref download docutils literal notranslate"><span class="pre">1</span> <span class="pre">MeV</span> <span class="pre">event</span> <span class="pre">data</span></code></a> · <a class="reference download internal" download="" href="../_downloads/aab4189a444e08b523ba594b13dbdf75/gamma-511keV.csv"><code class="xref download docutils literal notranslate"><span class="pre">511</span> <span class="pre">keV</span> <span class="pre">event</span> <span class="pre">data</span></code></a> · <a class="reference download internal" download="" href="../_downloads/d689a3b6f814e0b66bc453551d362031/provenance.json"><code class="xref download docutils literal notranslate"><span class="pre">Run</span> <span class="pre">provenance</span></code></a></p>
 <div class="cell tag_hide-input docutils container">
 <details class="admonition hide above-input">
@@ -490,9 +491,9 @@
 </div>
 </div>
 </div>
-<section id="choose-the-prepared-run">
-<h2>Choose the prepared run<a class="headerlink" href="#choose-the-prepared-run" title="Link to this heading">#</a></h2>
-<p>Set <code class="docutils literal notranslate"><span class="pre">energy_keV</span></code> to <strong>1000</strong> or <strong>511</strong>. This chooses a saved dataset; it does not generate new photons.</p>
+<section id="select-the-input-and-check-the-contract">
+<h2>Select the input and check the contract<a class="headerlink" href="#select-the-input-and-check-the-contract" title="Link to this heading">#</a></h2>
+<p>Set <code class="docutils literal notranslate"><span class="pre">energy_keV</span></code> to <strong>1000</strong> or <strong>511</strong> to choose a saved dataset. Check the field names, event identity and incoming energy before creating a view. Changing this setting selects another file; it does not generate new photons.</p>
 <div class="cell tag_hide-input docutils container">
 <details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
@@ -503,16 +504,15 @@
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">energy_keV</span> <span class="o">=</span> <span class="mi">1000</span>
 <span class="k">assert</span> <span class="n">energy_keV</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">1000</span><span class="p">,</span> <span class="mi">511</span><span class="p">)</span>
 <span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">genfromtxt</span><span class="p">(</span><span class="n">data_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s1">'gamma-</span><span class="si">{</span><span class="n">energy_keV</span><span class="si">}</span><span class="s1">keV.csv'</span><span class="p">,</span> <span class="n">delimiter</span><span class="o">=</span><span class="s1">','</span><span class="p">,</span> <span class="n">names</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">assert</span> <span class="p">{</span><span class="s1">'event_id'</span><span class="p">,</span> <span class="s1">'incident_keV'</span><span class="p">,</span> <span class="s1">'upper_keV'</span><span class="p">,</span> <span class="s1">'lower_keV'</span><span class="p">}</span> <span class="o">&lt;=</span> <span class="nb">set</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">dtype</span><span class="o">.</span><span class="n">names</span><span class="p">)</span>
 <span class="k">assert</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="s1">'incident_keV'</span><span class="p">],</span> <span class="n">energy_keV</span><span class="p">)</span>
 <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">unique</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="s1">'event_id'</span><span class="p">]))</span> <span class="o">==</span> <span class="nb">len</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
 <span class="n">crystal_keV</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s1">'upper_keV'</span><span class="p">]</span> <span class="o">+</span> <span class="n">data</span><span class="p">[</span><span class="s1">'lower_keV'</span><span class="p">]</span>
 <span class="n">hit</span> <span class="o">=</span> <span class="n">crystal_keV</span> <span class="o">&gt;</span> <span class="mi">0</span>
-<span class="n">fraction</span> <span class="o">=</span> <span class="n">hit</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
-<span class="n">error_pp</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">fraction</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">fraction</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">data</span><span class="p">))</span> <span class="o">*</span> <span class="mi">100</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Incoming energy: </span><span class="si">{</span><span class="n">energy_keV</span><span class="si">}</span><span class="s1"> keV'</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Generated photons: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">data</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Nonzero crystal deposits: </span><span class="si">{</span><span class="n">hit</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Deposit fraction: </span><span class="si">{</span><span class="n">fraction</span><span class="si">:</span><span class="s1">.1%</span><span class="si">}</span><span class="s1">; sampling error about </span><span class="si">{</span><span class="n">error_pp</span><span class="si">:</span><span class="s1">.1f</span><span class="si">}</span><span class="s1"> percentage points'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Field names, event IDs and selected input energy checked.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -521,15 +521,16 @@
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Incoming energy: 1000 keV
 Generated photons: 1,000
 Nonzero crystal deposits: 484
-Deposit fraction: 48.4%; sampling error about 1.6 percentage points
+Field names, event IDs and selected input energy checked.
 </pre></div>
 </div>
 </div>
 </div>
 </section>
-<section id="plot-what-was-deposited">
-<h2>Plot what was deposited<a class="headerlink" href="#plot-what-was-deposited" title="Link to this heading">#</a></h2>
-<p>The left plot adds the two layers <strong>for the same event</strong>. The right plot shows each layer separately. A photon can contribute to both layer curves. Zero crystal deposits are excluded from the histograms but remain in the denominator of the fraction.</p>
+<section id="make-the-view-explicit">
+<h2>Make the view explicit<a class="headerlink" href="#make-the-view-explicit" title="Link to this heading">#</a></h2>
+<p>The left plot adds the two layer deposits for each event. The right plot shows the layers separately. A record can contribute to both curves.</p>
+<p>The histogram filter excludes zero deposits. The source dataset still contains those records. Keep the distinction between <strong>stored data</strong> and <strong>displayed data</strong> clear when explaining a result.</p>
 <div class="cell tag_hide-input docutils container">
 <details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
@@ -560,20 +561,21 @@ Deposit fraction: 48.4%; sampling error about 1.6 percentage points
 </div>
 </div>
 </section>
-<section id="explain-your-result">
-<h2>Explain your result<a class="headerlink" href="#explain-your-result" title="Link to this heading">#</a></h2>
+<section id="review-the-workflow">
+<h2>Review the workflow<a class="headerlink" href="#review-the-workflow" title="Link to this heading">#</a></h2>
 <ol class="arabic simple">
-<li><p>Where is the full-energy peak? What can produce a smaller deposit?</p></li>
-<li><p>Why can one event appear in both layer curves?</p></li>
-<li><p>Why is the nonzero-deposit fraction not the final detection efficiency?</p></li>
-<li><p>Change the selected energy and rerun. Describe what changed.</p></li>
+<li><p>Which checks would detect a changed or unexpected input file?</p></li>
+<li><p>How does the event ID prevent records from being mixed?</p></li>
+<li><p>Which records does the chart leave out?</p></li>
+<li><p>Change the selected file and rerun. Can you identify the input behind the new plot?</p></li>
+<li><p>Which software version, data and settings would you keep with this result?</p></li>
 </ol>
-<p>These plots have no full science-event selection, measured energy-resolution smearing or full electronics response. They do not establish detector performance measured in the laboratory.</p>
+<p>A successful file check establishes file identity and workflow consistency. It does not validate the detector model against measurements. The plots contain deposited energies, with no full science-event selection, measured energy-resolution smearing or full electronics response.</p>
 </section>
 <section id="provenance">
 <h2>Provenance<a class="headerlink" href="#provenance" title="Link to this heading">#</a></h2>
-<p><a class="reference external" href="https://github.com/ritabrata-s/CESimulation/tree/52bf8e89c405bb5e76bd4bffb19764a1bc2ab150">CESimulation source at the recorded commit</a>. Geant4 11.3.2, ROOT 6.34.10, macOS arm64, serial mode, seeds 42 and 24. Photons start on a circular plane of radius 20 cm at z = 30 cm, travelling along −z. See the downloadable provenance file for geometry, checksums and scope.</p>
-<p><a class="reference internal" href="read-results.html"><span class="std std-doc">Return to the plot explanation</span></a> · <a class="reference internal" href="simulator.html"><span class="std std-doc">Open the browser exercise</span></a></p>
+<p><a class="reference external" href="https://github.com/ritabrata-s/CESimulation/tree/52bf8e89c405bb5e76bd4bffb19764a1bc2ab150">CESimulation source at the recorded commit</a>. Geant4 11.3.2, ROOT 6.34.10, macOS arm64, serial mode, seeds 42 and 24. Photons start on a circular plane of radius 20 cm at z = 30 cm, travelling along negative z. Full run conditions and file hashes are in the downloadable provenance file.</p>
+<p><a class="reference internal" href="read-results.html"><span class="std std-doc">Return to tracing the output</span></a> · <a class="reference internal" href="simulator.html"><span class="std std-doc">Open the browser exercise</span></a></p>
 </section>
 </section>
 
@@ -613,7 +615,7 @@ Deposit fraction: 48.4%; sampling error about 1.6 percentage points
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Read the plots and counts</p>
+        <p class="prev-next-title">Read and trace the output</p>
       </div>
     </a>
     <a class="right-next"
@@ -621,7 +623,7 @@ Deposit fraction: 48.4%; sampling error about 1.6 percentage points
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Detection and localization</p>
+        <p class="prev-next-title">Detection and localization as software steps</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -643,9 +645,9 @@ Deposit fraction: 48.4%; sampling error about 1.6 percentage points
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#choose-the-prepared-run">Choose the prepared run</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#plot-what-was-deposited">Plot what was deposited</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explain-your-result">Explain your result</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#select-the-input-and-check-the-contract">Select the input and check the contract</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-the-view-explicit">Make the view explicit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#review-the-workflow">Review the workflow</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
 </ul>
   </nav></div>

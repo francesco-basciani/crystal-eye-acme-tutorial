@@ -1,45 +1,47 @@
-# What happens to one photon
+# From an input to a result
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 04
 :::
 
 :::{container} ce-page-lead
-One incoming photon can leave energy in more than one place. Keep those deposits linked to the same event.
+Follow one piece of information through the software. Keep its meaning and identity along the way.
 :::
 
-:::{figure} figures/photon-to-data.png
-:alt: Four steps from generating a photon to reading its saved event data
+## Follow one browser scenario
 
-The path from a chosen input to a plot in the prepared Geant4 example.
-:::
+1. The user chooses burst settings.
+2. The application uses those settings in the selected scenario.
+3. The modelled response feeds the count view and the direction analysis.
+4. The interface displays their results.
+5. We record the settings and outputs before trying another scenario.
 
-## Follow the event
+The count view and the direction estimate answer different questions and use different inputs. We will inspect that distinction during the demo.
 
-The source creates a photon with a chosen energy, position and direction. In our prepared runs, photons start on a circular plane above the detector. That plane also covers space around the crystals, so some generated photons may never reach a crystal.
+## State is part of the experiment
 
-Imagine a photon that scatters in an upper crystal and gives energy to an electron. The scattered photon then reaches a lower crystal and may leave more energy there. Add the upper and lower deposits **from the same event** to find the total crystal deposit.
+**State** means the information that describes what the application is doing now: current scenario, time, settings and selected view.
 
-## Four tables, four roles
+If we look at a plot from one trial and settings from another, we can tell the wrong story even when both were computed correctly. Before comparing runs, check that each result belongs to the intended input.
 
-| ROOT table | What to look for |
+## Identity also matters in saved data
+
+In the optional Geant4 example, each event has an ID. The ID lets us connect records that belong to the same event. Energy deposits from different events must not be mixed.
+
+The exported CSV files have four named columns: event ID, incoming energy, upper deposit and lower deposit. Their units are recorded with the data. This is a small example of a **data contract**: field names, meaning, units and identity.
+
+## A short record is better than memory
+
+| Keep | Why it helps |
 | :--- | :--- |
-| **PRIMARY** | Incoming particle: type, energy, position and direction |
-| **TOTAL** | Sums for each event, including upper and lower crystal deposits |
-| **ACD** | Information from the anticoincidence detector |
-| **CAL** | Information about the calorimeter hits |
+| Scenario and settings | Explain what was requested |
+| Software and data versions | Identify what produced the result |
+| Output or a labelled capture | Preserve what was observed |
+| Notes about limits or failures | Help someone else interpret the result |
 
-The event ID is the number that keeps records together. Do not combine an upper deposit from one event with a lower deposit from another.
-
-## Check before interpreting
-
-Check the event count, particle type, energy units, direction and event IDs. Energies in the ROOT output use **MeV**; the figures in this lesson use **keV**.
-
-The calculation uses random numbers. Photons with the same starting energy can have different histories. Many events let us study how often the different outcomes occur. Fixed seeds help us repeat a test under the same software and run conditions.
-
-[Inspect the prepared event data in Python](geant4-reference.ipynb)
+Only record a random seed when the workflow provides one. The prepared Geant4 runs have recorded seeds; the browser controls used in this demo do not provide the same replay guarantee.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Mostra lo schema e indica i quattro nomi delle tabelle. Apri il notebook dei risultati preparati se vuoi mostrare dati evento per evento. Non presentare queste tabelle come l’archivio del simulatore orbitale nel browser.
+Nel simulatore indica impostazioni, stato e risultati. Se apri il notebook facoltativo, mostra l’ID evento come esempio di tracciabilità. Non spiegare le quattro tabelle ROOT come se fossero l’archivio del browser.
 :::

@@ -1,36 +1,39 @@
-# Your next test
+# Design your next experiment
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 08
 :::
 
 :::{container} ce-page-lead
-Choose one small physical question. Change one setting, make a prediction, and explain what you find.
+Turn one question into a test that someone else can understand and repeat.
 :::
 
-## Try a controlled browser experiment
+## Write a small test plan
 
-1. Choose a burst direction and duration, and record the other settings.
-2. Write down what you expect from two different intensities.
-3. Watch the background before each injection.
-4. Compare the count excess and angular separation separately.
-5. Explain which inputs and model assumptions affect each result.
-6. Suggest one measurement that would help check the model.
+1. State the question in one sentence.
+2. Choose one input to change and record the other settings.
+3. Predict which output should respond.
+4. Run the scenario and record the result.
+5. Explain the difference, including what the test cannot establish.
+6. List the versions and data needed to repeat the workflow.
 
-Use the [embedded simulator](simulator.md) to run the trials. To study deposited energy instead, use the [prepared Geant4 data notebook](geant4-reference.ipynb). The two tools answer different parts of the larger question.
+Try this with the [browser simulator](simulator.md). For a file-based example, use the [prepared-data notebook](geant4-reference.ipynb) and trace how a selected dataset becomes a plot.
 
-## Four questions to take away
+## Questions for a software review
 
-- What did we put into the model?
-- What did we actually calculate?
-- Which measurements would let us check it?
-- Under which conditions can we trust the answer?
+- Can we tell which input produced this result?
+- Are field meanings and units clear between components?
+- Can we separate a display issue from a data or model issue?
+- Which checks would detect an unintended change?
+- What would we need before connecting this workflow to a real instrument?
 
-## Continue the hands-on work
+## What the lesson has shown
 
-The [workshop Python notebook](../notebook/Crystal-Eye-ACME-Python.ipynb) uses the workshop response inputs to generate a burst, study detection and compare pixel patterns with direction templates. It is separate from the event-deposit reference notebook and the browser centroid demonstration.
+The model is one part of the system. Configuration, data handling, analysis, the interface and version records make the model usable and its results explainable.
+
+The [workshop Python notebook](../notebook/Crystal-Eye-ACME-Python.ipynb) provides the separate scientific hands-on work on burst generation, detection and template-based localization.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Torna alla geometria o a un solo grafico finale. Riprendi la domanda iniziale sul fotone e chiudi con il prossimo esperimento. Lascia spazio alle domande senza avviare nuovi run.
+Chiudi sullo schema software, non su una formula. Riprendi input, componenti, dati, risultati e test. Invita a proporre un piccolo esperimento ripetibile, poi lascia spazio alle domande.
 :::

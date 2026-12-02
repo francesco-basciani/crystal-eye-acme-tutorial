@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Read the plots and counts &#8212; Crystal Eye · ACME</title>
+    <title>Read and trace the output &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -61,15 +61,13 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
-    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
-    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'digital-twin/read-results';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Inspect the prepared Geant4 data" href="geant4-reference.html" />
-    <link rel="prev" title="Run a small experiment" href="simulator.html" />
+    <link rel="next" title="From a saved file to a result" href="geant4-reference.html" />
+    <link rel="prev" title="Run a controlled scenario" href="simulator.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -271,18 +269,18 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A photon reaches Crystal Eye</a></li>
-<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why we need a simulation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="model.html">What we put in the model</a></li>
-<li class="toctree-l1"><a class="reference internal" href="one-event.html">What happens to one photon</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a small experiment</a></li>
-<li class="toctree-l1 current active has-children"><a class="current reference internal" href="#">Read the plots and counts</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">Inspect the prepared Geant4 data</a></li>
-<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
+<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why build a digital twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model.html">Components and interfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="one-event.html">From an input to a result</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
+<li class="toctree-l1 current active has-children"><a class="current reference internal" href="#">Read and trace the output</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">From a saved file to a result</a></li>
+<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization as software steps</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="validation.html">Check the model with real data</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Your next test</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation.html">Tests, versions and evidence</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Design your next experiment</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -429,7 +427,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Read the plots and counts</h1>
+    <h1>Read and trace the output</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -439,10 +437,10 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#energy-deposits-in-a-prepared-geant4-run">Energy deposits in a prepared Geant4 run</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#change-the-incoming-energy">Change the incoming energy</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-does-48-4-mean">What does 48.4% mean?</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#counts-and-direction-in-the-browser">Counts and direction in the browser</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-view-is-not-the-whole-system">A view is not the whole system</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-a-result-traceable">Make a result traceable</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-example-with-a-saved-file">An example with a saved file</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explain-the-result-before-changing-the-display">Explain the result before changing the display</a></li>
 </ul>
             </nav>
         </div>
@@ -454,54 +452,65 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="read-the-plots-and-counts">
-<h1>Read the plots and counts<a class="headerlink" href="#read-the-plots-and-counts" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="read-and-trace-the-output">
+<h1>Read and trace the output<a class="headerlink" href="#read-and-trace-the-output" title="Link to this heading">#</a></h1>
 <div class="ce-dt-eyebrow docutils container">
 <p>CRYSTAL EYE DIGITAL TWIN / 06</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>Start with the axes. Then ask which events are included and which effects the model contains.</p>
+<p>A result becomes useful when we can explain what it means, where it came from and what it leaves out.</p>
 </div>
-<section id="energy-deposits-in-a-prepared-geant4-run">
-<h2>Energy deposits in a prepared Geant4 run<a class="headerlink" href="#energy-deposits-in-a-prepared-geant4-run" title="Link to this heading">#</a></h2>
-<figure class="align-default" id="id1">
-<img alt="Prepared 1 MeV spectrum with full-energy peak and partial deposits marked, alongside upper and lower layer spectra" src="../_images/read-the-spectrum.png" />
-<figcaption>
-<p><span class="caption-number">Fig. 47 </span><span class="caption-text">Prepared CESimulation output: 1,000 gamma rays at 1 MeV. The histograms show only nonzero crystal deposits.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
-</figcaption>
-</figure>
-<p>The horizontal axis shows deposited energy in keV. The vertical axis counts events per energy bin. Near 1,000 keV, the peak contains events that leave about the full incoming energy in the crystals included in our sum.</p>
-<p>A photon can scatter, leave part of its energy and escape. This is one way to produce a lower deposit. The narrow peak does not measure the real detector’s energy resolution.</p>
-<p>The same photon can leave energy in both layers. The two layer curves therefore do not always count different photons. Add upper and lower values with the same event ID to find the total for that photon.</p>
-</section>
-<section id="change-the-incoming-energy">
-<h2>Change the incoming energy<a class="headerlink" href="#change-the-incoming-energy" title="Link to this heading">#</a></h2>
-<figure class="align-default" id="id2">
-<img alt="Prepared 1 MeV and 511 keV energy-deposit spectra shown with the same energy scale" src="../_images/energy-comparison.png" />
-<figcaption>
-<p><span class="caption-number">Fig. 48 </span><span class="caption-text">Two prepared Geant4 runs, each with 1,000 photons and the same source geometry. These figures are not produced by the browser burst controls.</span><a class="headerlink" href="#id2" title="Link to this image">#</a></p>
-</figcaption>
-</figure>
-<p>Predict which feature should move. Then find the full-energy peaks and compare the deposits at smaller energies. These results belong to this source and detector setup.</p>
-</section>
-<section id="what-does-48-4-mean">
-<h2>What does 48.4% mean?<a class="headerlink" href="#what-does-48-4-mean" title="Link to this heading">#</a></h2>
-<div class="ce-dt-result docutils container">
-<p><strong>1,000 generated photons · 484 nonzero crystal deposits</strong></p>
-<p><strong>48.4%</strong> deposit fraction in the prepared 1 MeV run.</p>
+<section id="a-view-is-not-the-whole-system">
+<h2>A view is not the whole system<a class="headerlink" href="#a-view-is-not-the-whole-system" title="Link to this heading">#</a></h2>
+<p>The count plot, the direction panel and the orbital scene are different views. A change in one view does not automatically tell us what happened in another.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head text-left"><p>View</p></th>
+<th class="head text-left"><p>Question to ask</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-left"><p><strong>Count plot</strong></p></td>
+<td class="text-left"><p>Which time interval and count stream are shown?</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><strong>Direction panel</strong></p></td>
+<td class="text-left"><p>Which response and analysis produced this estimate?</p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p><strong>Orbital scene</strong></p></td>
+<td class="text-left"><p>Which scenario and time provide the context?</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><strong>Saved-data notebook</strong></p></td>
+<td class="text-left"><p>Which file and processing steps produced this plot?</p></td>
+</tr>
+</tbody>
+</table>
 </div>
-<p>The denominator includes photons that leave no energy in the crystals. The histograms leave those zero deposits out, but the fraction must still use all generated photons.</p>
-<p>This fraction belongs to the source plane, energy, direction and deposit rule. It does not include full science-event selection, such as anticoincidence cuts and crystal thresholds. It is <strong>not the final detection efficiency</strong>.</p>
-<p>With 1,000 photons, a simple binomial estimate gives a sampling error of about <strong>1.6 percentage points</strong>. More photons reduce this part of the error. They do not fix wrong materials, missing structures or an incorrect response model.</p>
+<p>In the browser demo, the count stream includes random fluctuations in Simulation mode. The direction centroid uses expected pixel responses at the selected peak frame. This distinction matters when explaining the result.</p>
 </section>
-<section id="counts-and-direction-in-the-browser">
-<h2>Counts and direction in the browser<a class="headerlink" href="#counts-and-direction-in-the-browser" title="Link to this heading">#</a></h2>
-<p>The browser plots ask <strong>when</strong> an excess appears and <strong>where</strong> the estimated direction lies. Compare the excursion with the background fluctuations, then read the angular separation separately.</p>
-<p>A clear time excess does not by itself establish an accurate direction. The browser uses a centroid of expected pixel responses; the workshop Python notebook compares pixel patterns with templates.</p>
-<p><a class="reference internal" href="geant4-reference.html"><span class="std std-doc">Open the reproducible reference notebook</span></a> · <a class="reference internal" href="detection-localization.html"><span class="std std-doc">Read how detection and localization work</span></a></p>
+<section id="make-a-result-traceable">
+<h2>Make a result traceable<a class="headerlink" href="#make-a-result-traceable" title="Link to this heading">#</a></h2>
+<p>Before quoting an output, connect it to four things:</p>
+<ul class="simple">
+<li><p><strong>Input:</strong> which scenario and settings were used?</p></li>
+<li><p><strong>Processing:</strong> which model and analysis produced it?</p></li>
+<li><p><strong>Meaning:</strong> what quantity is actually shown?</p></li>
+<li><p><strong>Limits:</strong> which effects or checks are outside this result?</p></li>
+</ul>
+<p>A screenshot is useful for communication. Settings, versions and data make it useful for investigation too.</p>
+</section>
+<section id="an-example-with-a-saved-file">
+<h2>An example with a saved file<a class="headerlink" href="#an-example-with-a-saved-file" title="Link to this heading">#</a></h2>
+<p>The optional Geant4 reference contains 1,000 generated events. In the prepared 1 MeV dataset, 484 have a nonzero crystal deposit. Some plots show only those nonzero deposits, while the file retains every event.</p>
+<p>This is a software question about <strong>filtering</strong>: which records enter the view, and which remain in the source data? A plot can be correct and still be misunderstood if its filter is not clear. The count of nonzero deposits is not the final detection efficiency.</p>
+<p><a class="reference internal" href="geant4-reference.html"><span class="std std-doc">Inspect the prepared data and code</span></a> if you want to follow this file-to-plot example. The energy spectra are reference material, rather than a physics derivation in this session.</p>
+</section>
+<section id="explain-the-result-before-changing-the-display">
+<h2>Explain the result before changing the display<a class="headerlink" href="#explain-the-result-before-changing-the-display" title="Link to this heading">#</a></h2>
+<p>If an output looks wrong, first check its input and processing path. Changing a colour scale or camera view does not fix a data or calculation problem.</p>
+<p><a class="reference internal" href="detection-localization.html"><span class="std std-doc">Follow the detection and localization steps</span></a> for a plain-language example of how two outputs use different processing paths.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Indicazione per il relatore</p>
-<p>Indica prima gli assi, poi picco e depositi parziali. Chiedi: “Can one photon contribute to both layer curves?” Presenta 484 su 1.000 come risultato del run preparato. Quando torni ai grafici del browser, esplicita che stai cambiando osservabile.</p>
+<p>Mostra un risultato e ricostruisci a voce input, elaborazione, significato e limiti. Se usi l’esempio dei 484 eventi, concentrati sul filtro dei dati e sull’identità del dataset, senza calcolare efficienze o errori statistici.</p>
 </div>
 </section>
 <div class="toctree-wrapper compound">
@@ -544,7 +553,7 @@
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Run a small experiment</p>
+        <p class="prev-next-title">Run a controlled scenario</p>
       </div>
     </a>
     <a class="right-next"
@@ -552,7 +561,7 @@
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Inspect the prepared Geant4 data</p>
+        <p class="prev-next-title">From a saved file to a result</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -574,10 +583,10 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#energy-deposits-in-a-prepared-geant4-run">Energy deposits in a prepared Geant4 run</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#change-the-incoming-energy">Change the incoming energy</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-does-48-4-mean">What does 48.4% mean?</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#counts-and-direction-in-the-browser">Counts and direction in the browser</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-view-is-not-the-whole-system">A view is not the whole system</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-a-result-traceable">Make a result traceable</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-example-with-a-saved-file">An example with a saved file</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explain-the-result-before-changing-the-display">Explain the result before changing the display</a></li>
 </ul>
   </nav></div>
 

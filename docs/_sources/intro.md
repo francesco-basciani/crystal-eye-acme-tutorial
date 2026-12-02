@@ -56,7 +56,7 @@ Follow the [seminar from the cover](seminar/slide-01.md) or choose a section fro
 
 ## Crystal Eye Digital Twin
 
-Follow [the Digital Twin lesson](digital-twin/overview.md) in eight connected steps: start with one photon, understand the model, run a browser trial, read the results and discuss how to check the model with real measurements. The section includes prepared Geant4 energy-deposit examples and the [interactive simulator](digital-twin/simulator.md).
+Follow [the Digital Twin lesson](digital-twin/overview.md) from software components and data flow to a controlled browser demo, output traceability, tests and reproducibility. The eight-part section includes expandable Italian presenter notes and an optional prepared-data notebook.
 
 ## Workshop reference
 

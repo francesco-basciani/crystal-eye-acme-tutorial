@@ -1,47 +1,47 @@
-# Run a small experiment
+# Run a controlled scenario
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 05
 :::
 
 :::{container} ce-page-lead
-Watch the background fluctuate, inject one burst, and compare the estimated direction with the direction you supplied.
+Use the interface to change one input, observe the output and record what happened.
 :::
 
-## Predict before you run
+## Make a prediction
 
-Keep the burst direction, duration and other settings fixed. Change only its intensity between two trials. Will a weaker excess be harder to see? Will its direction estimate change in the same way?
-
-This browser exercise uses orbital replay and modelled counts. The separate [prepared Geant4 comparison](read-results.md) changes photon energy from 1 MeV to 511 keV. These are different experiments with different controls.
+Keep direction, duration and the other burst settings fixed. Change only intensity between two trials. Predict what might change in the count view and in the direction estimate.
 
 <a class="ce-dt-launch" href="https://francesco-basciani.github.io/crystal-eye-simulator/" target="_blank" rel="noopener">Open the simulator in a full tab ↗</a>
 
-## Run one trial
+## Run the demo
 
 1. Select **Start simulation**. In **Adaptive Background Analysis**, select **Simulation** and watch a few bins before injecting a burst.
-2. In the burst controls, set a direction and intensity, then select **Generate burst**. Use the upper plot to inspect the counts and the lower plot to compare the excess with the background fluctuations.
-3. Open **Burst Direction Reconstruction**. Compare the reconstructed right ascension and declination with the injected coordinates. Record the angular separation.
-4. Let the burst finish. Change only the intensity and repeat. Compare the count excess and the angular separation as two separate outcomes.
+2. In the burst controls, set a direction and intensity, then select **Generate burst**. Watch how the count view changes.
+3. Open **Burst Direction Reconstruction**. Compare the estimated direction with the injected direction, using the reported angular separation.
+4. Let the burst finish. Change only intensity and repeat. Record the count excess and direction result separately.
+
+This is a controlled comparison, not a guarantee of identical replay. Background fluctuations and the active scenario can also affect what you see. Record the context rather than attributing every difference to the edited setting.
 
 :::{admonition} Cosa mostrare durante la demo
 :class: dropdown
-Apri il simulatore in una scheda intera. Mostra prima il fondo, poi i controlli dell’iniezione. Fai prevedere al pubblico l’effetto di un cambio di intensità. Mostra conteggi e ricostruzione separatamente. Per confrontare 1 MeV e 511 keV torna alla pagina successiva: non cercare questi parametri nel simulatore orbitale.
+Mostra prima i controlli e lo stato attivo. Avvia la simulazione, lascia osservare il fondo e poi genera il burst. Passa dal grafico alla ricostruzione dicendo quale parte del software stai osservando. Non aprire formule o log tecnici.
 :::
 
 <div class="ce-simulator-embed">
   <iframe src="https://francesco-basciani.github.io/crystal-eye-simulator/" title="Interactive Crystal Eye orbital and burst simulator" loading="lazy" allowfullscreen></iframe>
 </div>
 
-## Record what changed
+## Keep a trial record
 
-| Trial | Direction and duration | Intensity | Count excess | Angular separation |
-| :--- | :--- | :--- | :--- | :--- |
-| First | Record your settings | Record your setting | Describe what you saw | Read the panel |
-| Second | Keep the same settings | Change this setting | Compare with the first trial | Read the panel again |
+| Trial | Settings kept fixed | Setting changed | Output observed |
+| :--- | :--- | :--- | :--- |
+| First | Direction, duration and other chosen inputs | Initial intensity | Count view and direction result |
+| Second | Record the same chosen inputs | New intensity | Compare the two results separately |
 
-The browser centroid uses expected pixel responses at the selected peak frame. This differs from fitting a noisy measured pixel map. The [detection and localization explanation](detection-localization.md) describes the calculation and its limits.
+The public browser demo uses a noisy aggregate count stream for detection and expected pixel responses at a selected frame for its centroid direction estimate. The [software steps](detection-localization.md) explain this distinction without equations.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Se la demo non è disponibile, usa gli spettri e i dati preparati nella pagina successiva. Dichiara che provengono da run Geant4 separati, non dalla riproduzione di un burst nel browser.
+Se la pagina non si carica, continua sullo schema dei componenti e descrivi i passaggi. Puoi usare il notebook dei dati preparati come esempio separato di lettura e controllo dei file, dichiarandolo esplicitamente.
 :::

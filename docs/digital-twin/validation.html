@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Check the model with real data &#8212; Crystal Eye · ACME</title>
+    <title>Tests, versions and evidence &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -66,8 +66,8 @@
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Your next test" href="next-test.html" />
-    <link rel="prev" title="Detection and localization" href="detection-localization.html" />
+    <link rel="next" title="Design your next experiment" href="next-test.html" />
+    <link rel="prev" title="Detection and localization as software steps" href="detection-localization.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -269,18 +269,18 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A photon reaches Crystal Eye</a></li>
-<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why we need a simulation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="model.html">What we put in the model</a></li>
-<li class="toctree-l1"><a class="reference internal" href="one-event.html">What happens to one photon</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a small experiment</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="read-results.html">Read the plots and counts</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">Inspect the prepared Geant4 data</a></li>
-<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
+<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why build a digital twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model.html">Components and interfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="one-event.html">From an input to a result</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="read-results.html">Read and trace the output</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">From a saved file to a result</a></li>
+<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization as software steps</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Check the model with real data</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Your next test</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Tests, versions and evidence</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Design your next experiment</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -427,7 +427,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Check the model with real data</h1>
+    <h1>Tests, versions and evidence</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -437,9 +437,9 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#two-different-checks">Two different checks</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-the-comparison-fair">Make the comparison fair</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#connect-the-model-to-the-instrument">Connect the model to the instrument</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-different-things-at-different-levels">Check different things at different levels</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-versions-with-the-result">Keep versions with the result</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-with-evidence">Update with evidence</a></li>
 </ul>
             </nav>
         </div>
@@ -451,42 +451,67 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="check-the-model-with-real-data">
-<h1>Check the model with real data<a class="headerlink" href="#check-the-model-with-real-data" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="tests-versions-and-evidence">
+<h1>Tests, versions and evidence<a class="headerlink" href="#tests-versions-and-evidence" title="Link to this heading">#</a></h1>
 <div class="ce-dt-eyebrow docutils container">
 <p>CRYSTAL EYE DIGITAL TWIN / 07</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>A program that runs correctly still needs to be compared with measurements.</p>
+<p>Software checks tell us whether the workflow behaves as intended. Measurements tell us whether the model describes the instrument well enough.</p>
 </div>
-<section id="two-different-checks">
-<h2>Two different checks<a class="headerlink" href="#two-different-checks" title="Link to this heading">#</a></h2>
-<p><strong>Did we run and read the model correctly?</strong> Check source settings, units, event counts, event IDs and repeatability under the same software and random seeds.</p>
-<p><strong>Does the model describe the instrument well enough?</strong> Measure a known source under recorded conditions. Model the same test and compare the same quantities.</p>
+<section id="check-different-things-at-different-levels">
+<h2>Check different things at different levels<a class="headerlink" href="#check-different-things-at-different-levels" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head text-left"><p>Check</p></th>
+<th class="head text-left"><p>A simple example</p></th>
+<th class="head text-left"><p>What it establishes</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-left"><p><strong>Input check</strong></p></td>
+<td class="text-left"><p>Units, coordinate frame and required fields are clear</p></td>
+<td class="text-left"><p>Components interpret the input consistently</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><strong>Data check</strong></p></td>
+<td class="text-left"><p>IDs match and file contents match their recorded checksums</p></td>
+<td class="text-left"><p>We are reading the intended records</p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p><strong>Workflow check</strong></p></td>
+<td class="text-left"><p>The chosen input reaches the expected analysis and view</p></td>
+<td class="text-left"><p>The parts work together for this test</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><strong>Regression check</strong></p></td>
+<td class="text-left"><p>Compare a known case before and after a code change</p></td>
+<td class="text-left"><p>A previously checked behaviour has not changed unexpectedly</p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p><strong>Measurement comparison</strong></p></td>
+<td class="text-left"><p>Compare the same quantity under recorded conditions</p></td>
+<td class="text-left"><p>Evidence about how well the model represents the instrument</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Passing a software test does not, by itself, validate the physics. A comparison with measurements also needs domain expertise and a clear purpose.</p>
+</section>
+<section id="keep-versions-with-the-result">
+<h2>Keep versions with the result<a class="headerlink" href="#keep-versions-with-the-result" title="Link to this heading">#</a></h2>
+<p>Keep software version, input data, settings and outputs together. A checksum is a file fingerprint: it helps us check that the file has not changed. It does not prove that the file describes the real detector correctly.</p>
+<p>For random calculations, record the seed when available and keep the software and run conditions. Repeating a test under those conditions is useful; it does not replace checking whether the starting assumptions were right.</p>
+</section>
+<section id="update-with-evidence">
+<h2>Update with evidence<a class="headerlink" href="#update-with-evidence" title="Link to this heading">#</a></h2>
 <figure class="align-default" id="id1">
-<img alt="Conceptual workflow from a real detector and measurements to comparison and a checked model update" src="../_images/model-checking.png" />
+<img alt="A proposed workflow from a real detector and measurements to comparison and a checked model update" src="../_images/model-checking.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 49 </span><span class="caption-text">A workflow to build and test. This diagram does not show a measured comparison or an implemented automatic connection to hardware.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 47 </span><span class="caption-text">A workflow to build and test. It does not show an implemented automatic connection to hardware.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-</section>
-<section id="make-the-comparison-fair">
-<h2>Make the comparison fair<a class="headerlink" href="#make-the-comparison-fair" title="Link to this heading">#</a></h2>
-<p>For a calibration source, compare the peak energy, its width and the shape below it. A difference may come from the model, detector response or measurement conditions. Investigate before choosing a cause.</p>
-<p>If one data sample is used to adjust a parameter, test the updated model with another sample or another set of conditions. Keep measurement errors and simulation uncertainty in the comparison.</p>
-</section>
-<section id="connect-the-model-to-the-instrument">
-<h2>Connect the model to the instrument<a class="headerlink" href="#connect-the-model-to-the-instrument" title="Link to this heading">#</a></h2>
-<p>For this introduction, think of the digital-twin idea as a useful link between a model and a real system. Measurements help us check the model and improve it. If the detector or its calibration changes, the model may need an update too.</p>
-<p>Keep a record of what changed, why it changed, and which model belongs to which detector setup and data period. The useful update timescale depends on the question being studied.</p>
-<p>The browser provides orbital replay and simulated responses. The prepared Geant4 outputs provide a separate view of particle interactions. This lesson does not demonstrate a live hardware connection, automatic calibration updates, or a validated match to real measurements.</p>
-<div class="tip admonition">
-<p class="admonition-title">Discuss</p>
-<p>The measured peak and the predicted peak are at different energies. What would you check first?</p>
-</div>
+<p>If measurements reveal a difference, investigate it before changing a parameter. Record the change and its reason. Check the updated model with another sample or another set of conditions, and keep the earlier version available for older results.</p>
+<p>The current lesson demonstrates a browser scenario and a separate prepared-data workflow. It does not establish a live detector connection or automatic calibration updates.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Indicazione per il relatore</p>
-<p>Mostra lo schema e raccogli una o due risposte. Parla di unità, calibrazione e risposta, senza attribuire la differenza a una causa certa. Non mostrare un confronto sperimentale che non possediamo.</p>
+<p>Spiega la differenza tra un test del software e una validazione del modello. Usa “checksum” come impronta del file. Mostra il ciclo di confronto e aggiornamento senza entrare nelle formule di calibrazione.</p>
 </div>
 </section>
 </section>
@@ -527,7 +552,7 @@
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Detection and localization</p>
+        <p class="prev-next-title">Detection and localization as software steps</p>
       </div>
     </a>
     <a class="right-next"
@@ -535,7 +560,7 @@
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Your next test</p>
+        <p class="prev-next-title">Design your next experiment</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -557,9 +582,9 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#two-different-checks">Two different checks</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-the-comparison-fair">Make the comparison fair</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#connect-the-model-to-the-instrument">Connect the model to the instrument</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-different-things-at-different-levels">Check different things at different levels</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-versions-with-the-result">Keep versions with the result</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-with-evidence">Update with evidence</a></li>
 </ul>
   </nav></div>
 

@@ -1,53 +1,47 @@
-# A photon reaches Crystal Eye
+# A virtual instrument as software
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 01
 :::
 
 :::{container} ce-page-lead
-A photon reaches Crystal Eye. What will the detector record? Follow this question from the source to the saved data, then explore a burst in the interactive simulator.
+How do we turn an instrument model into software that we can explore, test and explain?
 :::
 
-:::{figure} ../figures/detector-geometry.png
-:alt: Segmented Crystal Eye detector geometry from the supplied workshop material
-:width: 85%
+## The question for this session
 
-Crystal Eye geometry from the supplied workshop material. The configuration of each simulation must be checked separately.
-:::
+A physicist provides a model of the instrument. We need software that accepts inputs, runs the model, displays the result and keeps enough information to understand what happened.
 
-## The same input can lead to different results
+Our focus is the **software around the model**: how the parts connect, how data move between them, and how we check that the result can be trusted. The physics chapters provide the detailed detector background.
 
-Imagine a gamma-ray photon with an energy of **1 MeV** arriving from above the detector. It may miss the crystals, pass through them, leave part of its energy, or leave all of its energy. It can also move from one crystal to another.
+:::{figure} figures/software-flow.svg
+:alt: Four software responsibilities: configuration, model, analysis and interface
 
-A simulation helps us study these possible results and how often they occur. We choose the starting conditions and inspect the output instead of assuming that every photon becomes a useful event.
-
-:::{admonition} Think before you continue
-:class: tip
-Will every generated photon leave exactly 1 MeV in the crystals? Give one reason why the answer could be no.
+Four responsibilities to keep clear when reading the application. This is a conceptual view, not a diagram of separate deployed services.
 :::
 
 ## Follow the lesson
 
-| Step | The question we will answer |
+| Step | Software question |
 | :--- | :--- |
-| **1 · A photon** | What could happen when a photon reaches the detector? |
-| [**2 · Why simulate?**](why-simulate.md) | How does the detector turn a source into counts? |
-| [**3 · The model**](model.md) | What do geometry, materials and physics contribute? |
-| [**4 · One event**](one-event.md) | How do interactions become saved data? |
-| [**5 · Run a trial**](simulator.md) | What can we change and observe in the browser? |
-| [**6 · Read the result**](read-results.md) | What do the plots and counts actually mean? |
-| [**7 · Check with data**](validation.md) | What connects a model to a real detector? |
-| [**8 · Your next test**](next-test.md) | Which small experiment would you try next? |
+| **1 · The virtual instrument** | What does the application help us do? |
+| [**2 · Why build it?**](why-simulate.md) | What do we gain from controlled experiments? |
+| [**3 · Components**](model.md) | What is each part responsible for? |
+| [**4 · Data flow**](one-event.md) | How does an input become a result? |
+| [**5 · A scenario**](simulator.md) | How do we run a fair comparison? |
+| [**6 · Trace the output**](read-results.md) | Can we explain where a result came from? |
+| [**7 · Tests and evidence**](validation.md) | What do our checks establish? |
+| [**8 · The next experiment**](next-test.md) | How would we turn a question into a test? |
 
-## Two tools, two views
+## Two tools we will keep separate
 
-**Prepared Geant4 runs** show energy deposited by individual photons in the CESimulation detector model. We use 1 MeV and 511 keV examples to explain interactions and output tables.
+**The browser simulator** brings together orbital replay, modelled background and a burst response. We use its interface to run a scenario and inspect the output.
 
-**The browser simulator** brings together orbital replay, modelled background and a burst response. We use it to inspect a count excess and a direction estimate. Opening that page does not launch a new Geant4 transport run.
+**The prepared Geant4 example** starts with saved simulation data. A small Python notebook reads those files, checks them and draws plots. It is an optional example of a reproducible data workflow; it does not run Geant4 in the browser.
 
-Measurements are needed to check how well these models describe the real instrument.
+Both help us ask the same software question: can someone else understand the inputs, the processing and the result?
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Mostra la geometria e parti dalla domanda sul singolo fotone. Lascia rispondere una persona. Non aprire ancora il simulatore. Le note italiane espandibili sono istruzioni per te.
+Mostra lo schema software e presenta il percorso della lezione. Usa il rivelatore come contesto, senza aprire una spiegazione delle interazioni fisiche. Le formule del seminario restano nella parte di fisica.
 :::

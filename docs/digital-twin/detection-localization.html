@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Detection and localization &#8212; Crystal Eye · ACME</title>
+    <title>Detection and localization as software steps &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -61,15 +61,13 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
-    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
-    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'digital-twin/detection-localization';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Check the model with real data" href="validation.html" />
-    <link rel="prev" title="Inspect the prepared Geant4 data" href="geant4-reference.html" />
+    <link rel="next" title="Tests, versions and evidence" href="validation.html" />
+    <link rel="prev" title="From a saved file to a result" href="geant4-reference.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -271,18 +269,18 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A photon reaches Crystal Eye</a></li>
-<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why we need a simulation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="model.html">What we put in the model</a></li>
-<li class="toctree-l1"><a class="reference internal" href="one-event.html">What happens to one photon</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a small experiment</a></li>
-<li class="toctree-l1 current active has-children"><a class="reference internal" href="read-results.html">Read the plots and counts</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
-<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">Inspect the prepared Geant4 data</a></li>
-<li class="toctree-l2 current active"><a class="current reference internal" href="#">Detection and localization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
+<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why build a digital twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model.html">Components and interfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="one-event.html">From an input to a result</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="read-results.html">Read and trace the output</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">From a saved file to a result</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Detection and localization as software steps</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="validation.html">Check the model with real data</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Your next test</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation.html">Tests, versions and evidence</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Design your next experiment</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -429,7 +427,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Detection and localization</h1>
+    <h1>Detection and localization as software steps</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -441,7 +439,7 @@
                 <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#detection-asks-when-the-burst-occurred">Detection asks when the burst occurred</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#localization-asks-where-the-burst-came-from">Localization asks where the burst came from</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-the-two-exercises">Compare the two exercises</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-the-workflows-separate">Keep the workflows separate</a></li>
 </ul>
             </nav>
         </div>
@@ -453,33 +451,62 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="detection-and-localization">
-<h1>Detection and localization<a class="headerlink" href="#detection-and-localization" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="detection-and-localization-as-software-steps">
+<h1>Detection and localization as software steps<a class="headerlink" href="#detection-and-localization-as-software-steps" title="Link to this heading">#</a></h1>
 <div class="ce-page-lead docutils container">
-<p>Detection looks for an excess in time. Localization uses the distribution of the excess across the detector to estimate a sky direction.</p>
+<p>The two outputs answer different questions and use different inputs. Follow the processing steps without equations.</p>
 </div>
 <section id="detection-asks-when-the-burst-occurred">
 <h2>Detection asks when the burst occurred<a class="headerlink" href="#detection-asks-when-the-burst-occurred" title="Link to this heading">#</a></h2>
-<p>Start with the background. In <strong>Adaptive Background Analysis</strong>, the public simulator offers a deterministic reference and a <strong>Simulation</strong> mode with Poisson fluctuations. In <strong>Simulation</strong>, the visible environmental components in the model set the background level. The upper plot shows counts in 0.2 s bins and an adaptive background estimate. The lower plot shows the signed difference between the observed counts and the background prediction for the bin.</p>
-<p>Even before a burst, statistical fluctuations can produce positive excursions. When a burst is injected, compare the size and duration of the excess with the fluctuations you saw beforehand. A brighter burst can be easier to distinguish, but one excursion alone tells you little about the direction.</p>
-<p>The demonstration marks the known injection time and uses that information to skip background updates in bins with injected signal. This lets us inspect the behavior of the estimator in a controlled exercise. The <a class="reference internal" href="../seminar/slide-20.html"><span class="std std-doc">seminar section on detection</span></a> gives the wider scientific context.</p>
+<p>In <strong>Adaptive Background Analysis</strong>, the public simulator offers a deterministic reference and a <strong>Simulation</strong> mode with random count fluctuations. In Simulation mode, modelled environmental components set the background level.</p>
+<p>The processing path is:</p>
+<ol class="arabic simple">
+<li><p>Read the aggregate counts for the current time bin. The displayed bins are 0.2 seconds long.</p></li>
+<li><p>Compare them with the adaptive background estimate.</p></li>
+<li><p>Display counts in the upper plot and the signed difference in the lower plot.</p></li>
+<li><p>Inspect the size and duration of the excursion beside the fluctuations seen before injection.</p></li>
+</ol>
+<p>The demonstration knows the injection time and skips background updates in bins with injected signal. This is a controlled exercise; it does not demonstrate a detector that finds unknown bursts without that information.</p>
 </section>
 <section id="localization-asks-where-the-burst-came-from">
 <h2>Localization asks where the burst came from<a class="headerlink" href="#localization-asks-where-the-burst-came-from" title="Link to this heading">#</a></h2>
-<p>Open <strong>Burst Direction Reconstruction</strong> after the event. In this panel, the public simulator demonstrates a centroid using the expected responses at the selected peak frame. For each pixel, it subtracts the expected background from the total expected response. A positive difference gives that pixel a weight. Pixels with stronger excesses therefore pull the estimated direction more strongly toward their outward normals.</p>
-<p>For pixel <span class="math notranslate nohighlight">\(i\)</span>, let <span class="math notranslate nohighlight">\(C_i\)</span> and <span class="math notranslate nohighlight">\(B_i\)</span> be its total and background expected counts in the frame, and let <span class="math notranslate nohighlight">\(\hat{\mathbf n}_i\)</span> be its outward unit vector. The estimate in the detector frame is</p>
-<div class="math notranslate nohighlight">
-\[
-w_i = \max(0, C_i - B_i), \qquad
-\hat{\mathbf d} = \frac{\sum_i w_i\hat{\mathbf n}_i}
-{\left\|\sum_i w_i\hat{\mathbf n}_i\right\|}
-\]</div>
-<p>when the weighted sum is nonzero. The simulator rotates the result into sky coordinates and reports right ascension and declination. It uses the injected direction to compute the angular separation after reconstruction, so you can compare the estimate with the input.</p>
+<p>Open <strong>Burst Direction Reconstruction</strong> after the event. The public browser demo uses expected pixel responses at the selected peak frame, rather than the noisy aggregate count stream used in the detection view.</p>
+<p>The direction calculation follows these steps:</p>
+<ol class="arabic simple">
+<li><p>Compare each pixel’s total expected response with its expected background.</p></li>
+<li><p>Use the positive excess to decide how strongly that pixel contributes.</p></li>
+<li><p>Combine the contributing pixel directions into a centroid, a weighted average direction.</p></li>
+<li><p>Convert the result into sky coordinates.</p></li>
+<li><p>Compare the estimate with the known injected direction and report the angular separation.</p></li>
+</ol>
+<p>A stronger positive excess gives a pixel more influence. The injected direction is used for the final comparison; it is not simply copied into the estimate. A direction cannot be inferred by this averaging step if there is no nonzero weighted direction to use.</p>
 </section>
-<section id="compare-the-two-exercises">
-<h2>Compare the two exercises<a class="headerlink" href="#compare-the-two-exercises" title="Link to this heading">#</a></h2>
-<p>In the simulator, the centroid makes the role of each pixel direction easy to explain. In the <a class="reference internal" href="../notebook/Crystal-Eye-ACME-Python.html"><span class="std std-doc">Python notebook</span></a>, the localization exercise compares the pixel pattern with simulated templates. Both use the spatial response, with different ways of inferring the direction. After a run, compare the count excess and the angular separation as two different outcomes.</p>
-<p><a class="reference internal" href="simulator.html"><span class="std std-doc">Try both steps in the embedded simulator</span></a></p>
+<section id="keep-the-workflows-separate">
+<h2>Keep the workflows separate<a class="headerlink" href="#keep-the-workflows-separate" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head text-left"><p>Workflow</p></th>
+<th class="head text-left"><p>Role in the lesson</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-left"><p><strong>Browser detection view</strong></p></td>
+<td class="text-left"><p>Inspect the aggregate count stream over time</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><strong>Browser centroid</strong></p></td>
+<td class="text-left"><p>Explain a direction estimate from expected pixel responses</p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p><strong>Workshop Python notebook</strong></p></td>
+<td class="text-left"><p>Compare a pixel pattern with simulated direction templates</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><strong>Prepared Geant4 notebook</strong></p></td>
+<td class="text-left"><p>Read saved event deposits and check the file-to-plot workflow</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>These outputs should be interpreted with their own inputs and assumptions. Shared context does not make the processing paths identical.</p>
+<p><a class="reference internal" href="simulator.html"><span class="std std-doc">Return to the browser exercise</span></a> · <a class="reference internal" href="read-results.html"><span class="std std-doc">Return to tracing the output</span></a></p>
 </section>
 </section>
 
@@ -519,7 +546,7 @@ w_i = \max(0, C_i - B_i), \qquad
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Inspect the prepared Geant4 data</p>
+        <p class="prev-next-title">From a saved file to a result</p>
       </div>
     </a>
     <a class="right-next"
@@ -527,7 +554,7 @@ w_i = \max(0, C_i - B_i), \qquad
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Check the model with real data</p>
+        <p class="prev-next-title">Tests, versions and evidence</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -551,7 +578,7 @@ w_i = \max(0, C_i - B_i), \qquad
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#detection-asks-when-the-burst-occurred">Detection asks when the burst occurred</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#localization-asks-where-the-burst-came-from">Localization asks where the burst came from</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#compare-the-two-exercises">Compare the two exercises</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-the-workflows-separate">Keep the workflows separate</a></li>
 </ul>
   </nav></div>
 

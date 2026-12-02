@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>What we put in the model &#8212; Crystal Eye · ACME</title>
+    <title>Components and interfaces &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -66,8 +66,8 @@
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="What happens to one photon" href="one-event.html" />
-    <link rel="prev" title="Why we need a simulation" href="why-simulate.html" />
+    <link rel="next" title="From an input to a result" href="one-event.html" />
+    <link rel="prev" title="Why build a digital twin?" href="why-simulate.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -269,18 +269,18 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A photon reaches Crystal Eye</a></li>
-<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why we need a simulation</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">What we put in the model</a></li>
-<li class="toctree-l1"><a class="reference internal" href="one-event.html">What happens to one photon</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a small experiment</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="read-results.html">Read the plots and counts</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">Inspect the prepared Geant4 data</a></li>
-<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
+<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why build a digital twin?</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Components and interfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="one-event.html">From an input to a result</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="read-results.html">Read and trace the output</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">From a saved file to a result</a></li>
+<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization as software steps</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="validation.html">Check the model with real data</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Your next test</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation.html">Tests, versions and evidence</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Design your next experiment</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -427,7 +427,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>What we put in the model</h1>
+    <h1>Components and interfaces</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -437,9 +437,10 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-prepared-geant4-example">The prepared Geant4 example</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-geant4-does">What Geant4 does</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-deposit-is-one-step-in-a-measurement">A deposit is one step in a measurement</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#read-the-application-through-four-responsibilities">Read the application through four responsibilities</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-interface-is-an-agreement">An interface is an agreement</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-the-display-separate-from-the-calculation">Keep the display separate from the calculation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-changes-easier-to-review">Make changes easier to review</a></li>
 </ul>
             </nav>
         </div>
@@ -451,57 +452,67 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="what-we-put-in-the-model">
-<h1>What we put in the model<a class="headerlink" href="#what-we-put-in-the-model" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="components-and-interfaces">
+<h1>Components and interfaces<a class="headerlink" href="#components-and-interfaces" title="Link to this heading">#</a></h1>
 <div class="ce-dt-eyebrow docutils container">
 <p>CRYSTAL EYE DIGITAL TWIN / 03</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>A useful test needs a source, a detector, physics models and a clear way to save the result.</p>
+<p>Give each part a clear job. Make the information passed between parts explicit.</p>
 </div>
+<section id="read-the-application-through-four-responsibilities">
+<h2>Read the application through four responsibilities<a class="headerlink" href="#read-the-application-through-four-responsibilities" title="Link to this heading">#</a></h2>
+<figure class="align-default" id="id1">
+<img alt="Configuration passes inputs to a model, analysis processes the result, and the interface displays it" src="../_images/software-flow.svg" />
+<figcaption>
+<p><span class="caption-number">Fig. 46 </span><span class="caption-text">A simple way to explain the flow of information through the application.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
-<tr class="row-odd"><th class="head text-left"><p>Part</p></th>
-<th class="head text-left"><p>What it describes</p></th>
+<tr class="row-odd"><th class="head text-left"><p>Responsibility</p></th>
+<th class="head text-left"><p>Its job</p></th>
+<th class="head text-left"><p>What to keep clear</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td class="text-left"><p><strong>Source</strong></p></td>
-<td class="text-left"><p>Particle type, energy, starting position and direction</p></td>
+<tr class="row-even"><td class="text-left"><p><strong>Configuration</strong></p></td>
+<td class="text-left"><p>Choose the scenario and inputs</p></td>
+<td class="text-left"><p>Accepted values, units and defaults</p></td>
 </tr>
-<tr class="row-odd"><td class="text-left"><p><strong>Geometry</strong></p></td>
-<td class="text-left"><p>Shape, size and position of crystals, shielding and supports</p></td>
+<tr class="row-odd"><td class="text-left"><p><strong>Model</strong></p></td>
+<td class="text-left"><p>Produce the modelled response</p></td>
+<td class="text-left"><p>Which version and data are used</p></td>
 </tr>
-<tr class="row-even"><td class="text-left"><p><strong>Materials</strong></p></td>
-<td class="text-left"><p>What each part is made of, with its density and composition</p></td>
+<tr class="row-even"><td class="text-left"><p><strong>Analysis</strong></p></td>
+<td class="text-left"><p>Turn the response into results</p></td>
+<td class="text-left"><p>Which inputs each result needs</p></td>
 </tr>
-<tr class="row-odd"><td class="text-left"><p><strong>Physics</strong></p></td>
-<td class="text-left"><p>Models used to follow particles and their interactions</p></td>
-</tr>
-<tr class="row-even"><td class="text-left"><p><strong>Output</strong></p></td>
-<td class="text-left"><p>Quantities saved for later checks and analysis</p></td>
+<tr class="row-odd"><td class="text-left"><p><strong>Interface</strong></p></td>
+<td class="text-left"><p>Show state, controls and results</p></td>
+<td class="text-left"><p>What the user can change and what each view means</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<section id="the-prepared-geant4-example">
-<h2>The prepared Geant4 example<a class="headerlink" href="#the-prepared-geant4-example" title="Link to this heading">#</a></h2>
-<p>The CESimulation checkout used for our prepared runs selects geometry <strong>V2R8</strong>, with <strong>126 pixels</strong>, <strong>GAGG upper crystals</strong> and <strong>LYSO lower crystals</strong>. Plastic scintillator is used for anticoincidence, and other materials form the surrounding structure. These are the settings of this code version; an image from another design stage does not establish them.</p>
-<p>A support can change a photon’s energy or direction before it reaches a crystal. Sizes, materials and units matter as well as the shape.</p>
+<p>These are logical responsibilities. They do not imply that each one is a separate service.</p>
 </section>
-<section id="what-geant4-does">
-<h2>What Geant4 does<a class="headerlink" href="#what-geant4-does" title="Link to this heading">#</a></h2>
-<p>Geant4 follows particles through matter using the chosen physics models. For our 1 MeV example, Compton scattering and photoelectric absorption help explain the deposits. An interaction can create secondary particles, which the program follows as well.</p>
-<p>We do not choose a separate path for each photon. We set the starting conditions and let the calculation follow the event.</p>
+<section id="an-interface-is-an-agreement">
+<h2>An interface is an agreement<a class="headerlink" href="#an-interface-is-an-agreement" title="Link to this heading">#</a></h2>
+<p>An interface is not only a button. It is also an agreement between two parts of the program: what information is provided, what it means and what comes back.</p>
+<p>A direction needs a coordinate frame. A time needs a unit and a reference. A count needs a time bin. If two components interpret the same field differently, the application may run and still show a misleading result.</p>
 </section>
-<section id="a-deposit-is-one-step-in-a-measurement">
-<h2>A deposit is one step in a measurement<a class="headerlink" href="#a-deposit-is-one-step-in-a-measurement" title="Link to this heading">#</a></h2>
-<p>A real detector must turn deposited energy into light and then an electronic signal. Thresholds, calibration and energy resolution affect the recorded result. The prepared energy plots do not add a measured energy-resolution model or a full electronics response.</p>
-<p>The browser demonstration works with its modelled response and count stream. It provides another view of the instrument, rather than a live display of individual tracks from these Geant4 runs.</p>
-<p>Source configuration: <a class="reference external" href="https://github.com/ritabrata-s/CESimulation/blob/52bf8e89c405bb5e76bd4bffb19764a1bc2ab150/src/geometry/CrystalEyeDetectorConstructionV2.cc">CESimulation detector construction at the recorded commit</a>. See the <a class="reference internal" href="geant4-reference.html"><span class="std std-doc">reference notebook</span></a> for run provenance.</p>
+<section id="keep-the-display-separate-from-the-calculation">
+<h2>Keep the display separate from the calculation<a class="headerlink" href="#keep-the-display-separate-from-the-calculation" title="Link to this heading">#</a></h2>
+<p>A chart presents a result; its appearance does not explain how that result was calculated. When reading the demo, ask which data feed each plot and which calculation produced each value.</p>
+<p>The browser, the workshop template notebook and the prepared Geant4 notebook use different processing paths. Shared scientific context does not make their outputs interchangeable.</p>
+</section>
+<section id="make-changes-easier-to-review">
+<h2>Make changes easier to review<a class="headerlink" href="#make-changes-easier-to-review" title="Link to this heading">#</a></h2>
+<p>Clear responsibilities let us ask focused questions. Did a change affect the input settings, the model, the analysis or only the display? Review and test that part, then check its connection to the rest of the workflow.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Indicazione per il relatore</p>
-<p>Indica cristalli e strutture sulla figura iniziale. Spiega sorgente, geometria, materiali e fisica con parole semplici. Non aprire classi C++ o log di compilazione.</p>
+<p>Indica i quattro blocchi da sinistra a destra. Spiega “interface” come accordo sui dati, non soltanto come interfaccia grafica. Non presentare lo schema come un’architettura a microservizi già implementata.</p>
 </div>
 </section>
 </section>
@@ -542,7 +553,7 @@
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Why we need a simulation</p>
+        <p class="prev-next-title">Why build a digital twin?</p>
       </div>
     </a>
     <a class="right-next"
@@ -550,7 +561,7 @@
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">What happens to one photon</p>
+        <p class="prev-next-title">From an input to a result</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -572,9 +583,10 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-prepared-geant4-example">The prepared Geant4 example</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-geant4-does">What Geant4 does</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-deposit-is-one-step-in-a-measurement">A deposit is one step in a measurement</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#read-the-application-through-four-responsibilities">Read the application through four responsibilities</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-interface-is-an-agreement">An interface is an agreement</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-the-display-separate-from-the-calculation">Keep the display separate from the calculation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#make-changes-easier-to-review">Make changes easier to review</a></li>
 </ul>
   </nav></div>
 

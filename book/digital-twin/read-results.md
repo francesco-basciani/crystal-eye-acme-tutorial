@@ -1,60 +1,52 @@
-# Read the plots and counts
+# Read and trace the output
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 06
 :::
 
 :::{container} ce-page-lead
-Start with the axes. Then ask which events are included and which effects the model contains.
+A result becomes useful when we can explain what it means, where it came from and what it leaves out.
 :::
 
-## Energy deposits in a prepared Geant4 run
+## A view is not the whole system
 
-:::{figure} figures/read-the-spectrum.png
-:alt: Prepared 1 MeV spectrum with full-energy peak and partial deposits marked, alongside upper and lower layer spectra
+The count plot, the direction panel and the orbital scene are different views. A change in one view does not automatically tell us what happened in another.
 
-Prepared CESimulation output: 1,000 gamma rays at 1 MeV. The histograms show only nonzero crystal deposits.
-:::
+| View | Question to ask |
+| :--- | :--- |
+| **Count plot** | Which time interval and count stream are shown? |
+| **Direction panel** | Which response and analysis produced this estimate? |
+| **Orbital scene** | Which scenario and time provide the context? |
+| **Saved-data notebook** | Which file and processing steps produced this plot? |
 
-The horizontal axis shows deposited energy in keV. The vertical axis counts events per energy bin. Near 1,000 keV, the peak contains events that leave about the full incoming energy in the crystals included in our sum.
+In the browser demo, the count stream includes random fluctuations in Simulation mode. The direction centroid uses expected pixel responses at the selected peak frame. This distinction matters when explaining the result.
 
-A photon can scatter, leave part of its energy and escape. This is one way to produce a lower deposit. The narrow peak does not measure the real detector's energy resolution.
+## Make a result traceable
 
-The same photon can leave energy in both layers. The two layer curves therefore do not always count different photons. Add upper and lower values with the same event ID to find the total for that photon.
+Before quoting an output, connect it to four things:
 
-## Change the incoming energy
+- **Input:** which scenario and settings were used?
+- **Processing:** which model and analysis produced it?
+- **Meaning:** what quantity is actually shown?
+- **Limits:** which effects or checks are outside this result?
 
-:::{figure} figures/energy-comparison.png
-:alt: Prepared 1 MeV and 511 keV energy-deposit spectra shown with the same energy scale
+A screenshot is useful for communication. Settings, versions and data make it useful for investigation too.
 
-Two prepared Geant4 runs, each with 1,000 photons and the same source geometry. These figures are not produced by the browser burst controls.
-:::
+## An example with a saved file
 
-Predict which feature should move. Then find the full-energy peaks and compare the deposits at smaller energies. These results belong to this source and detector setup.
+The optional Geant4 reference contains 1,000 generated events. In the prepared 1 MeV dataset, 484 have a nonzero crystal deposit. Some plots show only those nonzero deposits, while the file retains every event.
 
-## What does 48.4% mean?
+This is a software question about **filtering**: which records enter the view, and which remain in the source data? A plot can be correct and still be misunderstood if its filter is not clear. The count of nonzero deposits is not the final detection efficiency.
 
-:::{container} ce-dt-result
-**1,000 generated photons · 484 nonzero crystal deposits**
+[Inspect the prepared data and code](geant4-reference.ipynb) if you want to follow this file-to-plot example. The energy spectra are reference material, rather than a physics derivation in this session.
 
-**48.4%** deposit fraction in the prepared 1 MeV run.
-:::
+## Explain the result before changing the display
 
-The denominator includes photons that leave no energy in the crystals. The histograms leave those zero deposits out, but the fraction must still use all generated photons.
+If an output looks wrong, first check its input and processing path. Changing a colour scale or camera view does not fix a data or calculation problem.
 
-This fraction belongs to the source plane, energy, direction and deposit rule. It does not include full science-event selection, such as anticoincidence cuts and crystal thresholds. It is **not the final detection efficiency**.
-
-With 1,000 photons, a simple binomial estimate gives a sampling error of about **1.6 percentage points**. More photons reduce this part of the error. They do not fix wrong materials, missing structures or an incorrect response model.
-
-## Counts and direction in the browser
-
-The browser plots ask **when** an excess appears and **where** the estimated direction lies. Compare the excursion with the background fluctuations, then read the angular separation separately.
-
-A clear time excess does not by itself establish an accurate direction. The browser uses a centroid of expected pixel responses; the workshop Python notebook compares pixel patterns with templates.
-
-[Open the reproducible reference notebook](geant4-reference.ipynb) · [Read how detection and localization work](detection-localization.md)
+[Follow the detection and localization steps](detection-localization.md) for a plain-language example of how two outputs use different processing paths.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Indica prima gli assi, poi picco e depositi parziali. Chiedi: “Can one photon contribute to both layer curves?” Presenta 484 su 1.000 come risultato del run preparato. Quando torni ai grafici del browser, esplicita che stai cambiando osservabile.
+Mostra un risultato e ricostruisci a voce input, elaborazione, significato e limiti. Se usi l’esempio dei 484 eventi, concentrati sul filtro dei dati e sull’identità del dataset, senza calcolare efficienze o errori statistici.
 :::

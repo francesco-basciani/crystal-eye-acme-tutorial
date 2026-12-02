@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Your next test &#8212; Crystal Eye · ACME</title>
+    <title>Design your next experiment &#8212; Crystal Eye · ACME</title>
   
   
   
@@ -67,7 +67,7 @@
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Detector simulation" href="../theory/detector.html" />
-    <link rel="prev" title="Check the model with real data" href="validation.html" />
+    <link rel="prev" title="Tests, versions and evidence" href="validation.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -269,18 +269,18 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Crystal Eye Digital Twin</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="overview.html">A photon reaches Crystal Eye</a></li>
-<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why we need a simulation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="model.html">What we put in the model</a></li>
-<li class="toctree-l1"><a class="reference internal" href="one-event.html">What happens to one photon</a></li>
-<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a small experiment</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="read-results.html">Read the plots and counts</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">Inspect the prepared Geant4 data</a></li>
-<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="overview.html">A virtual instrument as software</a></li>
+<li class="toctree-l1"><a class="reference internal" href="why-simulate.html">Why build a digital twin?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model.html">Components and interfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="one-event.html">From an input to a result</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simulator.html">Run a controlled scenario</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="read-results.html">Read and trace the output</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="geant4-reference.html">From a saved file to a result</a></li>
+<li class="toctree-l2"><a class="reference internal" href="detection-localization.html">Detection and localization as software steps</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="validation.html">Check the model with real data</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Your next test</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation.html">Tests, versions and evidence</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Design your next experiment</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -427,7 +427,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Your next test</h1>
+    <h1>Design your next experiment</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -437,9 +437,9 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#try-a-controlled-browser-experiment">Try a controlled browser experiment</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#four-questions-to-take-away">Four questions to take away</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#continue-the-hands-on-work">Continue the hands-on work</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#write-a-small-test-plan">Write a small test plan</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#questions-for-a-software-review">Questions for a software review</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-the-lesson-has-shown">What the lesson has shown</a></li>
 </ul>
             </nav>
         </div>
@@ -451,41 +451,43 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="your-next-test">
-<h1>Your next test<a class="headerlink" href="#your-next-test" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="design-your-next-experiment">
+<h1>Design your next experiment<a class="headerlink" href="#design-your-next-experiment" title="Link to this heading">#</a></h1>
 <div class="ce-dt-eyebrow docutils container">
 <p>CRYSTAL EYE DIGITAL TWIN / 08</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>Choose one small physical question. Change one setting, make a prediction, and explain what you find.</p>
+<p>Turn one question into a test that someone else can understand and repeat.</p>
 </div>
-<section id="try-a-controlled-browser-experiment">
-<h2>Try a controlled browser experiment<a class="headerlink" href="#try-a-controlled-browser-experiment" title="Link to this heading">#</a></h2>
+<section id="write-a-small-test-plan">
+<h2>Write a small test plan<a class="headerlink" href="#write-a-small-test-plan" title="Link to this heading">#</a></h2>
 <ol class="arabic simple">
-<li><p>Choose a burst direction and duration, and record the other settings.</p></li>
-<li><p>Write down what you expect from two different intensities.</p></li>
-<li><p>Watch the background before each injection.</p></li>
-<li><p>Compare the count excess and angular separation separately.</p></li>
-<li><p>Explain which inputs and model assumptions affect each result.</p></li>
-<li><p>Suggest one measurement that would help check the model.</p></li>
+<li><p>State the question in one sentence.</p></li>
+<li><p>Choose one input to change and record the other settings.</p></li>
+<li><p>Predict which output should respond.</p></li>
+<li><p>Run the scenario and record the result.</p></li>
+<li><p>Explain the difference, including what the test cannot establish.</p></li>
+<li><p>List the versions and data needed to repeat the workflow.</p></li>
 </ol>
-<p>Use the <a class="reference internal" href="simulator.html"><span class="std std-doc">embedded simulator</span></a> to run the trials. To study deposited energy instead, use the <a class="reference internal" href="geant4-reference.html"><span class="std std-doc">prepared Geant4 data notebook</span></a>. The two tools answer different parts of the larger question.</p>
+<p>Try this with the <a class="reference internal" href="simulator.html"><span class="std std-doc">browser simulator</span></a>. For a file-based example, use the <a class="reference internal" href="geant4-reference.html"><span class="std std-doc">prepared-data notebook</span></a> and trace how a selected dataset becomes a plot.</p>
 </section>
-<section id="four-questions-to-take-away">
-<h2>Four questions to take away<a class="headerlink" href="#four-questions-to-take-away" title="Link to this heading">#</a></h2>
+<section id="questions-for-a-software-review">
+<h2>Questions for a software review<a class="headerlink" href="#questions-for-a-software-review" title="Link to this heading">#</a></h2>
 <ul class="simple">
-<li><p>What did we put into the model?</p></li>
-<li><p>What did we actually calculate?</p></li>
-<li><p>Which measurements would let us check it?</p></li>
-<li><p>Under which conditions can we trust the answer?</p></li>
+<li><p>Can we tell which input produced this result?</p></li>
+<li><p>Are field meanings and units clear between components?</p></li>
+<li><p>Can we separate a display issue from a data or model issue?</p></li>
+<li><p>Which checks would detect an unintended change?</p></li>
+<li><p>What would we need before connecting this workflow to a real instrument?</p></li>
 </ul>
 </section>
-<section id="continue-the-hands-on-work">
-<h2>Continue the hands-on work<a class="headerlink" href="#continue-the-hands-on-work" title="Link to this heading">#</a></h2>
-<p>The <a class="reference internal" href="../notebook/Crystal-Eye-ACME-Python.html"><span class="std std-doc">workshop Python notebook</span></a> uses the workshop response inputs to generate a burst, study detection and compare pixel patterns with direction templates. It is separate from the event-deposit reference notebook and the browser centroid demonstration.</p>
+<section id="what-the-lesson-has-shown">
+<h2>What the lesson has shown<a class="headerlink" href="#what-the-lesson-has-shown" title="Link to this heading">#</a></h2>
+<p>The model is one part of the system. Configuration, data handling, analysis, the interface and version records make the model usable and its results explainable.</p>
+<p>The <a class="reference internal" href="../notebook/Crystal-Eye-ACME-Python.html"><span class="std std-doc">workshop Python notebook</span></a> provides the separate scientific hands-on work on burst generation, detection and template-based localization.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Indicazione per il relatore</p>
-<p>Torna alla geometria o a un solo grafico finale. Riprendi la domanda iniziale sul fotone e chiudi con il prossimo esperimento. Lascia spazio alle domande senza avviare nuovi run.</p>
+<p>Chiudi sullo schema software, non su una formula. Riprendi input, componenti, dati, risultati e test. Invita a proporre un piccolo esperimento ripetibile, poi lascia spazio alle domande.</p>
 </div>
 </section>
 </section>
@@ -526,7 +528,7 @@
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Check the model with real data</p>
+        <p class="prev-next-title">Tests, versions and evidence</p>
       </div>
     </a>
     <a class="right-next"
@@ -556,9 +558,9 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#try-a-controlled-browser-experiment">Try a controlled browser experiment</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#four-questions-to-take-away">Four questions to take away</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#continue-the-hands-on-work">Continue the hands-on work</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#write-a-small-test-plan">Write a small test plan</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#questions-for-a-software-review">Questions for a software review</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-the-lesson-has-shown">What the lesson has shown</a></li>
 </ul>
   </nav></div>
 

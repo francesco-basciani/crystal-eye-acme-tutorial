@@ -4,7 +4,7 @@
 
 The Jupyter Book presents the detector, background and response simulations using figures from Ritabrata's tutorial outline. The Python exercise walks through burst generation, detection and localization. The notebook in `book/notebook/` contains the Python implementations in executable cells.
 
-The eight-part lesson in `book/digital-twin/` follows one photon through a detector model, introduces a controlled browser burst trial, explains the plots and discusses comparison with measurements. Expandable Italian notes guide the presenter. `geant4-reference.ipynb` reads the included event-deposit CSV files from prepared 1 MeV and 511 keV CESimulation runs; it does not launch Geant4 or control the browser simulator. File hashes, source version, run conditions and scope are recorded in `book/digital-twin/reference-data/provenance.json`.
+The eight-part lesson in `book/digital-twin/` focuses on software engineering: configuration, component responsibilities, data contracts, state, output traceability, testing and reproducibility. It includes a controlled browser demo and expandable Italian presenter notes. The optional `geant4-reference.ipynb` reads bundled event-deposit CSV files from prepared CESimulation runs; file hashes and run provenance are recorded beside the data. No new Geant4 run is launched from the browser.
 
 ## Run the notebook
 
