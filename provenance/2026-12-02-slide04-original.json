@@ -1,0 +1,15 @@
+{
+  "task": "Restore complete original science-goals slide",
+  "date": "2026-12-02",
+  "source": "CE-simulation.pptx, slide 4 of 29",
+  "source_sha256": "bae1e050b25f267e7c16994708e510349c4557c7dc4bc53b8ef643db5fd54a8b",
+  "asset": "book/figures/seminar/slide-04-original.png",
+  "asset_sha256": "a6c725c2b71bf1d0a05b25f0cf31539a93368b65aebda8e38dd7053809769a46",
+  "method": "Read-only export of original slide 4 through LibreOffice PDF export, then PNG rasterization at 2400 pixels, with no crop or content edits. Replaces the previously cropped extracted figure in seminar/slide-04.md.",
+  "checks": [
+    "Single-page original export inspected",
+    "Jupyter Book build -W passed",
+    "987x1035 and 390x844 rendered image contents preserve original aspect ratio; no page overflow"
+  ],
+  "scope": "Source PowerPoint unchanged. Local book and generated docs updated. Publication approval remains pending."
+}

@@ -4,11 +4,11 @@ Crystal Eye is a proposed space-based monitor designed to observe photons from r
 
 ## Science goals and alerting
 
-~~~{figure} ../figures/seminar/figure-04-1.webp
-:alt: Source localization, field of view and rapid alert distribution diagram
+~~~{figure} ../figures/seminar/slide-04-original.png
+:alt: Complete original slide 4, including science goals, full alerting diagram and spectrum
 :figclass: ce-seminar-figure
 
-Source localization, field of view and rapid alert distribution diagram.
+Original slide 4 from the supplied CE-simulation presentation, shown in full without cropping.
 ~~~
 
 The main targets are short-duration transients for multimessenger studies and long gamma-ray bursts. The instrument concept combines a wide field of view, a response designed to vary relatively little with direction, and onboard localization. When a burst is found, the onboard system is designed to issue a prompt alert autonomously. An accurate position would help other observatories follow up while the burst or its counterpart is still observable.
