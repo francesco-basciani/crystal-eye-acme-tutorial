@@ -5,18 +5,22 @@ CRYSTAL EYE DIGITAL TWIN / 03
 :::
 
 :::{container} ce-page-lead
-The connection needs an identifiable system, meaningful data and a model suited to the question.
+Identify the system, keep meaning with its data and connect the software through clear interfaces.
 :::
 
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/twin-layers-mobile.svg"><img src="../_static/digital-twin/twin-layers.svg" alt="Three connected responsibilities: identify the system, maintain its digital state, and support understanding and decisions."></picture><p class="ce-dt-caption">The Digital Twin brings identity, data, models and decisions together. The display is one way to explore this information.</p></div>
+## 3.1 Identify / Connect / Understand
 
-## Give the system an identity
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/twin-layers-mobile.svg"><img src="../_static/digital-twin/twin-layers.svg" alt="Three connected responsibilities: identify the system, maintain its digital state, and support understanding and decisions."></picture><p class="ce-dt-caption">Identify the system, connect meaningful information and help people understand the result.</p></div>
 
-The digital representation must tell us which system or configuration it refers to. A result for one instrument version should not silently be presented as a result for another.
+**Identify**, **connect** and **understand** give us a useful path.
 
-A measurement from Engine B must not update the twin of Engine A. A maintenance record must also identify the engine and the intervention actually carried out. The same software issue appears whenever several devices or configurations share similar data.
+First, identify the system. In our example, it is Engine A. If several engines look alike, keep their information separate. The same applies to instruments with different settings or histories.
 
-## Carry meaning with the data
+Next, connect the information. We need its **source**, its **time** and its meaning. Was it measured? Did a model produce it? Did a person choose it?
+
+<span id="carry-meaning-with-the-data"></span>
+
+## 3.2 Keep meaning with the data
 
 | Keep with a value | Why it matters |
 | :--- | :--- |
@@ -26,10 +30,16 @@ A measurement from Engine B must not update the twin of Engine A. A maintenance 
 | **Origin** | Distinguish an observation, a model output and a user setting |
 | **Version** | Identify the software or model behind the result |
 
-Data may arrive from sensors, stored measurements or a replay. Those sources should be labelled clearly rather than presented as equivalent. For a physical return path, also record the approved intervention and whether it was carried out on the intended engine. A recommendation on screen is not a completed maintenance action.
+Suppose a reading from Engine B is attached to Engine A. The software may accept it and the screen may look normal. But the information describes the wrong engine. A maintenance record also needs the right identity: an intervention on Engine A must be recorded for Engine A.
 
-## Connect software through clear interfaces
+Or suppose a reading is from Engine A, but it is old. It may still be useful as history. Show that it describes an earlier situation. If the latest reading is missing, make that clear too.
 
-One part collects or reads data. Another maintains the digital state. Models produce expected behaviour, and views help people inspect the result. These are logical responsibilities, not a claim that the application uses separate deployed services.
+## 3.3 Connect the software
 
-The software agreement between parts must make field meanings and missing information clear. Otherwise, a correct calculation can be attached to the wrong system, time or context.
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/twin-layers-mobile.svg"><img src="../_static/digital-twin/twin-layers.svg" alt="Three connected responsibilities: identify the system, maintain its digital state, and support understanding and decisions."></picture><p class="ce-dt-caption">Identify the system, connect meaningful information and help people understand the result.</p></div>
+
+Different parts of the software must agree on what they send and receive. That agreement is an **interface**. It includes the meaning of the information, not just its format.
+
+One part may read data. Another may run a model. Another may record the approved intervention and what technicians actually did. A changed part or setting belongs in the configuration and history. New observations then help check the engine after the intervention.
+
+A user should be able to ask **where a result came from** and **which situation it describes**.

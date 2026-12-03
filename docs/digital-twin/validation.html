@@ -66,7 +66,7 @@
     <script src="../_static/acme-live.js?v=119302e8"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Explain the Digital Twin in your own words" href="next-test.html" />
+    <link rel="next" title="Bring the idea together" href="next-test.html" />
     <link rel="prev" title="Observed, predicted or chosen?" href="read-results.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -277,7 +277,7 @@
 <li class="toctree-l1"><a class="reference internal" href="simulator.html">Explore the Crystal Eye Digital Twin</a></li>
 <li class="toctree-l1"><a class="reference internal" href="read-results.html">Observed, predicted or chosen?</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Keep the Digital Twin useful over time</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Explain the Digital Twin in your own words</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Bring the idea together</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -436,10 +436,7 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-for-a-reason">Update for a reason</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-the-software-and-the-connection-to-reality">Check the software and the connection to reality</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-update-cycle-needs-people">The update cycle needs people</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-useful-lesson-from-space-software">A useful lesson from space software</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-the-digital-twin-useful">7. Keep the Digital Twin useful</a></li>
 </ul>
             </nav>
         </div>
@@ -457,15 +454,10 @@
 <p>CRYSTAL EYE DIGITAL TWIN / 07</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>A useful Digital Twin needs care as the system, its data and our understanding change.</p>
+<p>Keep history, record changes and distinguish software checks from comparisons with the real system.</p>
 </div>
-<section id="update-for-a-reason">
-<h2>Update for a reason<a class="headerlink" href="#update-for-a-reason" title="Link to this heading">#</a></h2>
-<p>A change in a plot is a reason to investigate. It is not, on its own, a reason to rewrite the model. Check the source, timing and context first.</p>
-<p>When a change is justified, keep the old version and record what changed, who reviewed it and how the new version was checked. This lets us understand older results as well as new ones.</p>
-</section>
-<section id="check-the-software-and-the-connection-to-reality">
-<h2>Check the software and the connection to reality<a class="headerlink" href="#check-the-software-and-the-connection-to-reality" title="Link to this heading">#</a></h2>
+<section id="keep-the-digital-twin-useful">
+<h2>7. Keep the Digital Twin useful<a class="headerlink" href="#keep-the-digital-twin-useful" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head text-left"><p>Software question</p></th>
@@ -491,17 +483,14 @@
 </tbody>
 </table>
 </div>
-<p>These questions need software expertise and domain expertise working together. A test that passes does not prove that every model assumption is right.</p>
-</section>
-<section id="the-update-cycle-needs-people">
-<h2>The update cycle needs people<a class="headerlink" href="#the-update-cycle-needs-people" title="Link to this heading">#</a></h2>
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop for Crystal Eye. The orange return path changes real operation; new measurements verify the effect and refresh the twin. The current demo uses replayed context and modelled responses: live detector measurement and physical-command connections are not demonstrated.</p></div>
-<p>For a real-system intervention, check which system was affected, what was actually done, and the next observations of its effect. Refresh the digital state from that observation. Keep a correction to the behavioural model as a separate reviewed change.</p>
-</section>
-<section id="a-useful-lesson-from-space-software">
-<h2>A useful lesson from space software<a class="headerlink" href="#a-useful-lesson-from-space-software" title="Link to this heading">#</a></h2>
-<p>NASA’s <a class="reference external" href="https://www.nasa.gov/jstar-digital-twins/">JSTAR Digital Twins</a> uses software representations to support testing spacecraft systems before relying on physical hardware. It is an example of a software-engineering use of Digital Twins; it is not evidence that Crystal Eye has the same implementation.</p>
-<p>Our focus is the same practical habit: make the system understandable, make the evidence traceable, and check a change before trusting it.</p>
+<p>The system, the data and the software can all change. Keep enough <strong>history</strong> to explain a result after a change.</p>
+<p>If the model improves, record what changed, why it changed and how it was checked. Keep the earlier <strong>version</strong> so that older results remain understandable.</p>
+<p>A <strong>software test</strong> may check whether the right data reached the right part of the program, or whether an update appears in the correct view.</p>
+<p>For a real intervention, check which system was affected and what was actually done. Update its configuration and history, then use new observations to check its condition.</p>
+<p>A comparison with the <strong>real system</strong> asks whether the model describes the situation well enough for the purpose. It needs relevant observations and people who understand the instrument.</p>
+<p>Passing a software test tells us about what that test checked. It does not prove that every assumption about the instrument is right.</p>
+<p>Run a known example again after a software change. If its behaviour changed, investigate why.</p>
+<p>Software experts and domain experts work together to keep information clear, record changes and review the evidence.</p>
 </section>
 </section>
 
@@ -549,7 +538,7 @@
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Explain the Digital Twin in your own words</p>
+        <p class="prev-next-title">Bring the idea together</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -571,10 +560,7 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-for-a-reason">Update for a reason</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-the-software-and-the-connection-to-reality">Check the software and the connection to reality</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-update-cycle-needs-people">The update cycle needs people</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-useful-lesson-from-space-software">A useful lesson from space software</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-the-digital-twin-useful">7. Keep the Digital Twin useful</a></li>
 </ul>
   </nav></div>
 

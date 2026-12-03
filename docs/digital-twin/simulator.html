@@ -277,7 +277,7 @@
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Explore the Crystal Eye Digital Twin</a></li>
 <li class="toctree-l1"><a class="reference internal" href="read-results.html">Observed, predicted or chosen?</a></li>
 <li class="toctree-l1"><a class="reference internal" href="validation.html">Keep the Digital Twin useful over time</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Explain the Digital Twin in your own words</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Bring the idea together</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -436,10 +436,9 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#start-with-the-instrument-and-its-context">Start with the instrument and its context</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-the-demonstration-shows">What the demonstration shows</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-guided-tour-without-physics-calculations">A guided tour, without physics calculations</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#connect-the-tour-to-the-feedback-picture">Connect the tour to the feedback picture</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#introduce-the-crystal-eye-demonstration">5.1 Introduce the Crystal Eye demonstration</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#open-the-demonstration">5.2 Open the demonstration</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#show-one-example-event">5.3 Show one example event</a></li>
 </ul>
             </nav>
         </div>
@@ -457,11 +456,10 @@
 <p>CRYSTAL EYE DIGITAL TWIN / 05</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>Use Crystal Eye as a concrete example of a digital representation, its context and the information we can inspect.</p>
+<p>Introduce the instrument, open the demonstration and inspect one example event.</p>
 </div>
-<section id="start-with-the-instrument-and-its-context">
-<h2>Start with the instrument and its context<a class="headerlink" href="#start-with-the-instrument-and-its-context" title="Link to this heading">#</a></h2>
-<p>Crystal Eye is an instrument concept for observing signals from the sky. For this introduction, you only need to recognise the instrument, its position and the information displayed around it.</p>
+<section id="introduce-the-crystal-eye-demonstration">
+<h2>5.1 Introduce the Crystal Eye demonstration<a class="headerlink" href="#introduce-the-crystal-eye-demonstration" title="Link to this heading">#</a></h2>
 <figure class="align-default" id="id1">
 <a class="reference internal image-reference" href="../_images/detector-geometry.png"><img alt="Reference image of the segmented Crystal Eye instrument concept" src="../_images/detector-geometry.png" style="width: 70%;" />
 </a>
@@ -469,29 +467,23 @@
 <p><span class="caption-number">Fig. 45 </span><span class="caption-text">Crystal Eye instrument concept from the supplied workshop material. This reference image does not show an operational instrument connected to the demonstration.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
+<p>Crystal Eye is an instrument concept for observing signals from the sky. Focus on the instrument, its surroundings and the information shown by the software.</p>
+<p>The demonstration uses <strong>replayed orbital context</strong> and <strong>modelled responses</strong>: prepared orbital information and results from a model. It does not demonstrate a live connection to detector measurements or commands to a real instrument.</p>
 </section>
-<section id="what-the-demonstration-shows">
-<h2>What the demonstration shows<a class="headerlink" href="#what-the-demonstration-shows" title="Link to this heading">#</a></h2>
-<p>The Crystal Eye Digital Twin demonstration lets us explore an orbital scene, modelled responses and example events through linked views. It uses replayed context and modelled data; a live connection to detector measurements is not demonstrated here.</p>
+<section id="open-the-demonstration">
+<h2>5.2 Open the demonstration<a class="headerlink" href="#open-the-demonstration" title="Link to this heading">#</a></h2>
 <p><a class="ce-dt-launch" href="https://francesco-basciani.github.io/crystal-eye-simulator/" target="_blank" rel="noopener">Open the Crystal Eye Digital Twin ↗</a></p>
-</section>
-<section id="a-guided-tour-without-physics-calculations">
-<h2>A guided tour, without physics calculations<a class="headerlink" href="#a-guided-tour-without-physics-calculations" title="Link to this heading">#</a></h2>
-<ol class="arabic simple">
-<li><p><strong>Find the instrument.</strong> Point out its position and the surrounding scene.</p></li>
-<li><p><strong>Start the time progression.</strong> Observe how the scene and displayed information change. The existing start control is labelled <strong>Start simulation</strong>.</p></li>
-<li><p><strong>Find the inputs and outputs.</strong> Point to a setting and then the view that helps you inspect its effect.</p></li>
-<li><p><strong>Introduce one example event.</strong> Use <strong>Generate burst</strong> to add a brief example signal. You do not need to explain its physical units.</p></li>
-<li><p><strong>Compare the views.</strong> Ask what each view tells us and where its information comes from.</p></li>
-</ol>
-<p>The goal is to explain the Digital Twin workflow. We are not measuring instrument performance or changing a hardware configuration during this tour.</p>
+<p>Find the instrument. Select <strong>Start simulation</strong>, the label of the existing start control. Inspect the surroundings and how the scene changes over time.</p>
+<p>A scene helps us see position. A graph may help us follow information over time. Each view has a different purpose. Check what it shows and where its information comes from.</p>
 <div class="ce-simulator-embed">
   <iframe src="https://francesco-basciani.github.io/crystal-eye-simulator/" title="Crystal Eye Digital Twin demonstration" loading="lazy" allowfullscreen></iframe>
 </div>
 </section>
-<section id="connect-the-tour-to-the-feedback-picture">
-<h2>Connect the tour to the feedback picture<a class="headerlink" href="#connect-the-tour-to-the-feedback-picture" title="Link to this heading">#</a></h2>
-<p>Which information can we inspect here? What would be needed to compare it with real observations, apply an approved real-system action and check its effect? Use these questions to connect the demonstration to the <a class="reference internal" href="one-event.html"><span class="std std-doc">feedback loop</span></a>, without suggesting that the full loop is already connected to hardware.</p>
+<section id="show-one-example-event">
+<h2>5.3 Show one example event<a class="headerlink" href="#show-one-example-event" title="Link to this heading">#</a></h2>
+<p>Use <strong>Generate burst</strong> for one example signal. Inspect one view at a time. Ask which information comes from the model and which setting was chosen by the user.</p>
+<p>The demonstration makes parts of the digital workflow visible. Closing the physical loop would also require real observations, an approved action applied to the instrument and new observations of its effect. Changing a control in the demonstration does not establish that physical connection.</p>
+<p>Next, return to the lesson and distinguish three kinds of information.</p>
 </section>
 </section>
 
@@ -561,10 +553,9 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#start-with-the-instrument-and-its-context">Start with the instrument and its context</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-the-demonstration-shows">What the demonstration shows</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-guided-tour-without-physics-calculations">A guided tour, without physics calculations</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#connect-the-tour-to-the-feedback-picture">Connect the tour to the feedback picture</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#introduce-the-crystal-eye-demonstration">5.1 Introduce the Crystal Eye demonstration</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#open-the-demonstration">5.2 Open the demonstration</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#show-one-example-event">5.3 Show one example event</a></li>
 </ul>
   </nav></div>
 

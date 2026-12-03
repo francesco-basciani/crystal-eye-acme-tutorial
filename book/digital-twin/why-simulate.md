@@ -5,33 +5,27 @@ CRYSTAL EYE DIGITAL TWIN / 02
 :::
 
 :::{container} ce-page-lead
-Understand what is happening, explore what could happen and make better-informed decisions.
+Ask what is happening now, what might happen next and what we should check or change.
 :::
 
-## Three useful questions
+## 2. Three useful questions
 
 | Question | What the Digital Twin can help us do |
 | :--- | :--- |
-| **What is happening?** | Bring the current information about a system together |
-| **What could happen?** | Explore a scenario using a model |
+| **What is happening now?** | Bring the current information about a system together |
+| **What might happen next?** | Explore a possible future use or assess a maintenance option |
 | **What should we check or change?** | Use the result as evidence for a decision |
 
-The question comes first. We do not need to model every detail of a system to answer one useful question.
+**What is happening now?** Collect observations about the engine. Keep clear which engine they describe and when they were recorded.
 
-## A familiar example
+**What might happen next?** Use the model and the history of that engine to explore possible outcomes. Examine a possible future use or assess a maintenance option.
 
-Two engines can have the same design but different histories. A sensor reading tells us something about the present. The question we want to explore is what may happen to **this engine** under a possible future use, and what maintenance option is worth assessing.
+**What should we check or change?** Engineers review the evidence and decide whether an inspection or maintenance action is appropriate. The prediction supports that decision. It does not replace their judgement.
 
-A model tied to its observations and history helps engineers examine those possibilities. Its output is evidence to review, not a certain prediction or an automatic instruction to maintain the engine. A simple alarm or feedback controller does not, by itself, establish a Digital Twin.
+Two engines can have the same design. A general model tells us about that design. A twin linked to one engine also carries its own history, configuration and observations. That helps us ask about **this engine, in these conditions**.
 
-This is a simplified teaching example. It explains why combining an individual system's data, history and model can help a decision before action on the real system.
+Prediction alone is not unique to Digital Twins. The useful connection here is between a model and the changing information about **one specific engine**.
 
-## A picture, a record and a model have different jobs
+A graph may help us see a trend. A 3D view may help us find a part. To understand their value, we need to know what they represent and which question they help answer.
 
-A picture shows appearance or position. A record tells us what was reported and when. A model helps us reason about behaviour. A Digital Twin workflow brings these roles together for a particular purpose.
-
-A moving 3D scene alone does not establish a connection to current measurements. The questions to ask are: **which system, which data, which model, and which decision?**
-
-## Why this matters for software engineering
-
-People must be able to follow a result back to its inputs. They also need to know when information is old or a model has changed. Clear data handling and version records make the explanation useful beyond a single demonstration.
+The key idea: assess what might happen and which intervention is worth considering **before acting on the real system**.

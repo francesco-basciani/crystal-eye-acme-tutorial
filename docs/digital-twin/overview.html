@@ -277,7 +277,7 @@
 <li class="toctree-l1"><a class="reference internal" href="simulator.html">Explore the Crystal Eye Digital Twin</a></li>
 <li class="toctree-l1"><a class="reference internal" href="read-results.html">Observed, predicted or chosen?</a></li>
 <li class="toctree-l1"><a class="reference internal" href="validation.html">Keep the Digital Twin useful over time</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Explain the Digital Twin in your own words</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Bring the idea together</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -436,13 +436,10 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#digital-model-digital-shadow-digital-twin">Digital Model, Digital Shadow, Digital Twin</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#where-people-fit-into-the-loop">Where people fit into the loop</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#one-aircraft-engine-and-its-own-digital-twin">One aircraft engine and its own Digital Twin</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-idea-in-plain-words">The idea in plain words</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#our-route-through-the-lesson">Our route through the lesson</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#model-shadow-twin">1.1 Model / Shadow / Twin</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#one-aircraft-engine">1.2 One aircraft engine</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-return-to-the-real-engine">1.3 The return to the real engine</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#digital-thread-and-crystal-eye">1.4 Digital Thread and Crystal Eye</a></li>
 </ul>
             </nav>
         </div>
@@ -460,82 +457,40 @@
 <p>CRYSTAL EYE DIGITAL TWIN / 01</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>A Digital Twin is a digital representation of a particular system. Data help us check it, update it and use it to answer questions about that system.</p>
+<p>Start with how information moves. Then follow one engine, the return to the real system and its information history.</p>
 </div>
-<section id="digital-model-digital-shadow-digital-twin">
-<h2>Digital Model, Digital Shadow, Digital Twin<a class="headerlink" href="#digital-model-digital-shadow-digital-twin" title="Link to this heading">#</a></h2>
-<p>Start with <strong>how information moves</strong> between the real system and its digital representation. The distinction below follows the data-integration classification reported in <a class="reference external" href="https://publications.sba-research.org/publications/2019%20-%20MEckhart%20-%20Digital%20Twins%20for%20CPS.pdf#page=6">Eckhart and Ekelhart, section 2.1.2 and Table 1</a>, following Kritzinger and colleagues.</p>
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/model-shadow-twin-mobile.svg"><img src="../_static/digital-twin/model-shadow-twin.svg" alt="Data-integration classification: Digital Model has manual exchange in both directions; Digital Shadow has automatic real-to-digital exchange and manual return; Digital Twin has automatic exchange in both directions."></picture><p class="ce-dt-caption">One classification by data integration. Solid arrows mean automatic exchange; dashed arrows mean manual exchange. Automatic exchange does not mean that people lose control of decisions.</p></div>
+<p><span id="digital-model-digital-shadow-digital-twin"></span></p>
+<section id="model-shadow-twin">
+<h2>1.1 Model / Shadow / Twin<a class="headerlink" href="#model-shadow-twin" title="Link to this heading">#</a></h2>
+<p>One classification looks at <strong>how information moves</strong> between a real system and its digital representation. The distinction below follows the data-integration classification reported in <a class="reference external" href="https://publications.sba-research.org/publications/2019%20-%20MEckhart%20-%20Digital%20Twins%20for%20CPS.pdf#page=6">Eckhart and Ekelhart, section 2.1.2 and Table 1</a>, following Kritzinger and colleagues.</p>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/model-shadow-twin-mobile.svg"><img src="../_static/digital-twin/model-shadow-twin.svg" alt="Data-integration classification: Digital Model has manual exchange in both directions; Digital Shadow has automatic real-to-digital exchange and manual return; Digital Twin has automatic exchange in both directions."></picture><p class="ce-dt-caption">One classification by data integration. Solid arrows mean automatic exchange; dashed arrows mean manual exchange. People may still approve decisions.</p></div>
 <ul class="simple">
-<li><p><strong>Digital Model:</strong> a digital representation with no automatic exchange with the real system. People transfer the information.</p></li>
-<li><p><strong>Digital Shadow:</strong> real-system data automatically update the representation. The return is manual.</p></li>
-<li><p><strong>Digital Twin, in this classification:</strong> automatic exchange in both directions. Decisions can still require human approval.</p></li>
+<li><p><strong>Digital Model:</strong> no automatic exchange with the real system. People transfer the information.</p></li>
+<li><p><strong>Digital Shadow:</strong> data automatically arrive from the real system. The return is manual.</p></li>
+<li><p><strong>Digital Twin, in this classification:</strong> automatic exchange <strong>in both directions</strong>. People can still approve decisions.</p></li>
 </ul>
-<p>The distinction concerns <strong>data exchange</strong>, not the quality of a 3D image or the ability to predict. A Model or Shadow can also support predictions.</p>
-<section id="where-people-fit-into-the-loop">
-<h3>Where people fit into the loop<a class="headerlink" href="#where-people-fit-into-the-loop" title="Link to this heading">#</a></h3>
-<p>Our engine example below shows a <strong>human-mediated workflow</strong>: experts decide and technicians perform maintenance. This illustrates the physical feedback loop; it does not document all the automatic links required by the strict classification above. When describing a system, name the definition you use and show which connections actually exist.</p>
-<p>For <strong>Crystal Eye</strong>, the current demonstration uses replayed context and modelled responses. It establishes neither a live automatic detector-data link nor an automatic return to a physical instrument.</p>
-<div class="dropdown admonition">
-<p class="admonition-title">Another useful term: Digital Thread</p>
-<p>A <strong>Digital Thread</strong> links information across a system’s life: design, versions, observations and maintenance records. It helps us follow where information came from and what changed. It is not a fourth category in the exchange-direction classification. See <a class="reference external" href="https://publications.sba-research.org/publications/2019%20-%20MEckhart%20-%20Digital%20Twins%20for%20CPS.pdf#page=8">Eckhart and Ekelhart, section 2.2</a>.</p>
-</div>
+<p>This is one classification, not a universal definition. It describes data exchange, not the quality of a prediction. A Model or Shadow can also support predictions.</p>
+<p><span id="one-aircraft-engine-and-its-own-digital-twin"></span></p>
 </section>
+<section id="one-aircraft-engine">
+<h2>1.2 One aircraft engine<a class="headerlink" href="#one-aircraft-engine" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/engine-and-twin-mobile.svg"><img src="../_static/digital-twin/engine-and-twin.svg" alt="An individual aircraft engine sends measurements and history to its Digital Twin. Experts review model evidence, approve a real intervention and record what happened. New observations refresh the twin."></picture><p class="ce-dt-caption">Simplified teaching workflow. Experts decide on real maintenance; its record and new observations update the twin. No engine measurements or forecasts are presented here.</p></div>
+<p>Imagine two engines of the same design, used on different flights. They now have different histories. We ask: <strong>how might this particular engine behave next?</strong></p>
+<p>Sensors tell us about its condition today. An alarm can flag a problem. The twin connects this engine’s <strong>identity</strong>, measurements, configuration and <strong>history</strong> with a model. Engineers use it to explore possible future use and assess maintenance options.</p>
+<p>Experts review the evidence. Technicians carry out the approved intervention on the <strong>real engine</strong>. They record what was done and collect <strong>new observations</strong>. Both update the twin.</p>
 </section>
-<section id="one-aircraft-engine-and-its-own-digital-twin">
-<h2>One aircraft engine and its own Digital Twin<a class="headerlink" href="#one-aircraft-engine-and-its-own-digital-twin" title="Link to this heading">#</a></h2>
-<p>Imagine two engines of the same design. They have different flight histories and operating conditions. We want to understand <strong>how this particular engine might behave next</strong>, and assess maintenance options before intervening.</p>
-<p><strong>Sensors show what is happening now.</strong> The Digital Twin combines measurements, the history of that engine and a model to explore possible future behaviour. Engineers use the evidence to decide what to inspect or maintain on the real engine.</p>
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/engine-and-twin-mobile.svg"><img src="../_static/digital-twin/engine-and-twin.svg" alt="An individual aircraft engine sends measurements and history to its Digital Twin. The model explores future behaviour and maintenance options. Engineers approve a real intervention; its record and new measurements update the twin."></picture><p class="ce-dt-caption">Simplified teaching workflow: measurements and engine history support predictions; engineers decide on real maintenance; the maintenance record and new observations update the twin. No engine measurements or forecasts are presented here.</p></div>
-<p>This is a real application area: <a class="reference external" href="https://www.rolls-royce.com/innovation/digital/digital-twin.aspx">Rolls-Royce describes using engine Digital Twins</a> to support maintenance schedules based on the conditions of individual engines. Our diagram simplifies the idea; it is not a description of their internal software or maintenance procedure.</p>
-<p>The useful question is: <strong>“What might happen to this engine, and which intervention should we assess before acting?”</strong> An alarm alone does not require a Digital Twin. The value here is the model tied to the history and condition of one specific engine.</p>
+<section id="the-return-to-the-real-engine">
+<h2>1.3 The return to the real engine<a class="headerlink" href="#the-return-to-the-real-engine" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/engine-and-twin-mobile.svg"><img src="../_static/digital-twin/engine-and-twin.svg" alt="An individual aircraft engine sends measurements and history to its Digital Twin. Experts review model evidence, approve a real intervention and record what happened. New observations refresh the twin."></picture><p class="ce-dt-caption">Simplified teaching workflow. Experts decide on real maintenance; its record and new observations update the twin. No engine measurements or forecasts are presented here.</p></div>
+<p>This example shows a <strong>human-mediated loop</strong>: people perform the maintenance. It does not demonstrate every automatic link in the stricter classification.</p>
+<p><a class="reference external" href="https://www.rolls-royce.com/innovation/digital/digital-twin.aspx">Rolls-Royce describes using engine Digital Twins</a> to support maintenance based on individual engine conditions. Our example is simplified. It does not describe their internal software or an actual diagnosis.</p>
+<p><span id="where-people-fit-into-the-loop"></span></p>
 </section>
-<section id="the-idea-in-plain-words">
-<h2>The idea in plain words<a class="headerlink" href="#the-idea-in-plain-words" title="Link to this heading">#</a></h2>
-<p>For this lesson, use three questions:</p>
-<ul class="simple">
-<li><p><strong>What real system are we talking about?</strong> Give it a clear identity.</p></li>
-<li><p><strong>What information connects it to the digital representation?</strong> Know the source and time of the data.</p></li>
-<li><p><strong>How does a decision return to the real system?</strong> Experts carry out an approved intervention, then record it and check new observations.</p></li>
-</ul>
-<p>This is a teaching explanation, not a claim that one formal definition covers every Digital Twin. <a class="reference external" href="https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8356.pdf">NIST’s introduction</a> discusses representations, state and the connection with real-world systems.</p>
-</section>
-<section id="our-route-through-the-lesson">
-<h2>Our route through the lesson<a class="headerlink" href="#our-route-through-the-lesson" title="Link to this heading">#</a></h2>
-<div class="pst-scrollable-table-container"><table class="table">
-<thead>
-<tr class="row-odd"><th class="head text-left"><p>Step</p></th>
-<th class="head text-left"><p>Question</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td class="text-left"><p><strong>1 · The idea</strong></p></td>
-<td class="text-left"><p>What is a Digital Twin?</p></td>
-</tr>
-<tr class="row-odd"><td class="text-left"><p><a class="reference internal" href="why-simulate.html"><span class="std std-doc"><strong>2 · The purpose</strong></span></a></p></td>
-<td class="text-left"><p>What does it help us understand?</p></td>
-</tr>
-<tr class="row-even"><td class="text-left"><p><a class="reference internal" href="model.html"><span class="std std-doc"><strong>3 · The connection</strong></span></a></p></td>
-<td class="text-left"><p>What links the real and digital sides?</p></td>
-</tr>
-<tr class="row-odd"><td class="text-left"><p><a class="reference internal" href="one-event.html"><span class="std std-doc"><strong>4 · The feedback loop</strong></span></a></p></td>
-<td class="text-left"><p>How can new information lead to an improvement?</p></td>
-</tr>
-<tr class="row-even"><td class="text-left"><p><a class="reference internal" href="simulator.html"><span class="std std-doc"><strong>5 · Crystal Eye</strong></span></a></p></td>
-<td class="text-left"><p>What can we explore in this demonstration?</p></td>
-</tr>
-<tr class="row-odd"><td class="text-left"><p><a class="reference internal" href="read-results.html"><span class="std std-doc"><strong>6 · Evidence</strong></span></a></p></td>
-<td class="text-left"><p>Which values were observed and which were predicted?</p></td>
-</tr>
-<tr class="row-even"><td class="text-left"><p><a class="reference internal" href="validation.html"><span class="std std-doc"><strong>7 · Keeping it useful</strong></span></a></p></td>
-<td class="text-left"><p>How do we check changes over time?</p></td>
-</tr>
-<tr class="row-odd"><td class="text-left"><p><a class="reference internal" href="next-test.html"><span class="std std-doc"><strong>8 · Your explanation</strong></span></a></p></td>
-<td class="text-left"><p>Can you describe the whole idea without equations?</p></td>
-</tr>
-</tbody>
-</table>
-</div>
+<section id="digital-thread-and-crystal-eye">
+<h2>1.4 Digital Thread and Crystal Eye<a class="headerlink" href="#digital-thread-and-crystal-eye" title="Link to this heading">#</a></h2>
+<p>A <strong>Digital Thread</strong> links information across a system’s life, such as designs, versions and maintenance records. It is not a fourth level in the three-part classification. See <a class="reference external" href="https://publications.sba-research.org/publications/2019%20-%20MEckhart%20-%20Digital%20Twins%20for%20CPS.pdf#page=8">Eckhart and Ekelhart, section 2.2</a>.</p>
+<p>For <strong>Crystal Eye</strong>, the current demonstration uses replayed context and modelled responses. It does not demonstrate live detector measurements or automatic actions on a physical instrument.</p>
+<p>Next, follow the connections, the questions they help answer and the checks we need.</p>
 </section>
 </section>
 
@@ -605,13 +560,10 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#digital-model-digital-shadow-digital-twin">Digital Model, Digital Shadow, Digital Twin</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#where-people-fit-into-the-loop">Where people fit into the loop</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#one-aircraft-engine-and-its-own-digital-twin">One aircraft engine and its own Digital Twin</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-idea-in-plain-words">The idea in plain words</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#our-route-through-the-lesson">Our route through the lesson</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#model-shadow-twin">1.1 Model / Shadow / Twin</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#one-aircraft-engine">1.2 One aircraft engine</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-return-to-the-real-engine">1.3 The return to the real engine</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#digital-thread-and-crystal-eye">1.4 Digital Thread and Crystal Eye</a></li>
 </ul>
   </nav></div>
 

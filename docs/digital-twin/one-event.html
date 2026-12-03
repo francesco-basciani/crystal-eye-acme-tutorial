@@ -277,7 +277,7 @@
 <li class="toctree-l1"><a class="reference internal" href="simulator.html">Explore the Crystal Eye Digital Twin</a></li>
 <li class="toctree-l1"><a class="reference internal" href="read-results.html">Observed, predicted or chosen?</a></li>
 <li class="toctree-l1"><a class="reference internal" href="validation.html">Keep the Digital Twin useful over time</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Explain the Digital Twin in your own words</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Bring the idea together</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -436,10 +436,10 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-the-physical-return-path">Follow the physical return path</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-engine-example-from-prediction-to-intervention">The engine example, from prediction to intervention</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#two-different-updates">Two different updates</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-this-means-for-crystal-eye">What this means for Crystal Eye</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#measurements-and-digital-state">4.1 Measurements and digital state</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#approve-and-act-on-the-real-system">4.2 Approve and act on the real system</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#observe-again">4.3 Observe again</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-the-state-or-review-the-model">4.4 Update the state or review the model</a></li>
 </ul>
             </nav>
         </div>
@@ -457,34 +457,33 @@
 <p>CRYSTAL EYE DIGITAL TWIN / 04</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>The complete loop connects measurements, digital decisions, actions on the real system and new measurements of their effect.</p>
+<p>Measurements and digital state → approve and act → observe again → update the state or review the model.</p>
 </div>
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop for Crystal Eye. The orange return path changes real operation; new measurements verify the effect and refresh the twin. The current demo uses replayed context and modelled responses: live detector measurement and physical-command connections are not demonstrated.</p></div>
-<section id="follow-the-physical-return-path">
-<h2>Follow the physical return path<a class="headerlink" href="#follow-the-physical-return-path" title="Link to this heading">#</a></h2>
-<ol class="arabic simple">
-<li><p><strong>Measure.</strong> Read the real system and record source, time and conditions.</p></li>
-<li><p><strong>Explore.</strong> Update the digital state and use the model to examine a possible action.</p></li>
-<li><p><strong>Approve and apply.</strong> Review the choice and carry out the approved intervention on the intended real system. Record what was actually done.</p></li>
-<li><p><strong>Measure again.</strong> Observe the physical effect after the action.</p></li>
-<li><p><strong>Compare and update.</strong> Compare that new observation with the expectation for the same later situation. Refresh the digital state and review any difference.</p></li>
-</ol>
-<p>The return path to the physical system is part of the complete cycle shown here. A changed value on the screen is not an applied action. A recommendation is not a completed intervention; new observations are needed to check the physical effect.</p>
+<section id="measurements-and-digital-state">
+<h2>4.1 Measurements and digital state<a class="headerlink" href="#measurements-and-digital-state" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop. The current Crystal Eye demonstration uses replayed context and modelled responses; live detector measurements and physical-command links are not demonstrated.</p></div>
+<p>Information from the real system reaches the twin. A decision informed by the model leads to a real intervention. Records and new observations then come back to update the twin.</p>
+<p>In the engine example, measurements and records describe its current condition and history. Keep the source, time and configuration clear. They update the <strong>digital state</strong>: what the software currently knows about this engine.</p>
+<p>Use the model to explore a possible future use or assess a maintenance option. Ask what behaviour to expect under those conditions. This is an expectation to review, not a promise that the model can predict every problem.</p>
 </section>
-<section id="the-engine-example-from-prediction-to-intervention">
-<h2>The engine example, from prediction to intervention<a class="headerlink" href="#the-engine-example-from-prediction-to-intervention" title="Link to this heading">#</a></h2>
-<p>Measurements and the engine’s history update its twin. Engineers use the model to explore how that engine might behave under a possible future use, or to assess a maintenance option. This adds a prediction to the picture of its current condition.</p>
-<p>Experts review the evidence and decide on an inspection or maintenance action. The intervention changes the <strong>real engine</strong>. They record what was actually done. New observations after the intervention update the digital state and help check expectations for the corresponding conditions and time.</p>
-<p>This is a simplified workflow, not an actual engine diagnosis or maintenance instruction. A prediction can be wrong. Differences call for investigation; the model does not replace engineering judgement.</p>
+<section id="approve-and-act-on-the-real-system">
+<h2>4.2 Approve and act on the real system<a class="headerlink" href="#approve-and-act-on-the-real-system" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop. The current Crystal Eye demonstration uses replayed context and modelled responses; live detector measurements and physical-command links are not demonstrated.</p></div>
+<p>Engineers review the evidence and decide what to do. Technicians carry out any approved inspection or maintenance on the <strong>real engine</strong>. This is the physical return path. It can involve people; it does not have to be an automatic command.</p>
+<p>A recommendation on screen does not mean that maintenance has happened. Record <strong>what was actually done</strong>, to which engine and when. If a part or setting changed, update that information too.</p>
 </section>
-<section id="two-different-updates">
-<h2>Two different updates<a class="headerlink" href="#two-different-updates" title="Link to this heading">#</a></h2>
-<p><strong>Updating the digital state</strong> means bringing in the latest observed condition of the real system. <strong>Updating the model</strong> means changing how the model represents behaviour; this needs a separate reason, review and check. Human review of model and data problems is discussed in <a class="reference external" href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651">NIST’s human-centred update framework</a>.</p>
-<p>Fresh observations help keep the digital state aligned with the real system. This does not guarantee perfect agreement at every instant. Keep the observation time visible and investigate differences rather than forcing the model to match.</p>
+<section id="observe-again">
+<h2>4.3 Observe again<a class="headerlink" href="#observe-again" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop. The current Crystal Eye demonstration uses replayed context and modelled responses; live detector measurements and physical-command links are not demonstrated.</p></div>
+<p>Collect <strong>new observations</strong>. Compare them with the expectation for the corresponding time and operating conditions. Do not compare a prediction about future use with a reading from before the intervention.</p>
+<p>The cycle is: <strong>observe → explore possible outcomes → review → intervene on the real system → record → observe again</strong>. The new information brings the digital state up to date.</p>
 </section>
-<section id="what-this-means-for-crystal-eye">
-<h2>What this means for Crystal Eye<a class="headerlink" href="#what-this-means-for-crystal-eye" title="Link to this heading">#</a></h2>
-<p>The diagram explains a complete conceptual connection to a physical Crystal Eye counterpart. It does not claim that such a command link is already operating. The current demonstration uses replayed context and modelled responses; live detector measurements, physical commands and verification of their real effect are not demonstrated here.</p>
+<section id="update-the-state-or-review-the-model">
+<h2>4.4 Update the state or review the model<a class="headerlink" href="#update-the-state-or-review-the-model" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop. The current Crystal Eye demonstration uses replayed context and modelled responses; live detector measurements and physical-command links are not demonstrated.</p></div>
+<p>Updating the state is different from changing the model. A maintenance record or new reading updates what we know about the engine. Changing how the model describes behaviour needs a separate reason, review and check. <a class="reference external" href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651">NIST’s human-centred update framework</a> discusses review of model and data problems.</p>
+<p>If observations differ from expectations, investigate the data, the conditions and the assumptions. Do not change the model just to make the values look equal.</p>
+<p>For Crystal Eye, this is a <strong>complete conceptual workflow</strong>. The current demonstration uses replayed context and modelled responses. It does not demonstrate live detector measurements or physical commands to an instrument.</p>
 </section>
 </section>
 
@@ -554,10 +553,10 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-the-physical-return-path">Follow the physical return path</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-engine-example-from-prediction-to-intervention">The engine example, from prediction to intervention</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#two-different-updates">Two different updates</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-this-means-for-crystal-eye">What this means for Crystal Eye</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#measurements-and-digital-state">4.1 Measurements and digital state</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#approve-and-act-on-the-real-system">4.2 Approve and act on the real system</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#observe-again">4.3 Observe again</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#update-the-state-or-review-the-model">4.4 Update the state or review the model</a></li>
 </ul>
   </nav></div>
 

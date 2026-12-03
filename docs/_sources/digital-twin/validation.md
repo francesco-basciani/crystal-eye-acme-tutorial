@@ -5,16 +5,10 @@ CRYSTAL EYE DIGITAL TWIN / 07
 :::
 
 :::{container} ce-page-lead
-A useful Digital Twin needs care as the system, its data and our understanding change.
+Keep history, record changes and distinguish software checks from comparisons with the real system.
 :::
 
-## Update for a reason
-
-A change in a plot is a reason to investigate. It is not, on its own, a reason to rewrite the model. Check the source, timing and context first.
-
-When a change is justified, keep the old version and record what changed, who reviewed it and how the new version was checked. This lets us understand older results as well as new ones.
-
-## Check the software and the connection to reality
+## 7. Keep the Digital Twin useful
 
 | Software question | System question |
 | :--- | :--- |
@@ -24,16 +18,18 @@ When a change is justified, keep the old version and record what changed, who re
 | Can we repeat a known test? | Does it remain useful under other relevant conditions? |
 | Was the approved intervention recorded for the right system? | What did a new observation show after the action? |
 
-These questions need software expertise and domain expertise working together. A test that passes does not prove that every model assumption is right.
+The system, the data and the software can all change. Keep enough **history** to explain a result after a change.
 
-## The update cycle needs people
+If the model improves, record what changed, why it changed and how it was checked. Keep the earlier **version** so that older results remain understandable.
 
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop for Crystal Eye. The orange return path changes real operation; new measurements verify the effect and refresh the twin. The current demo uses replayed context and modelled responses: live detector measurement and physical-command connections are not demonstrated.</p></div>
+A **software test** may check whether the right data reached the right part of the program, or whether an update appears in the correct view.
 
-For a real-system intervention, check which system was affected, what was actually done, and the next observations of its effect. Refresh the digital state from that observation. Keep a correction to the behavioural model as a separate reviewed change.
+For a real intervention, check which system was affected and what was actually done. Update its configuration and history, then use new observations to check its condition.
 
-## A useful lesson from space software
+A comparison with the **real system** asks whether the model describes the situation well enough for the purpose. It needs relevant observations and people who understand the instrument.
 
-NASA's [JSTAR Digital Twins](https://www.nasa.gov/jstar-digital-twins/) uses software representations to support testing spacecraft systems before relying on physical hardware. It is an example of a software-engineering use of Digital Twins; it is not evidence that Crystal Eye has the same implementation.
+Passing a software test tells us about what that test checked. It does not prove that every assumption about the instrument is right.
 
-Our focus is the same practical habit: make the system understandable, make the evidence traceable, and check a change before trusting it.
+Run a known example again after a software change. If its behaviour changed, investigate why.
+
+Software experts and domain experts work together to keep information clear, record changes and review the evidence.

@@ -277,7 +277,7 @@
 <li class="toctree-l1"><a class="reference internal" href="simulator.html">Explore the Crystal Eye Digital Twin</a></li>
 <li class="toctree-l1"><a class="reference internal" href="read-results.html">Observed, predicted or chosen?</a></li>
 <li class="toctree-l1"><a class="reference internal" href="validation.html">Keep the Digital Twin useful over time</a></li>
-<li class="toctree-l1"><a class="reference internal" href="next-test.html">Explain the Digital Twin in your own words</a></li>
+<li class="toctree-l1"><a class="reference internal" href="next-test.html">Bring the idea together</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Workshop reference</span></p>
 <ul class="nav bd-sidenav">
@@ -436,9 +436,9 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#give-the-system-an-identity">Give the system an identity</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carry-meaning-with-the-data">Carry meaning with the data</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#connect-software-through-clear-interfaces">Connect software through clear interfaces</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#identify-connect-understand">3.1 Identify / Connect / Understand</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-meaning-with-the-data">3.2 Keep meaning with the data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#connect-the-software">3.3 Connect the software</a></li>
 </ul>
             </nav>
         </div>
@@ -456,16 +456,18 @@
 <p>CRYSTAL EYE DIGITAL TWIN / 03</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>The connection needs an identifiable system, meaningful data and a model suited to the question.</p>
+<p>Identify the system, keep meaning with its data and connect the software through clear interfaces.</p>
 </div>
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/twin-layers-mobile.svg"><img src="../_static/digital-twin/twin-layers.svg" alt="Three connected responsibilities: identify the system, maintain its digital state, and support understanding and decisions."></picture><p class="ce-dt-caption">The Digital Twin brings identity, data, models and decisions together. The display is one way to explore this information.</p></div>
-<section id="give-the-system-an-identity">
-<h2>Give the system an identity<a class="headerlink" href="#give-the-system-an-identity" title="Link to this heading">#</a></h2>
-<p>The digital representation must tell us which system or configuration it refers to. A result for one instrument version should not silently be presented as a result for another.</p>
-<p>A measurement from Engine B must not update the twin of Engine A. A maintenance record must also identify the engine and the intervention actually carried out. The same software issue appears whenever several devices or configurations share similar data.</p>
+<section id="identify-connect-understand">
+<h2>3.1 Identify / Connect / Understand<a class="headerlink" href="#identify-connect-understand" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/twin-layers-mobile.svg"><img src="../_static/digital-twin/twin-layers.svg" alt="Three connected responsibilities: identify the system, maintain its digital state, and support understanding and decisions."></picture><p class="ce-dt-caption">Identify the system, connect meaningful information and help people understand the result.</p></div>
+<p><strong>Identify</strong>, <strong>connect</strong> and <strong>understand</strong> give us a useful path.</p>
+<p>First, identify the system. In our example, it is Engine A. If several engines look alike, keep their information separate. The same applies to instruments with different settings or histories.</p>
+<p>Next, connect the information. We need its <strong>source</strong>, its <strong>time</strong> and its meaning. Was it measured? Did a model produce it? Did a person choose it?</p>
+<p><span id="carry-meaning-with-the-data"></span></p>
 </section>
-<section id="carry-meaning-with-the-data">
-<h2>Carry meaning with the data<a class="headerlink" href="#carry-meaning-with-the-data" title="Link to this heading">#</a></h2>
+<section id="keep-meaning-with-the-data">
+<h2>3.2 Keep meaning with the data<a class="headerlink" href="#keep-meaning-with-the-data" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head text-left"><p>Keep with a value</p></th>
@@ -491,12 +493,15 @@
 </tbody>
 </table>
 </div>
-<p>Data may arrive from sensors, stored measurements or a replay. Those sources should be labelled clearly rather than presented as equivalent. For a physical return path, also record the approved intervention and whether it was carried out on the intended engine. A recommendation on screen is not a completed maintenance action.</p>
+<p>Suppose a reading from Engine B is attached to Engine A. The software may accept it and the screen may look normal. But the information describes the wrong engine. A maintenance record also needs the right identity: an intervention on Engine A must be recorded for Engine A.</p>
+<p>Or suppose a reading is from Engine A, but it is old. It may still be useful as history. Show that it describes an earlier situation. If the latest reading is missing, make that clear too.</p>
 </section>
-<section id="connect-software-through-clear-interfaces">
-<h2>Connect software through clear interfaces<a class="headerlink" href="#connect-software-through-clear-interfaces" title="Link to this heading">#</a></h2>
-<p>One part collects or reads data. Another maintains the digital state. Models produce expected behaviour, and views help people inspect the result. These are logical responsibilities, not a claim that the application uses separate deployed services.</p>
-<p>The software agreement between parts must make field meanings and missing information clear. Otherwise, a correct calculation can be attached to the wrong system, time or context.</p>
+<section id="connect-the-software">
+<h2>3.3 Connect the software<a class="headerlink" href="#connect-the-software" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/twin-layers-mobile.svg"><img src="../_static/digital-twin/twin-layers.svg" alt="Three connected responsibilities: identify the system, maintain its digital state, and support understanding and decisions."></picture><p class="ce-dt-caption">Identify the system, connect meaningful information and help people understand the result.</p></div>
+<p>Different parts of the software must agree on what they send and receive. That agreement is an <strong>interface</strong>. It includes the meaning of the information, not just its format.</p>
+<p>One part may read data. Another may run a model. Another may record the approved intervention and what technicians actually did. A changed part or setting belongs in the configuration and history. New observations then help check the engine after the intervention.</p>
+<p>A user should be able to ask <strong>where a result came from</strong> and <strong>which situation it describes</strong>.</p>
 </section>
 </section>
 
@@ -566,9 +571,9 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#give-the-system-an-identity">Give the system an identity</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carry-meaning-with-the-data">Carry meaning with the data</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#connect-software-through-clear-interfaces">Connect software through clear interfaces</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#identify-connect-understand">3.1 Identify / Connect / Understand</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keep-meaning-with-the-data">3.2 Keep meaning with the data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#connect-the-software">3.3 Connect the software</a></li>
 </ul>
   </nav></div>
 

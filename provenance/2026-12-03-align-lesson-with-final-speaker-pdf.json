@@ -1,0 +1,44 @@
+{
+  "task": "Restore public Digital Twin lesson flow to the final studied speaker PDF",
+  "date": "2026-12-03",
+  "author_request": "Riporta notebook su github a quel flusso, quello dell’ultimo pdf del discorso",
+  "reference_pdf": "ACME_30min_Discorso_con_immagini_nel_testo.pdf",
+  "reference_pdf_sha256": "1dc0d58610c8b11923fe7c5684846f5432dde4dd01ac26c4f6a7de2e6078a3ad",
+  "reference_blocks": [
+    "1.1 Model / Shadow / Twin",
+    "1.2 One aircraft engine",
+    "1.3 The return to the real engine",
+    "1.4 Digital Thread and Crystal Eye",
+    "2. Three useful questions",
+    "3.1 Identify / Connect / Understand",
+    "3.2 Keep meaning with the data",
+    "3.3 Connect the software",
+    "4.1 Measurements and digital state",
+    "4.2 Approve and act on the real system",
+    "4.3 Observe again",
+    "4.4 Update the state or review the model",
+    "5.1 Introduce the Crystal Eye demonstration",
+    "5.2 Open the demonstration",
+    "5.3 Show one example event",
+    "6. Observed / Predicted / Chosen",
+    "7. Keep the Digital Twin useful",
+    "8. Bring the idea together"
+  ],
+  "changes": [
+    "Eight pages follow the 18 PDF blocks in the same sequence and with matching numbered headings",
+    "Digital Thread/CE limits follow engine and real intervention",
+    "Connections and feedback topics follow PDF subsections with matching figures",
+    "Final page starts with feedback/closure, then optional exercise/readings, and ends with retained video",
+    "Historical PDF fragment links preserved; presenter notes remain excluded"
+  ],
+  "validation": [
+    "Full Jupyter Book --all -W --keep-going build passed",
+    "18 generated HTML headings match PDF manifest exactly in sequence and title",
+    "All PDF fragment targets present exactly once",
+    "Reference speaker PDF hash unchanged",
+    "Independent ce_coordinator review of actual eight pages and PDF manifest passed",
+    "No Italian presenter-note blocks returned",
+    "git diff --check passed"
+  ],
+  "scope": "Online student-facing lesson and generated navigation only; studied PDF and speaker script unchanged."
+}

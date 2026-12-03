@@ -1,23 +1,29 @@
-# Explain the Digital Twin in your own words
+# Bring the idea together
 
 :::{container} ce-dt-eyebrow
 CRYSTAL EYE DIGITAL TWIN / 08
 :::
 
 :::{container} ce-page-lead
-Measure. Explore. Approve. Act on the real system. Measure again. Compare and update.
+Connect the real system, its information and decisions through a process we can check and explain.
 :::
 
-## A short explanation you can say aloud
+## 8. Bring the idea together
 
-> “Measurements update our digital representation of a system. The model and the history of that particular system help us explore what might happen next and assess an intervention. People review the evidence and carry out any approved intervention on the real system. New measurements show its effect. We compare them with what we expected and update our understanding.”
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop. The current Crystal Eye demonstration uses replayed context and modelled responses; live detector measurements and physical-command links are not demonstrated.</p></div>
 
-## Explain the picture
+Start with a **real system** and one clear question. Build a digital representation that helps with that question. Keep the source, time and meaning of the data clear.
 
-Use the [feedback loop](one-event.md) and describe the arrows to someone who has never heard of a Digital Twin. Start with the real system. Explain where measurements come from, what the digital side adds, how an approved action changes the real system and how the next observation closes the loop.
+Use its data, history and model to explore what might happen next and assess an intervention. Experts review the evidence and carry out any **approved intervention** on the real system. Record the change and **observe again**. Update the twin and check expectations for the relevant conditions.
 
-## A small group exercise
+For Crystal Eye, the demonstration shows the digital representation, orbital context and modelled behaviour. The feedback picture shows the complete cycle, including action on the physical system and a new observation of its effect.
 
+The software-engineering contribution is to make those connections clear: understand the information, follow a result and ask the next useful question.
+
+A Digital Twin helps us connect a system, information and decisions through a process we can **check and explain**.
+
+:::{admonition} Optional group exercise
+:class: dropdown
 Choose a familiar system: an aircraft engine, a lift or a piece of laboratory equipment.
 
 1. Identify the specific system you want to represent.
@@ -27,11 +33,8 @@ Choose a familiar system: an aircraft engine, a lift or a piece of laboratory eq
 5. Describe who reviews the prediction and carries out an approved real intervention.
 6. Name the intervention record and new observations that would update the twin.
 
-No equations are needed. A clear drawing and a clear explanation are enough for this exercise.
-
-## Return to Crystal Eye
-
-The demonstration makes the instrument's digital representation and modelled behaviour visible. The feedback picture explains the wider loop from measurements to approved real-system actions and back to new measurements. Keep clear which parts are demonstrated and which connections would still need to be implemented and checked.
+No equations are needed. A clear drawing and explanation are enough.
+:::
 
 :::{admonition} Further reading
 :class: dropdown

@@ -5,12 +5,10 @@ CRYSTAL EYE DIGITAL TWIN / 05
 :::
 
 :::{container} ce-page-lead
-Use Crystal Eye as a concrete example of a digital representation, its context and the information we can inspect.
+Introduce the instrument, open the demonstration and inspect one example event.
 :::
 
-## Start with the instrument and its context
-
-Crystal Eye is an instrument concept for observing signals from the sky. For this introduction, you only need to recognise the instrument, its position and the information displayed around it.
+## 5.1 Introduce the Crystal Eye demonstration
 
 :::{figure} ../figures/detector-geometry.png
 :alt: Reference image of the segmented Crystal Eye instrument concept
@@ -19,26 +17,26 @@ Crystal Eye is an instrument concept for observing signals from the sky. For thi
 Crystal Eye instrument concept from the supplied workshop material. This reference image does not show an operational instrument connected to the demonstration.
 :::
 
-## What the demonstration shows
+Crystal Eye is an instrument concept for observing signals from the sky. Focus on the instrument, its surroundings and the information shown by the software.
 
-The Crystal Eye Digital Twin demonstration lets us explore an orbital scene, modelled responses and example events through linked views. It uses replayed context and modelled data; a live connection to detector measurements is not demonstrated here.
+The demonstration uses **replayed orbital context** and **modelled responses**: prepared orbital information and results from a model. It does not demonstrate a live connection to detector measurements or commands to a real instrument.
+
+## 5.2 Open the demonstration
 
 <a class="ce-dt-launch" href="https://francesco-basciani.github.io/crystal-eye-simulator/" target="_blank" rel="noopener">Open the Crystal Eye Digital Twin ↗</a>
 
-## A guided tour, without physics calculations
+Find the instrument. Select **Start simulation**, the label of the existing start control. Inspect the surroundings and how the scene changes over time.
 
-1. **Find the instrument.** Point out its position and the surrounding scene.
-2. **Start the time progression.** Observe how the scene and displayed information change. The existing start control is labelled **Start simulation**.
-3. **Find the inputs and outputs.** Point to a setting and then the view that helps you inspect its effect.
-4. **Introduce one example event.** Use **Generate burst** to add a brief example signal. You do not need to explain its physical units.
-5. **Compare the views.** Ask what each view tells us and where its information comes from.
-
-The goal is to explain the Digital Twin workflow. We are not measuring instrument performance or changing a hardware configuration during this tour.
+A scene helps us see position. A graph may help us follow information over time. Each view has a different purpose. Check what it shows and where its information comes from.
 
 <div class="ce-simulator-embed">
   <iframe src="https://francesco-basciani.github.io/crystal-eye-simulator/" title="Crystal Eye Digital Twin demonstration" loading="lazy" allowfullscreen></iframe>
 </div>
 
-## Connect the tour to the feedback picture
+## 5.3 Show one example event
 
-Which information can we inspect here? What would be needed to compare it with real observations, apply an approved real-system action and check its effect? Use these questions to connect the demonstration to the [feedback loop](one-event.md), without suggesting that the full loop is already connected to hardware.
+Use **Generate burst** for one example signal. Inspect one view at a time. Ask which information comes from the model and which setting was chosen by the user.
+
+The demonstration makes parts of the digital workflow visible. Closing the physical loop would also require real observations, an approved action applied to the instrument and new observations of its effect. Changing a control in the demonstration does not establish that physical connection.
+
+Next, return to the lesson and distinguish three kinds of information.
