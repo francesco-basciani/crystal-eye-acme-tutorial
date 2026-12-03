@@ -1,0 +1,32 @@
+{
+  "task": "Replace tank example with an individual aircraft engine and refresh speaker notes",
+  "date": "2026-12-03",
+  "base_revision": "1e19d34d60e38a5cc67cad706d1534eda096f113",
+  "author_request": "ok mettiamo questo esempio...cambiamo notebook online e le mie note da relatore con i nuovi screenshots",
+  "publication_authorization": "Explicit current request to update the existing online notebook, at its existing official GitHub Pages destination.",
+  "primary_source": "https://www.rolls-royce.com/innovation/digital/digital-twin.aspx",
+  "changes": [
+    "Seven affected lesson pages and README updated to individual aircraft-engine example; eighth demonstration page retained",
+    "Responsive original engine diagrams added; complete CE physical-loop diagram retained",
+    "Local 30-minute English manuscript and Italian guide updated; all eight browser screenshots refreshed"
+  ],
+  "conceptual_checks": [
+    "Identity, configuration, measurements and history of this specific engine linked to model",
+    "Model supports exploring future use or maintenance options; prediction is uncertain and experts decide",
+    "Alarms and predictions can exist without a Digital Twin",
+    "Actual expert-approved maintenance changes real engine; intervention record and fresh observations refresh twin",
+    "Post-intervention expectations and observations matched by time and conditions",
+    "Digital-state refresh remains distinct from separately reviewed model correction",
+    "Current CE demo remains replayed orbital context and modelled responses; live detector inputs and physical-command links are not demonstrated"
+  ],
+  "review": "Independent ce_coordinator review passed without must-fix issues. Final local document changes only adjusted pagination/FAQ spacing and added a direct hyperlink to the same primary source.",
+  "validation": [
+    "Full Jupyter Book --all -W --keep-going build passed; docs synchronized",
+    "All eight desktop screenshots refreshed from rendered lesson; responsive 390px page inspected without horizontal overflow",
+    "English Word: 18 pages, eight screenshots, nine external links, 1932 spoken English words; all pages visually inspected",
+    "Italian guide: three pages, ten external links; all pages visually inspected",
+    "No room/tank/pump terms remain in active lesson or delivered Word documents",
+    "git diff --check passed"
+  ],
+  "limits": "Simplified teaching workflow; no measured engine data, actual forecast or diagnosis. No claim to describe internal Rolls-Royce software or maintenance procedure. CE physical loop conceptual. Speaker documents remain local."
+}

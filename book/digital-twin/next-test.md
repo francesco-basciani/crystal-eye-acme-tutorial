@@ -10,7 +10,7 @@ Measure. Explore. Approve. Act on the real system. Measure again. Compare and up
 
 ## A short explanation you can say aloud
 
-> “Measurements update our digital representation of a system. We use a model to explore an action, review the choice and apply the approved action to the real system. New measurements show its effect. We compare them with what we expected and update our understanding.”
+> “Measurements update our digital representation of a system. The model and the history of that particular system help us explore what might happen next and assess an intervention. People review the evidence and carry out any approved intervention on the real system. New measurements show its effect. We compare them with what we expected and update our understanding.”
 
 ## Explain the picture
 
@@ -18,14 +18,14 @@ Use the [feedback loop](one-event.md) and describe the arrows to someone who has
 
 ## A small group exercise
 
-Choose a familiar system: a water tank, a lift or a piece of laboratory equipment.
+Choose a familiar system: an aircraft engine, a lift or a piece of laboratory equipment.
 
 1. Identify the specific system you want to represent.
 2. Choose one question the digital representation should help answer.
 3. Name the observations you would need.
 4. Explain what you would compare with a model's expectation.
-5. Describe who approves an action and how it reaches the real system.
-6. Name the new observation that would check the effect and update the twin.
+5. Describe who reviews the prediction and carries out an approved real intervention.
+6. Name the intervention record and new observations that would update the twin.
 
 No equations are needed. A clear drawing and a clear explanation are enough for this exercise.
 

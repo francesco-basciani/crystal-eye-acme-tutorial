@@ -14,7 +14,7 @@ The connection needs an identifiable system, meaningful data and a model suited 
 
 The digital representation must tell us which system or configuration it refers to. A result for one instrument version should not silently be presented as a result for another.
 
-In the tank example, a reading from Tank B must not update the representation of Tank A. A command for Pump A must also reach Pump A. The same software issue appears whenever several devices or configurations share similar data.
+A measurement from Engine B must not update the twin of Engine A. A maintenance record must also identify the engine and the intervention actually carried out. The same software issue appears whenever several devices or configurations share similar data.
 
 ## Carry meaning with the data
 
@@ -26,7 +26,7 @@ In the tank example, a reading from Tank B must not update the representation of
 | **Origin** | Distinguish an observation, a model output and a user setting |
 | **Version** | Identify the software or model behind the result |
 
-Data may arrive from sensors, stored measurements or a replay. Those sources should be labelled clearly rather than presented as equivalent. For a physical return path, also record the approved command, its destination and whether it was applied. A request on screen is not proof of a physical change.
+Data may arrive from sensors, stored measurements or a replay. Those sources should be labelled clearly rather than presented as equivalent. For a physical return path, also record the approved intervention and whether it was carried out on the intended engine. A recommendation on screen is not a completed maintenance action.
 
 ## Connect software through clear interfaces
 
@@ -36,5 +36,5 @@ The software agreement between parts must make field meanings and missing inform
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Indica sistema, dati e modello sull’immagine. Spiega “state” come “what the software currently knows about the system”. Usa il dato del serbatoio sbagliato o un comando diretto alla pompa sbagliata. Dopo il comando serve una nuova misura.
+Indica sistema, dati e modello sull’immagine. Spiega “state” come “what the software currently knows about the system”. Usa una misura del motore sbagliato o un intervento di manutenzione registrato sul gemello sbagliato. Dopo l’intervento servono il suo registro e nuove osservazioni.
 :::

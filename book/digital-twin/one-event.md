@@ -14,17 +14,19 @@ The complete loop connects measurements, digital decisions, actions on the real 
 
 1. **Measure.** Read the real system and record source, time and conditions.
 2. **Explore.** Update the digital state and use the model to examine a possible action.
-3. **Approve and apply.** Review the choice and send the approved action to the intended real system. Check that it was applied.
+3. **Approve and apply.** Review the choice and carry out the approved intervention on the intended real system. Record what was actually done.
 4. **Measure again.** Observe the physical effect after the action.
 5. **Compare and update.** Compare that new observation with the expectation for the same later situation. Refresh the digital state and review any difference.
 
-The return path to the physical system is part of the complete cycle shown here. A changed value on the screen is not an applied action. A sent command is not proof that the real system reached the desired state.
+The return path to the physical system is part of the complete cycle shown here. A changed value on the screen is not an applied action. A recommendation is not a completed intervention; new observations are needed to check the physical effect.
 
-## The tank example, from beginning to end
+## The engine example, from prediction to intervention
 
-The sensor reports the current water level. The twin represents that situation and the model helps explore a pump action. A person approves the action, which is applied to the real pump. The water level may then change. A new sensor reading tells us what happened. It updates the twin and is compared with the prediction for that time.
+Measurements and the engine's history update its twin. Engineers use the model to explore how that engine might behave under a possible future use, or to assess a maintenance option. This adds a prediction to the picture of its current condition.
 
-If the expected and observed levels differ, check the reading, timing and actual pump state. A command may not have been applied, or an assumption may need review. Investigate before choosing a cause.
+Experts review the evidence and decide on an inspection or maintenance action. The intervention changes the **real engine**. They record what was actually done. New observations after the intervention update the digital state and help check expectations for the corresponding conditions and time.
+
+This is a simplified workflow, not an actual engine diagnosis or maintenance instruction. A prediction can be wrong. Differences call for investigation; the model does not replace engineering judgement.
 
 ## Two different updates
 

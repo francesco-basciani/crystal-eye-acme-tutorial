@@ -8,15 +8,17 @@ CRYSTAL EYE DIGITAL TWIN / 01
 A Digital Twin is a digital representation of a particular system. Data help us check it, update it and use it to answer questions about that system.
 :::
 
-## A water tank and a pump
+## One aircraft engine and its own Digital Twin
 
-Imagine a water tank filled by a pump. A sensor measures the water level. Its Digital Twin holds the latest reading, the pump state and a model that helps us explore the effect of a possible pump action.
+Imagine two engines of the same design. They have different flight histories and operating conditions. We want to understand **how this particular engine might behave next**, and assess maintenance options before intervening.
 
-There are **two directions**. Measurements update the digital state. An approved decision returns to the real pump and changes what the physical system does. A **new measurement** then shows what actually happened and updates the twin again.
+**Sensors show what is happening now.** The Digital Twin combines measurements, the history of that engine and a model to explore possible future behaviour. Engineers use the evidence to decide what to inspect or maintain on the real engine.
 
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/tank-and-twin-mobile.svg"><img src="../_static/digital-twin/tank-and-twin.svg" alt="A water tank and pump exchange measurements and approved pump actions with a Digital Twin. New measurements verify the physical effect and refresh the digital state."></picture><p class="ce-dt-caption">Illustrative example: the approved action changes the real pump; the next sensor reading brings the result back to the digital side. No measured tank data are presented.</p></div>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/engine-and-twin-mobile.svg"><img src="../_static/digital-twin/engine-and-twin.svg" alt="An individual aircraft engine sends measurements and history to its Digital Twin. The model explores future behaviour and maintenance options. Engineers approve a real intervention; its record and new measurements update the twin."></picture><p class="ce-dt-caption">Simplified teaching workflow: measurements and engine history support predictions; engineers decide on real maintenance; the maintenance record and new observations update the twin. No engine measurements or forecasts are presented here.</p></div>
 
-The full cycle is: **measure → explore an action → approve and apply it → measure again → compare and update**. Sending a command is not enough: we must check its effect on the real tank.
+This is a real application area: [Rolls-Royce describes using engine Digital Twins](https://www.rolls-royce.com/innovation/digital/digital-twin.aspx) to support maintenance schedules based on the conditions of individual engines. Our diagram simplifies the idea; it is not a description of their internal software or maintenance procedure.
+
+The useful question is: **“What might happen to this engine, and which intervention should we assess before acting?”** An alarm alone does not require a Digital Twin. The value here is the model tied to the history and condition of one specific engine.
 
 ## The idea in plain words
 
@@ -24,7 +26,7 @@ For this lesson, use three questions:
 
 - **What real system are we talking about?** Give it a clear identity.
 - **What information connects it to the digital representation?** Know the source and time of the data.
-- **How does a decision return to the real system?** Apply an approved action, then measure its effect and update the digital state.
+- **How does a decision return to the real system?** Experts carry out an approved intervention, then record it and check new observations.
 
 This is a teaching explanation, not a claim that one formal definition covers every Digital Twin. [NIST's introduction](https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8356.pdf) discusses representations, state and the connection with real-world systems.
 
@@ -43,5 +45,5 @@ This is a teaching explanation, not a claim that one formal definition covers ev
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Parti dal serbatoio e dalla pompa. Indica entrambe le frecce: la misura aggiorna lo stato digitale; il comando approvato cambia la pompa reale. Chiudi il giro con una nuova misura. Non servono formule o numeri.
+Parti dal motore d’aereo. Spiega la differenza tra vedere il presente e valutare cosa potrebbe succedere a quel preciso motore. La manutenzione decisa dai tecnici è il ritorno al sistema reale; dati e registro dell’intervento aggiornano il gemello. Non serve spiegare il funzionamento del motore.
 :::

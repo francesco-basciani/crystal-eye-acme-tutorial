@@ -22,7 +22,7 @@ When a change is justified, keep the old version and record what changed, who re
 | Do components agree on field meanings? | Are the model assumptions appropriate? |
 | Does the update reach the right view? | Does the updated understanding fit independent evidence? |
 | Can we repeat a known test? | Does it remain useful under other relevant conditions? |
-| Did the approved command reach its intended destination? | What did a new observation show after the action? |
+| Was the approved intervention recorded for the right system? | What did a new observation show after the action? |
 
 These questions need software expertise and domain expertise working together. A test that passes does not prove that every model assumption is right.
 
@@ -30,7 +30,7 @@ These questions need software expertise and domain expertise working together. A
 
 <div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop for Crystal Eye. The orange return path changes real operation; new measurements verify the effect and refresh the twin. The current demo uses replayed context and modelled responses: live detector measurement and physical-command connections are not demonstrated.</p></div>
 
-For a real-system action, check the intended destination, whether the action was applied, and the next observation of its effect. Refresh the digital state from that observation. Keep a correction to the behavioural model as a separate reviewed change.
+For a real-system intervention, check which system was affected, what was actually done, and the next observations of its effect. Refresh the digital state from that observation. Keep a correction to the behavioural model as a separate reviewed change.
 
 ## A useful lesson from space software
 

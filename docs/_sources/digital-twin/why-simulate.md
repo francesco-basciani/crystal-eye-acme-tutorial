@@ -20,9 +20,11 @@ The question comes first. We do not need to model every detail of a system to an
 
 ## A familiar example
 
-In the tank example, we want to bring the water level towards a chosen target. We read the current level and use the model to explore a pump action. A person approves the action and it is applied to the real pump. We then read the level again and compare it with the expectation for that later situation.
+Two engines can have the same design but different histories. A sensor reading tells us something about the present. The question we want to explore is what may happen to **this engine** under a possible future use, and what maintenance option is worth assessing.
 
-This is an illustrative story, not a result from a deployed application. It makes both connections visible: measurements reach the twin, and approved actions reach the real system.
+A model tied to its observations and history helps engineers examine those possibilities. Its output is evidence to review, not a certain prediction or an automatic instruction to maintain the engine. A simple alarm or feedback controller does not, by itself, establish a Digital Twin.
+
+This is a simplified teaching example. It explains why combining an individual system's data, history and model can help a decision before action on the real system.
 
 ## A picture, a record and a model have different jobs
 
