@@ -8,13 +8,15 @@ CRYSTAL EYE DIGITAL TWIN / 01
 A Digital Twin is a digital representation of a particular system. Data help us check it, update it and use it to answer questions about that system.
 :::
 
-## Start with an everyday example
+## A water tank and a pump
 
-Imagine a room and a digital representation of that same room. The digital version can hold its layout, whether the door is open and the latest observations. A model can help us explore what might happen next.
+Imagine a water tank filled by a pump. A sensor measures the water level. Its Digital Twin holds the latest reading, the pump state and a model that helps us explore the effect of a possible pump action.
 
-The useful connection is between **this room**, **its data** and **its digital representation**. The picture helps us see the system; the data help us keep our understanding relevant.
+There are **two directions**. Measurements update the digital state. An approved decision returns to the real pump and changes what the physical system does. A **new measurement** then shows what actually happened and updates the twin again.
 
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/real-and-digital-mobile.svg"><img src="../_static/digital-twin/real-and-digital.svg" alt="An illustrative real room sends observations to a digital representation of that same room."></picture><p class="ce-dt-caption">A simple teaching example: the room and its digital representation refer to the same place. These are illustrative data, not Crystal Eye measurements.</p></div>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/tank-and-twin-mobile.svg"><img src="../_static/digital-twin/tank-and-twin.svg" alt="A water tank and pump exchange measurements and approved pump actions with a Digital Twin. New measurements verify the physical effect and refresh the digital state."></picture><p class="ce-dt-caption">Illustrative example: the approved action changes the real pump; the next sensor reading brings the result back to the digital side. No measured tank data are presented.</p></div>
+
+The full cycle is: **measure → explore an action → approve and apply it → measure again → compare and update**. Sending a command is not enough: we must check its effect on the real tank.
 
 ## The idea in plain words
 
@@ -22,7 +24,7 @@ For this lesson, use three questions:
 
 - **What real system are we talking about?** Give it a clear identity.
 - **What information connects it to the digital representation?** Know the source and time of the data.
-- **How do we use what we learn?** Compare, review and improve the model or the decisions it supports.
+- **How does a decision return to the real system?** Apply an approved action, then measure its effect and update the digital state.
 
 This is a teaching explanation, not a claim that one formal definition covers every Digital Twin. [NIST's introduction](https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8356.pdf) discusses representations, state and the connection with real-world systems.
 
@@ -41,5 +43,5 @@ This is a teaching explanation, not a claim that one formal definition covers ev
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Parti dalla stanza, non dal rivelatore. Indica prima il sistema reale, poi i dati e infine la rappresentazione digitale. Puoi dire: “The picture shows the system. The data connect it to what is happening.” Non servono nozioni di fisica.
+Parti dal serbatoio e dalla pompa. Indica entrambe le frecce: la misura aggiorna lo stato digitale; il comando approvato cambia la pompa reale. Chiudi il giro con una nuova misura. Non servono formule o numeri.
 :::

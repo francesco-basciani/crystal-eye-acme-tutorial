@@ -5,34 +5,38 @@ CRYSTAL EYE DIGITAL TWIN / 04
 :::
 
 :::{container} ce-page-lead
-Feedback means using new information to check our understanding and decide whether something needs to change.
+The complete loop connects measurements, digital decisions, actions on the real system and new measurements of their effect.
 :::
 
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Conceptual Crystal Eye feedback loop: observations with source, time and conditions feed the Digital Twin; people review comparisons and decide on checked updates or possible approved actions. The current demo does not demonstrate a live detector connection."></picture><p class="ce-dt-caption">Crystal Eye and its Digital Twin: a conceptual feedback loop. Solid arrows show information, review and checked model updates. The dashed path is a possible approved action on the real system. The current demonstration uses replayed context and modelled responses; a live detector connection is not demonstrated.</p></div>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop for Crystal Eye. The orange return path changes real operation; new measurements verify the effect and refresh the twin. The current demo uses replayed context and modelled responses: live detector measurement and physical-command connections are not demonstrated.</p></div>
 
-## Follow one complete cycle
+## Follow the physical return path
 
-1. **Observe.** Collect information about the system and its context.
-2. **Represent.** Bring the relevant information into the digital representation.
-3. **Compare.** Look at the observations beside what the model expected for matching conditions.
-4. **Review.** Investigate a difference before choosing a cause.
-5. **Update and check.** If a change is justified, record it and check the new version.
+1. **Measure.** Read the real system and record source, time and conditions.
+2. **Explore.** Update the digital state and use the model to examine a possible action.
+3. **Approve and apply.** Review the choice and send the approved action to the intended real system. Check that it was applied.
+4. **Measure again.** Observe the physical effect after the action.
+5. **Compare and update.** Compare that new observation with the expectation for the same later situation. Refresh the digital state and review any difference.
 
-The next observations help us check whether the revised understanding remains useful. The cycle is about learning from evidence; it does not mean changing a parameter every time a value moves.
+The return path to the physical system is part of the complete cycle shown here. A changed value on the screen is not an applied action. A sent command is not proof that the real system reached the desired state.
 
-## Feedback can lead to different changes
+## The tank example, from beginning to end
 
-A review might lead to a model update, better data collection, or a recommendation about the real system. A person may approve an action, then observe what happened afterwards. An update to the digital model and an action on the physical system are different decisions.
+The sensor reports the current water level. The twin represents that situation and the model helps explore a pump action. A person approves the action, which is applied to the real pump. The water level may then change. A new sensor reading tells us what happened. It updates the twin and is compared with the prediction for that time.
 
-In this teaching workflow, neither is an unexplained automatic command. The diagram shows a conceptual cycle, not an already-connected control system.
+If the expected and observed levels differ, check the reading, timing and actual pump state. A command may not have been applied, or an assumption may need review. Investigate before choosing a cause.
 
-## A room example
+## Two different updates
 
-The room behaves differently from what the model expected. Perhaps the door state changed. Perhaps the data are old. Perhaps a sensor has a problem. First check the evidence. Then decide whether to correct the input, improve the model or take an action in the room.
+**Updating the digital state** means bringing in the latest observed condition of the real system. **Updating the model** means changing how the model represents behaviour; this needs a separate reason, review and check. Human review of model and data problems is discussed in [NIST's human-centred update framework](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651).
 
-Human review and the distinction between model problems and data problems are central to [NIST's human-centred update framework](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651).
+Fresh observations help keep the digital state aligned with the real system. This does not guarantee perfect agreement at every instant. Keep the observation time visible and investigate differences rather than forcing the model to match.
+
+## What this means for Crystal Eye
+
+The diagram explains a complete conceptual connection to a physical Crystal Eye counterpart. It does not claim that such a command link is already operating. The current demonstration uses replayed context and modelled responses; live detector measurements, physical commands and verification of their real effect are not demonstrated here.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Questa è la figura centrale del tuo intervento. Percorri le frecce lentamente: observe, represent, compare, review, update. Poi indica la freccia tratteggiata: un’azione sul sistema reale richiede una decisione, non è un collegamento automatico già dimostrato in Crystal Eye.
+Segui il giro esterno completo: misura → Digital Twin → confronto e decisione → azione sul sistema reale → nuova misura. Indica il ramo tratteggiato separato: correggere il modello è un’altra operazione. Non dire che un clic nella demo comanda Crystal Eye reale.
 :::

@@ -20,9 +20,9 @@ The question comes first. We do not need to model every detail of a system to an
 
 ## A familiar example
 
-In our room example, the observed conditions change. We want to know whether the change fits what we expected. We check the observations, consider the door and the people in the room, and review the model's assumptions.
+In the tank example, we want to bring the water level towards a chosen target. We read the current level and use the model to explore a pump action. A person approves the action and it is applied to the real pump. We then read the level again and compare it with the expectation for that later situation.
 
-This is an illustrative story, not a result from a deployed application. Its purpose is to make the reasoning visible without specialist vocabulary.
+This is an illustrative story, not a result from a deployed application. It makes both connections visible: measurements reach the twin, and approved actions reach the real system.
 
 ## A picture, a record and a model have different jobs
 

@@ -10,13 +10,17 @@ Before interpreting a value, find out where it came from.
 
 ## Three kinds of information
 
-| Kind | Plain meaning | Example in our room story |
+| Kind | Plain meaning | Example in our tank story |
 | :--- | :--- | :--- |
-| **Observed** | Reported by a measurement or recorded observation | A sensor reports a change |
-| **Predicted** | Produced by a model | The model expects a different trend |
-| **Chosen** | Entered by a user as a setting or scenario | We ask what happens with an open door |
+| **Observed** | Reported by a measurement or recorded observation | A sensor reports the water level |
+| **Predicted** | Produced by a model | The model predicts the level after a pump action |
+| **Chosen** | Entered by a user as a setting or scenario | We choose a pump action to explore |
 
 These labels keep a comparison meaningful. A chosen setting is not a measurement, and agreement between two model outputs is not agreement with the real world.
+
+## From a choice to a physical action
+
+A chosen action becomes a physical intervention only when it is approved and applied to the real pump. Keep the command record separate from the new sensor reading: one tells us what was requested or applied, the other shows the observed effect.
 
 ## Compare matching things
 

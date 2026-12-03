@@ -5,32 +5,33 @@ CRYSTAL EYE DIGITAL TWIN / 08
 :::
 
 :::{container} ce-page-lead
-Real system. Digital representation. Data. Comparison. Reviewed updates.
+Measure. Explore. Approve. Act on the real system. Measure again. Compare and update.
 :::
 
 ## A short explanation you can say aloud
 
-> “We build a digital representation of a system so that we can understand it and explore questions about it. Data tell us what has been observed. Models help us examine what we expect. We compare the two, review differences and decide whether an update is needed.”
+> “Measurements update our digital representation of a system. We use a model to explore an action, review the choice and apply the approved action to the real system. New measurements show its effect. We compare them with what we expected and update our understanding.”
 
 ## Explain the picture
 
-Use the [feedback loop](one-event.md) and describe the arrows to someone who has never heard of a Digital Twin. Start with the real system. Explain where the data come from, what the digital side adds, and who reviews a change.
+Use the [feedback loop](one-event.md) and describe the arrows to someone who has never heard of a Digital Twin. Start with the real system. Explain where measurements come from, what the digital side adds, how an approved action changes the real system and how the next observation closes the loop.
 
 ## A small group exercise
 
-Choose a familiar system: a room, a lift or a piece of laboratory equipment.
+Choose a familiar system: a water tank, a lift or a piece of laboratory equipment.
 
 1. Identify the specific system you want to represent.
 2. Choose one question the digital representation should help answer.
 3. Name the observations you would need.
 4. Explain what you would compare with a model's expectation.
-5. Describe who reviews a difference and checks an update.
+5. Describe who approves an action and how it reaches the real system.
+6. Name the new observation that would check the effect and update the twin.
 
 No equations are needed. A clear drawing and a clear explanation are enough for this exercise.
 
 ## Return to Crystal Eye
 
-The demonstration makes the instrument's digital representation and modelled behaviour visible. The feedback picture explains the wider connection to observations, review and updates. Keep clear which parts are demonstrated and which connections would still need to be implemented and checked.
+The demonstration makes the instrument's digital representation and modelled behaviour visible. The feedback picture explains the wider loop from measurements to approved real-system actions and back to new measurements. Keep clear which parts are demonstrated and which connections would still need to be implemented and checked.
 
 :::{admonition} Further reading for preparation
 :class: dropdown

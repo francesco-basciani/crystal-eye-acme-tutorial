@@ -4,7 +4,7 @@
 
 The Jupyter Book presents the detector, background and response simulations using figures from Ritabrata's tutorial outline. The Python exercise walks through burst generation, detection and localization. The notebook in `book/notebook/` contains the Python implementations in executable cells.
 
-The eight-part lesson in `book/digital-twin/` introduces Digital Twins in simple English using a familiar room example, original diagrams and a conceptual feedback loop. It explains the real system, digital representation, data origin, human review and checked updates before the Crystal Eye Digital Twin demonstration. Expandable Italian notes guide a presenter without specialist physics knowledge. Scientific detector-data notebooks remain optional workshop reference material, outside the Digital Twin navigation. The demonstration uses replayed context and modelled data; a live detector-data connection is not demonstrated.
+The eight-part lesson in `book/digital-twin/` introduces Digital Twins in simple English using an illustrative water tank and pump, original diagrams and a complete conceptual feedback loop. It explains measurements, digital state, human-approved actions on the real system, new measurements of their effect, and separately reviewed model updates before the Crystal Eye Digital Twin demonstration. Expandable Italian notes guide a presenter without specialist physics knowledge. Scientific detector-data notebooks remain optional workshop reference material, outside the Digital Twin navigation. The demonstration uses replayed context and modelled data; a live detector-data connection is not demonstrated.
 
 ## Run the notebook
 

@@ -46,7 +46,7 @@ Apri la dimostrazione in una scheda intera. Mostra scena, avanzamento del tempo,
 
 ## Connect the tour to the feedback picture
 
-Which information can we inspect here? What would be needed to compare it with real observations? Use these questions to connect the demonstration to the [feedback loop](one-event.md), without suggesting that the full loop is already connected to hardware.
+Which information can we inspect here? What would be needed to compare it with real observations, apply an approved real-system action and check its effect? Use these questions to connect the demonstration to the [feedback loop](one-event.md), without suggesting that the full loop is already connected to hardware.
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown

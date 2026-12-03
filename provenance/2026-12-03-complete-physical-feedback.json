@@ -1,0 +1,12 @@
+{
+  "task": "Replace room example and foreground the complete physical feedback loop",
+  "date": "2026-12-03",
+  "base_revision": "42183769af032240e9b9a53dc666a6ae69b3abdb",
+  "author_request": "Replace the room example and explicitly show feedback that acts on the real system, followed by alignment of the digital representation.",
+  "publication_authorization": "The author's preceding instruction Pubblica remains the publication instruction for this tutorial; the current message requests the specific example and feedback correction. No new destination, scientific model or validated-capability claim is introduced.",
+  "changes": ["Eight lesson pages use an illustrative water tank and pump instead of the room", "New responsive tank diagram shows measurements and approved pump actions in both directions", "Crystal Eye diagram foregrounds the physical action and new observation as the outer loop", "Reviewed model correction remains a separate dashed branch", "Local 30-minute English manuscript and Italian guide updated; eight actual browser screenshots refreshed"],
+  "conceptual_checks": ["Post-action observation compared with prediction for the same later situation", "Digital-state refresh distinguished from behavioural-model correction", "No claim that physical action alone guarantees alignment or that a model should be forced to agree", "Current CE demo remains explicitly replay/modelled; live detector measurements and physical-command links are not demonstrated"],
+  "review": "Independent ce_coordinator review of all eight pages, four SVGs and active manuscript/guide sources: no must-fix issue. Removed one redundant spoken transition after review to avoid a one-line extra page.",
+  "validation": ["Existing Jupyter Book 1.0.4.post1 runtime, full --all -W --keep-going build passed", "Desktop screenshots checked", "390px mobile pages use mobile SVGs and have no horizontal overflow; full captures inspected", "Final Word manuscript: 17 pages, eight screenshots, selective bold, 1929 spoken English words; all pages inspected", "Italian guide: 3 pages, all pages inspected", "git diff --check passed"],
+  "limits": "Tank example is illustrative, without measured data, numerical physics parameters or claims of deployed control. Complete physical CE loop remains conceptual. Word preparation documents remain local."
+}

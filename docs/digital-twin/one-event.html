@@ -436,9 +436,10 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-one-complete-cycle">Follow one complete cycle</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#feedback-can-lead-to-different-changes">Feedback can lead to different changes</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-room-example">A room example</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-the-physical-return-path">Follow the physical return path</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-tank-example-from-beginning-to-end">The tank example, from beginning to end</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#two-different-updates">Two different updates</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-this-means-for-crystal-eye">What this means for Crystal Eye</a></li>
 </ul>
             </nav>
         </div>
@@ -456,32 +457,36 @@
 <p>CRYSTAL EYE DIGITAL TWIN / 04</p>
 </div>
 <div class="ce-page-lead docutils container">
-<p>Feedback means using new information to check our understanding and decide whether something needs to change.</p>
+<p>The complete loop connects measurements, digital decisions, actions on the real system and new measurements of their effect.</p>
 </div>
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Conceptual Crystal Eye feedback loop: observations with source, time and conditions feed the Digital Twin; people review comparisons and decide on checked updates or possible approved actions. The current demo does not demonstrate a live detector connection."></picture><p class="ce-dt-caption">Crystal Eye and its Digital Twin: a conceptual feedback loop. Solid arrows show information, review and checked model updates. The dashed path is a possible approved action on the real system. The current demonstration uses replayed context and modelled responses; a live detector connection is not demonstrated.</p></div>
-<section id="follow-one-complete-cycle">
-<h2>Follow one complete cycle<a class="headerlink" href="#follow-one-complete-cycle" title="Link to this heading">#</a></h2>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Complete conceptual Crystal Eye loop: new measurements update the Digital Twin; people compare and decide; an approved action changes real operation; new measurements verify the effect. Model correction is a separate reviewed path."></picture><p class="ce-dt-caption">Complete conceptual loop for Crystal Eye. The orange return path changes real operation; new measurements verify the effect and refresh the twin. The current demo uses replayed context and modelled responses: live detector measurement and physical-command connections are not demonstrated.</p></div>
+<section id="follow-the-physical-return-path">
+<h2>Follow the physical return path<a class="headerlink" href="#follow-the-physical-return-path" title="Link to this heading">#</a></h2>
 <ol class="arabic simple">
-<li><p><strong>Observe.</strong> Collect information about the system and its context.</p></li>
-<li><p><strong>Represent.</strong> Bring the relevant information into the digital representation.</p></li>
-<li><p><strong>Compare.</strong> Look at the observations beside what the model expected for matching conditions.</p></li>
-<li><p><strong>Review.</strong> Investigate a difference before choosing a cause.</p></li>
-<li><p><strong>Update and check.</strong> If a change is justified, record it and check the new version.</p></li>
+<li><p><strong>Measure.</strong> Read the real system and record source, time and conditions.</p></li>
+<li><p><strong>Explore.</strong> Update the digital state and use the model to examine a possible action.</p></li>
+<li><p><strong>Approve and apply.</strong> Review the choice and send the approved action to the intended real system. Check that it was applied.</p></li>
+<li><p><strong>Measure again.</strong> Observe the physical effect after the action.</p></li>
+<li><p><strong>Compare and update.</strong> Compare that new observation with the expectation for the same later situation. Refresh the digital state and review any difference.</p></li>
 </ol>
-<p>The next observations help us check whether the revised understanding remains useful. The cycle is about learning from evidence; it does not mean changing a parameter every time a value moves.</p>
+<p>The return path to the physical system is part of the complete cycle shown here. A changed value on the screen is not an applied action. A sent command is not proof that the real system reached the desired state.</p>
 </section>
-<section id="feedback-can-lead-to-different-changes">
-<h2>Feedback can lead to different changes<a class="headerlink" href="#feedback-can-lead-to-different-changes" title="Link to this heading">#</a></h2>
-<p>A review might lead to a model update, better data collection, or a recommendation about the real system. A person may approve an action, then observe what happened afterwards. An update to the digital model and an action on the physical system are different decisions.</p>
-<p>In this teaching workflow, neither is an unexplained automatic command. The diagram shows a conceptual cycle, not an already-connected control system.</p>
+<section id="the-tank-example-from-beginning-to-end">
+<h2>The tank example, from beginning to end<a class="headerlink" href="#the-tank-example-from-beginning-to-end" title="Link to this heading">#</a></h2>
+<p>The sensor reports the current water level. The twin represents that situation and the model helps explore a pump action. A person approves the action, which is applied to the real pump. The water level may then change. A new sensor reading tells us what happened. It updates the twin and is compared with the prediction for that time.</p>
+<p>If the expected and observed levels differ, check the reading, timing and actual pump state. A command may not have been applied, or an assumption may need review. Investigate before choosing a cause.</p>
 </section>
-<section id="a-room-example">
-<h2>A room example<a class="headerlink" href="#a-room-example" title="Link to this heading">#</a></h2>
-<p>The room behaves differently from what the model expected. Perhaps the door state changed. Perhaps the data are old. Perhaps a sensor has a problem. First check the evidence. Then decide whether to correct the input, improve the model or take an action in the room.</p>
-<p>Human review and the distinction between model problems and data problems are central to <a class="reference external" href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651">NIST’s human-centred update framework</a>.</p>
+<section id="two-different-updates">
+<h2>Two different updates<a class="headerlink" href="#two-different-updates" title="Link to this heading">#</a></h2>
+<p><strong>Updating the digital state</strong> means bringing in the latest observed condition of the real system. <strong>Updating the model</strong> means changing how the model represents behaviour; this needs a separate reason, review and check. Human review of model and data problems is discussed in <a class="reference external" href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651">NIST’s human-centred update framework</a>.</p>
+<p>Fresh observations help keep the digital state aligned with the real system. This does not guarantee perfect agreement at every instant. Keep the observation time visible and investigate differences rather than forcing the model to match.</p>
+</section>
+<section id="what-this-means-for-crystal-eye">
+<h2>What this means for Crystal Eye<a class="headerlink" href="#what-this-means-for-crystal-eye" title="Link to this heading">#</a></h2>
+<p>The diagram explains a complete conceptual connection to a physical Crystal Eye counterpart. It does not claim that such a command link is already operating. The current demonstration uses replayed context and modelled responses; live detector measurements, physical commands and verification of their real effect are not demonstrated here.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Indicazione per il relatore</p>
-<p>Questa è la figura centrale del tuo intervento. Percorri le frecce lentamente: observe, represent, compare, review, update. Poi indica la freccia tratteggiata: un’azione sul sistema reale richiede una decisione, non è un collegamento automatico già dimostrato in Crystal Eye.</p>
+<p>Segui il giro esterno completo: misura → Digital Twin → confronto e decisione → azione sul sistema reale → nuova misura. Indica il ramo tratteggiato separato: correggere il modello è un’altra operazione. Non dire che un clic nella demo comanda Crystal Eye reale.</p>
 </div>
 </section>
 </section>
@@ -552,9 +557,10 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-one-complete-cycle">Follow one complete cycle</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#feedback-can-lead-to-different-changes">Feedback can lead to different changes</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-room-example">A room example</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#follow-the-physical-return-path">Follow the physical return path</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-tank-example-from-beginning-to-end">The tank example, from beginning to end</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#two-different-updates">Two different updates</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-this-means-for-crystal-eye">What this means for Crystal Eye</a></li>
 </ul>
   </nav></div>
 
