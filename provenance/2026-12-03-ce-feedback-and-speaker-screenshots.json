@@ -1,0 +1,22 @@
+{
+  "task": "Crystal Eye feedback illustration and speaker navigation screenshots",
+  "date": "2026-12-03",
+  "request": "Add lesson screenshots to the 30-minute English manuscript and a schematic Crystal Eye / Digital Twin feedback image to the lesson",
+  "base_revision": "94ba454e96888858836791a8f2862812c6f79fd7",
+  "source": "Existing eight-page Digital Twin lesson and its previously reviewed conceptual feedback diagram",
+  "changes": [
+    "CE-specific desktop and mobile SVG diagrams",
+    "Feedback and validation chapters reference the CE-specific diagram",
+    "Generated docs synchronized",
+    "Local speaker manuscript contains eight real browser screenshots, page links and Italian navigation cues"
+  ],
+  "review": "Independent ce_coordinator review: no must-fix issue; checked-update arrows originate from People decide; approved physical action remains dashed and separate",
+  "checks": [
+    "Full Jupyter Book 1.0.4.post1 build --all -W --keep-going passed",
+    "Desktop browser screenshot checked",
+    "390px mobile page has no horizontal overflow and uses mobile SVG",
+    "Word manuscript rendered and visually inspected"
+  ],
+  "limits": "Conceptual learning workflow; current demonstration uses replayed context and modelled responses. Live detector connection not demonstrated. No new physical model or parameter introduced.",
+  "publication": "Author explicitly approved publication by replying Pubblica on 2026-12-03. Publish reviewed lesson sources and generated docs to main, GitHub Pages source main:/docs. The Word speaker manuscript remains a local preparation document."
+}

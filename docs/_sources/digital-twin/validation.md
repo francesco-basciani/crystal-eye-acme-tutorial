@@ -27,7 +27,7 @@ These questions need software expertise and domain expertise working together. A
 
 ## The update cycle needs people
 
-<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/feedback-loop-mobile.svg"><img src="../_static/digital-twin/feedback-loop.svg" alt="Measurements connect a real system to its digital twin. People compare and review results, check model updates, and may approve actions for the real system."></picture><p class="ce-dt-caption">Conceptual feedback loop. Solid arrows show information and review; the dashed return path represents a possible approved action, not automatic hardware control.</p></div>
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/crystal-eye-feedback-loop-mobile.svg"><img src="../_static/digital-twin/crystal-eye-feedback-loop.svg" alt="Conceptual Crystal Eye feedback loop with observations, comparison, human review and checked updates; a live detector link is not demonstrated."></picture><p class="ce-dt-caption">Conceptual feedback loop. Solid arrows show information and review; the dashed return path represents a possible approved action, not automatic hardware control.</p></div>
 
 Review can lead to better data, a revised model or a decision about the real system. Keep those outcomes explicit. An application should not silently turn an uncertain explanation into an accepted change.
 
