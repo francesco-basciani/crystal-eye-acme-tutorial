@@ -33,18 +33,13 @@ No equations are needed. A clear drawing and a clear explanation are enough for 
 
 The demonstration makes the instrument's digital representation and modelled behaviour visible. The feedback picture explains the wider loop from measurements to approved real-system actions and back to new measurements. Keep clear which parts are demonstrated and which connections would still need to be implemented and checked.
 
-:::{admonition} Further reading for preparation
+:::{admonition} Further reading
 :class: dropdown
 - [NIST IR 8356: representations, state and trust](https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8356.pdf).
 - [Denno and Kibira: human-centred model updates](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936651).
 - [NASA JSTAR: Digital Twins for software testing](https://www.nasa.gov/jstar-digital-twins/).
 
 These sources support the teaching context. The lesson does not adopt a formal standard definition or claim that all described connections are implemented in Crystal Eye.
-:::
-
-:::{admonition} Indicazione per il relatore
-:class: dropdown
-Chiudi sulla figura del feedback loop e sulla spiegazione breve in inglese. Chiedi al pubblico di raccontare una freccia con parole proprie. La tua parte riguarda il concetto e il software: non devi spiegare formule o energie del rivelatore.
 :::
 
 ## Closing video: Crystal Eye Digital Twin

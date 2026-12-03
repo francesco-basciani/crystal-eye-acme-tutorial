@@ -33,8 +33,3 @@ Data may arrive from sensors, stored measurements or a replay. Those sources sho
 One part collects or reads data. Another maintains the digital state. Models produce expected behaviour, and views help people inspect the result. These are logical responsibilities, not a claim that the application uses separate deployed services.
 
 The software agreement between parts must make field meanings and missing information clear. Otherwise, a correct calculation can be attached to the wrong system, time or context.
-
-:::{admonition} Indicazione per il relatore
-:class: dropdown
-Indica sistema, dati e modello sull’immagine. Spiega “state” come “what the software currently knows about the system”. Usa una misura del motore sbagliato o un intervento di manutenzione registrato sul gemello sbagliato. Dopo l’intervento servono il suo registro e nuove osservazioni.
-:::

@@ -35,8 +35,3 @@ A moving 3D scene alone does not establish a connection to current measurements.
 ## Why this matters for software engineering
 
 People must be able to follow a result back to its inputs. They also need to know when information is old or a model has changed. Clear data handling and version records make the explanation useful beyond a single demonstration.
-
-:::{admonition} Indicazione per il relatore
-:class: dropdown
-Chiedi al pubblico: “If I only show you a moving 3D picture, what information is still missing?” Aiuta a far emergere dati, tempo, modello e scopo. Evita dettagli del rivelatore.
-:::

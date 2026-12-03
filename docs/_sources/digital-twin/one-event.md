@@ -37,8 +37,3 @@ Fresh observations help keep the digital state aligned with the real system. Thi
 ## What this means for Crystal Eye
 
 The diagram explains a complete conceptual connection to a physical Crystal Eye counterpart. It does not claim that such a command link is already operating. The current demonstration uses replayed context and modelled responses; live detector measurements, physical commands and verification of their real effect are not demonstrated here.
-
-:::{admonition} Indicazione per il relatore
-:class: dropdown
-Segui il giro esterno completo: misura → Digital Twin → confronto e decisione → azione sul sistema reale → nuova misura. Indica il ramo tratteggiato separato: correggere il modello è un’altra operazione. Non dire che un clic nella demo comanda Crystal Eye reale.
-:::

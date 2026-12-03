@@ -41,8 +41,3 @@ In the Crystal Eye demonstration, ask which information comes from the replay, w
 - Did a user setting change?
 - Are we comparing the same time and conditions?
 - What else would we need before drawing a conclusion?
-
-:::{admonition} Indicazione per il relatore
-:class: dropdown
-Mostra un valore o una vista e chiedi: “Is this observed, predicted or chosen?” Spiega la provenienza dell’informazione prima di parlare del risultato. Non trasformare il grafico in una lezione di fisica.
-:::

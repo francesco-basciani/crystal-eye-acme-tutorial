@@ -65,8 +65,3 @@ This is a teaching explanation, not a claim that one formal definition covers ev
 | [**6 · Evidence**](read-results.md) | Which values were observed and which were predicted? |
 | [**7 · Keeping it useful**](validation.md) | How do we check changes over time? |
 | [**8 · Your explanation**](next-test.md) | Can you describe the whole idea without equations? |
-
-:::{admonition} Indicazione per il relatore
-:class: dropdown
-Parti dalle tre definizioni e segui le frecce. Specifica che la classificazione riguarda lo scambio automatico dei dati. Poi passa al motore d’aereo. Spiega la differenza tra vedere il presente e valutare cosa potrebbe succedere a quel preciso motore. La manutenzione decisa dai tecnici è il ritorno al sistema reale; dati e registro dell’intervento aggiornano il gemello. Non serve spiegare il funzionamento del motore.
-:::

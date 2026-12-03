@@ -1,0 +1,18 @@
+{
+  "task": "Remove presenter-only notes from public Digital Twin lesson",
+  "date": "2026-12-03",
+  "author_request": "Nella sezione Digital Twin hai lasciato le note del relatore nel notebook!!???? toglile su github!",
+  "authorization": "Explicit removal and GitHub publication request",
+  "changes": [
+    "Removed all eight Indicazione per il relatore blocks and the extra Cosa mostrare durante la demo block",
+    "Retained student-facing lesson and exercises, diagrams, citations, demonstration and closing video",
+    "Renamed Further reading for preparation to Further reading",
+    "Preserved removed notes in a local private preparation backup outside the published repository"
+  ],
+  "validation": [
+    "Full Jupyter Book --all -W --keep-going build passed",
+    "Generated HTML, downloadable Markdown sources and search index regenerated",
+    "No presenter-note labels remain in public Digital Twin pages or their downloadable sources"
+  ],
+  "scope": "Public lesson cleanup only; local speaker manuscript and guide remain private."
+}

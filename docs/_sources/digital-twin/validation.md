@@ -37,8 +37,3 @@ For a real-system intervention, check which system was affected, what was actual
 NASA's [JSTAR Digital Twins](https://www.nasa.gov/jstar-digital-twins/) uses software representations to support testing spacecraft systems before relying on physical hardware. It is an example of a software-engineering use of Digital Twins; it is not evidence that Crystal Eye has the same implementation.
 
 Our focus is the same practical habit: make the system understandable, make the evidence traceable, and check a change before trusting it.
-
-:::{admonition} Indicazione per il relatore
-:class: dropdown
-Spiega cosa fa l’informatico: identità dei dati, interfacce chiare, versioni, test e tracciabilità. Spiega cosa si verifica con gli esperti del dominio: se il modello descrive bene lo strumento. Non occorrono nozioni specialistiche di fisica.
-:::

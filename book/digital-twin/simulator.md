@@ -35,11 +35,6 @@ The Crystal Eye Digital Twin demonstration lets us explore an orbital scene, mod
 
 The goal is to explain the Digital Twin workflow. We are not measuring instrument performance or changing a hardware configuration during this tour.
 
-:::{admonition} Cosa mostrare durante la demo
-:class: dropdown
-Apri la dimostrazione in una scheda intera. Mostra scena, avanzamento del tempo, un controllo e il risultato visibile. Chiama lo strumento “Crystal Eye Digital Twin”. “Start simulation” è soltanto l’etichetta del pulsante da riconoscere, non il nome della tua lezione. Non parlare di energie o unità che non servono a questa spiegazione.
-:::
-
 <div class="ce-simulator-embed">
   <iframe src="https://francesco-basciani.github.io/crystal-eye-simulator/" title="Crystal Eye Digital Twin demonstration" loading="lazy" allowfullscreen></iframe>
 </div>
@@ -47,8 +42,3 @@ Apri la dimostrazione in una scheda intera. Mostra scena, avanzamento del tempo,
 ## Connect the tour to the feedback picture
 
 Which information can we inspect here? What would be needed to compare it with real observations, apply an approved real-system action and check its effect? Use these questions to connect the demonstration to the [feedback loop](one-event.md), without suggesting that the full loop is already connected to hardware.
-
-:::{admonition} Indicazione per il relatore
-:class: dropdown
-Se la dimostrazione non si apre, usa la figura dello strumento e torna al feedback loop. Puoi spiegare rappresentazione, dati e aggiornamenti senza avviare alcuna elaborazione scientifica.
-:::
