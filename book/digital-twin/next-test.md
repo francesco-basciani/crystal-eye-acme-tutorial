@@ -46,3 +46,12 @@ These sources support the teaching context. The lesson does not adopt a formal s
 :class: dropdown
 Chiudi sulla figura del feedback loop e sulla spiegazione breve in inglese. Chiedi al pubblico di raccontare una freccia con parole proprie. La tua parte riguarda il concetto e il software: non devi spiegare formule o energie del rivelatore.
 :::
+
+## Closing video: Crystal Eye Digital Twin
+
+<video class="ce-closing-video" controls playsinline preload="metadata" aria-label="Crystal Eye Digital Twin closing video in English">
+  <source src="../_static/videos/Crystal-Eye-Digital-Twin-EN-Full-Sphere.mp4" type="video/mp4">
+  Your browser does not support embedded video. Use the link below to open it.
+</video>
+
+<a href="../_static/videos/Crystal-Eye-Digital-Twin-EN-Full-Sphere.mp4" target="_blank" rel="noopener">Open the video in a separate tab</a>

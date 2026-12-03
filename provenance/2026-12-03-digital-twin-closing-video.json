@@ -1,0 +1,13 @@
+{
+  "task": "Add supplied English video at the end of the Digital Twin section",
+  "date": "2026-12-03",
+  "authorization": "Explicit user request: Metti questo video alla fine della sezione digital Twin, anche online!",
+  "input": "/Users/basciani/Sviluppo/Workspaces/CODEX/Crystal-Eye Fisica/docs/video-digital-twin-20261203-en/Crystal-Eye-Digital-Twin-EN-Full-Sphere.mp4",
+  "sha256": "d63bc92a3668983facc53723096cef4657e9b7befcf3f46fe0e48fe689c77065",
+  "changes": [
+    "Original MP4 copied without edits to book/_static/videos",
+    "Video with native controls, preserved aspect ratio, metadata preload and separate-tab fallback appended to digital-twin/next-test.md",
+    "Built static site synchronized to docs for existing GitHub Pages publication"
+  ],
+  "scope": "Embedding the author-supplied video; no changes to scientific claims or demonstration capabilities."
+}
