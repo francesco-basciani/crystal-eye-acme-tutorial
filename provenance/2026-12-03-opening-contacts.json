@@ -1,0 +1,15 @@
+{
+  "task": "Add the three presenters\u2019 contacts to the opening slide",
+  "date": "2026-12-03",
+  "authorization": "User requested contacts in the online notebook",
+  "sources": {
+    "ritabrata.sarkar@gssi.it": "https://indico.gssi.it/event/620/contributions/1997/attachments/1008/1779/CE_final.pdf",
+    "francesco.basciani@gssi.it": "https://conf.researchr.org/profile/ase-2026/francescobasciani",
+    "felicia.barbato@gssi.it": "https://www.iaps.inaf.it/it/amministrazione-trasparente/elenchi-del-personale"
+  },
+  "scope": "Opening seminar slide only; preserve Digital Twin sequence and private speaker documents",
+  "verification": [
+    "Full Jupyter Book build with warnings treated as errors passed",
+    "Generated opening slide contains all three correct mailto links"
+  ]
+}

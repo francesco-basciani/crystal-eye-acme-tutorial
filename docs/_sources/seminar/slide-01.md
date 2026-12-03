@@ -11,6 +11,14 @@ Crystal Eye instrument logo.
 
 Ritabrata Sarkar, Francesco Basciani and Felicia Carla Tiziana Barbato present the session on behalf of the Crystal Eye collaboration, with the Gran Sasso Science Institute and INFN Laboratori Nazionali del Gran Sasso. The ACME Hands-on Session takes place on 3 December 2026.
 
+**Contacts**
+
+| Presenter | Email |
+| :--- | :--- |
+| Ritabrata Sarkar | [ritabrata.sarkar@gssi.it](mailto:ritabrata.sarkar@gssi.it) |
+| Francesco Basciani | [francesco.basciani@gssi.it](mailto:francesco.basciani@gssi.it) |
+| Felicia Carla Tiziana Barbato | [felicia.barbato@gssi.it](mailto:felicia.barbato@gssi.it) |
+
 ~~~{figure} ../figures/seminar/figure-01-2.webp
 :alt: Logos of the institutions represented on the opening slide
 :figclass: ce-seminar-figure
