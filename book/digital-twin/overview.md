@@ -8,6 +8,29 @@ CRYSTAL EYE DIGITAL TWIN / 01
 A Digital Twin is a digital representation of a particular system. Data help us check it, update it and use it to answer questions about that system.
 :::
 
+## Digital Model, Digital Shadow, Digital Twin
+
+Start with **how information moves** between the real system and its digital representation. The distinction below follows the data-integration classification reported in [Eckhart and Ekelhart, section 2.1.2 and Table 1](https://publications.sba-research.org/publications/2019%20-%20MEckhart%20-%20Digital%20Twins%20for%20CPS.pdf#page=6), following Kritzinger and colleagues.
+
+<div class="ce-dt-visual"><picture><source media="(max-width: 600px)" srcset="../_static/digital-twin/model-shadow-twin-mobile.svg"><img src="../_static/digital-twin/model-shadow-twin.svg" alt="Data-integration classification: Digital Model has manual exchange in both directions; Digital Shadow has automatic real-to-digital exchange and manual return; Digital Twin has automatic exchange in both directions."></picture><p class="ce-dt-caption">One classification by data integration. Solid arrows mean automatic exchange; dashed arrows mean manual exchange. Automatic exchange does not mean that people lose control of decisions.</p></div>
+
+- **Digital Model:** a digital representation with no automatic exchange with the real system. People transfer the information.
+- **Digital Shadow:** real-system data automatically update the representation. The return is manual.
+- **Digital Twin, in this classification:** automatic exchange in both directions. Decisions can still require human approval.
+
+The distinction concerns **data exchange**, not the quality of a 3D image or the ability to predict. A Model or Shadow can also support predictions.
+
+### Where people fit into the loop
+
+Our engine example below shows a **human-mediated workflow**: experts decide and technicians perform maintenance. This illustrates the physical feedback loop; it does not document all the automatic links required by the strict classification above. When describing a system, name the definition you use and show which connections actually exist.
+
+For **Crystal Eye**, the current demonstration uses replayed context and modelled responses. It establishes neither a live automatic detector-data link nor an automatic return to a physical instrument.
+
+:::{admonition} Another useful term: Digital Thread
+:class: dropdown
+A **Digital Thread** links information across a system's life: design, versions, observations and maintenance records. It helps us follow where information came from and what changed. It is not a fourth category in the exchange-direction classification. See [Eckhart and Ekelhart, section 2.2](https://publications.sba-research.org/publications/2019%20-%20MEckhart%20-%20Digital%20Twins%20for%20CPS.pdf#page=8).
+:::
+
 ## One aircraft engine and its own Digital Twin
 
 Imagine two engines of the same design. They have different flight histories and operating conditions. We want to understand **how this particular engine might behave next**, and assess maintenance options before intervening.
@@ -45,5 +68,5 @@ This is a teaching explanation, not a claim that one formal definition covers ev
 
 :::{admonition} Indicazione per il relatore
 :class: dropdown
-Parti dal motore d’aereo. Spiega la differenza tra vedere il presente e valutare cosa potrebbe succedere a quel preciso motore. La manutenzione decisa dai tecnici è il ritorno al sistema reale; dati e registro dell’intervento aggiornano il gemello. Non serve spiegare il funzionamento del motore.
+Parti dalle tre definizioni e segui le frecce. Specifica che la classificazione riguarda lo scambio automatico dei dati. Poi passa al motore d’aereo. Spiega la differenza tra vedere il presente e valutare cosa potrebbe succedere a quel preciso motore. La manutenzione decisa dai tecnici è il ritorno al sistema reale; dati e registro dell’intervento aggiornano il gemello. Non serve spiegare il funzionamento del motore.
 :::

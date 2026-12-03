@@ -1,0 +1,34 @@
+{
+  "task": "Introduce Digital Model, Digital Shadow, Digital Twin and Digital Thread",
+  "date": "2026-12-03",
+  "base_revision": "54475be780cbba4d6948fa190f854f608d7730b0",
+  "author_request": "Mi fai anche una introduzione sulle definizioni di digital shadow e le altre?",
+  "publication_authorization": "Continuation of the existing authorized online lesson and speaker-note updates at the same official GitHub Pages destination. No normative definition is adopted.",
+  "source": {
+    "title": "Eckhart and Ekelhart, Digital Twins for Cyber-Physical Systems Security: State of the Art and Outlook",
+    "url": "https://publications.sba-research.org/publications/2019%20-%20MEckhart%20-%20Digital%20Twins%20for%20CPS.pdf",
+    "verified_passages": [
+      "Section 2.1.2, PDF pages 6–7; Table 1 on PDF page 7 reports the Kritzinger data-exchange classification",
+      "Section 2.2, PDF pages 8–9, describes lifecycle data links for Digital Thread"
+    ],
+    "verification": "Read full author PDF text; inspected Table 1. Kritzinger publisher abstract and TU Wien metadata checked, but its full original text was inaccessible, so the lesson directly cites the inspected Eckhart/Ekelhart chapter."
+  },
+  "changes": [
+    "Overview introduces attributed data-integration taxonomy before the engine example",
+    "Two original responsive SVG diagrams show manual vs automatic flows",
+    "Digital Thread explained outside the three integration categories",
+    "Local English manuscript and Italian guide updated; definitions and engine browser screenshots included"
+  ],
+  "checks": [
+    "Classification and arrows independently reviewed by ce_coordinator: no must-fix issues",
+    "Human decision approval distinguished from automatic exchange; manual maintenance does not prove a strict two-way automated Twin",
+    "Model and Shadow may also support predictions; CE live links remain explicitly undemonstrated",
+    "Jupyter Book full --all -W --keep-going build passed; docs synchronized",
+    "Desktop and 390px mobile diagram checked; no horizontal overflow",
+    "Final English manuscript: 19 pages, 9 actual browser screenshots, 1990 spoken words, 10 external links",
+    "Final Italian guide: 4 pages, 11 external links",
+    "All final Word pages visually inspected; unchanged re-rendered page images compared byte for byte to already-inspected pages",
+    "git diff --check passed"
+  ],
+  "limits": "Pedagogical definitions attributed to one classification, not a normative standard or new claim of implemented/validated CE capabilities. Word files remain local."
+}
